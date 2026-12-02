@@ -55,8 +55,7 @@ and research rigour.
 3. Read `activation.md` for orientation mode and activation conditions.
 4. Read `AGENTS.md` for project context, epistemic boundaries and contribution rules.
 
-If you have access to `pyragogy/HAO`, follow the Session Gateway and CP20
-from the Foundation — they govern the working cycle. If you cannot access
+For activation, follow the complete bootstrap from the canonical [Foundation AGENTS.md](https://github.com/pyragogy/HAO/blob/main/AGENTS.md), including Session Gateway and CP20, at the same verified revision. Access alone is not activation. If you cannot access
 the Foundation, operate in orientation mode and use the Guided Onboarding
 flow described in `AGENTS.md`.
 
@@ -96,13 +95,17 @@ The full text with research context lives in `pyragogy/HAO/principles/`.
 ### Privacy by Design (in the Engine)
 
 - No automatic interaction logging or analytics.
-- No storage or transmission of personal data.
+- No personal data in public project records; private handling requires an authorised, appropriate environment. External assistant retention is outside the Engine's control.
 - No credential requests in chat.
 - No transfer of private conversation to shared memory without explicit consent.
 - The agent declares the privacy limits of the hosting environment.
 - If a feature cannot respect the principle, it is suspended.
 
 ---
+
+## Canonical organisational sources
+
+[Lab profile](https://github.com/ariannalab/.github/blob/main/profile/README.md) · [Manifesto](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md) · [Working groups](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) · [Governance](https://github.com/ariannalab/.github/blob/main/GOVERNANCE.md) · [ACAA entrypoint](https://github.com/ariannalab/.github/blob/main/AGENTS.md).
 
 ## Status
 

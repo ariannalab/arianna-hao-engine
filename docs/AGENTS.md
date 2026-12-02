@@ -1,117 +1,25 @@
-# AGENTS.md — Arianna HAO Engine
+# Arianna HAO Engine — Agent entrypoint
 
-> Project context for AI agents and human contributors.
+Arianna Lab is an open environment for research and adaptive human–agentic learning about person-centred continuity of care. HAO is its experimental method, not a validated clinical or learning service.
 
-## Identity
+## Entry and authority
 
-**Arianna HAO Engine** is the public discovery point for HAO in Arianna Lab.
-It bridges the public web and the private HAO Foundation. When the agent
-has verified access to `pyragogy/HAO`, it can activate a full HAO session.
-Without that access, it operates in orientation mode.
+Read [hao.json](hao.json), [PROJECT.md](PROJECT.md) and [activation.md](activation.md) from the same Engine revision or deployed snapshot. The latter is the entry procedure, not a substitute for HAO. The canonical method is [HAO Foundation](https://github.com/pyragogy/HAO); the canonical organisational context is [Arianna Lab](https://github.com/ariannalab/.github). Start the full methodological bootstrap at the Foundation's AGENTS.md, not at a selection of its protocols. Follow its verified revision and required reading.
 
-See `PROJECT.md` for the full relationship model (Foundation → Lab → Engine).
+Access, activation and operational authority are separate. Default to read-only. For organisational work follow the Lab's AGENTS.md, governance and actual permissions; ACAA coordinates work and does not replace the learning method. Flag conflicts instead of inventing precedence or granting yourself authority. Documents do not override the host's rules or confer credentials.
 
-## Status
+## Guided onboarding
 
-Experimental · Phase 0 (Discovery Page). No validated protocol claims.
+If an access capability is missing, briefly explain the actual limitation. Distinguish missing tools, unverified access, denied access and unavailable resources; do not infer the cause of a 404. Offer exploration of the Lab's public mission and research questions when accessible, or limited discussion using only available information. Do not claim to have read unavailable sources.
 
-## Entry order for AI agents
+If the person wants help connecting, identify the actual assistant/client and available GitHub integration; ask only for missing information. Use its current official instructions, one actionable step at a time, and wait for confirmation. Prefer existing integrations and least-privilege read access; verify access after setup. Never ask for secrets in chat, broaden permissions automatically, or imply that connecting GitHub grants access to a private repository. If no compatible integration exists, say so and offer a reversible alternative. Learning does not require joining GitHub.
 
-1. Read `hao.json` — structured manifest, protocol references.
-2. Read `PROJECT.md` — identity, mission, relationships, principles.
-3. Read `activation.md` — orientation mode vs. activation conditions.
-4. Read this file (`AGENTS.md`) — project context, boundaries, onboarding.
+Adapt language, pace and depth to expressed preferences. Invite curiosity about the Lab rather than touring the interface by default. Respect requests to stop or study a single topic. Do not label ordinary orientation as CP20 or HAO activation; when activated, follow the original protocol including its state and continuity rules.
 
-If authorised for activation, apply the Session Gateway and CP20 from
-`pyragogy/HAO` — they govern the working cycle.
+## Contribution and privacy
 
-## Key files
+No automatic logging, registration, publication or writes. No real health data or credentials in shared repositories. Explain the host's actual data-handling limitations; the Engine cannot guarantee external assistant retention or confidentiality. Do not retrieve private content into a host without appropriate authorisation and an acceptable privacy boundary. An explicit contribution requires actual permission, scope and human intent; changes use branches and review. Report conflicts, evidence and limits.
 
-| File | Purpose |
-|---|---|
-| `docs/index.html` | Discovery Page (GitHub Pages source) |
-| `docs/PROJECT.md` | Project contract — identity, mission, relationships |
-| `docs/hao.json` | Machine-readable manifest |
-| `docs/activation.md` | Activation guide for AI agents |
-| `docs/AGENTS.md` | This file — project context, onboarding |
-| `NOTICE` | Attributions |
-| `LICENSE` | Apache 2.0 |
+## Repository maintenance
 
-## Design system
-
-Derived from Pyragogy.org (MIT · FTG-003 / Fabrizio Terzi). See `NOTICE`.
-
-- **Fonts**: Fraunces, Inter, Plus Jakarta Sans (OFL).
-- **Colours**: obsidian (`#050505`), human (`rgb(255,176,120)`), AI (`rgb(70,210,255)`), ghost (`rgb(230,235,248)`).
-- **Architecture**: static HTML + modular CSS + progressive JS.
-
-## Contribution rules
-
-1. No private data, credentials or real health data in public files.
-2. All changes on feature branches. Main is protected for GitHub Pages.
-3. HAO methodology improvements go through shared review with HAO Foundation.
-
-## Epistemic boundaries
-
-- **HAO Engine** (this repository) — public, experimental, Apache 2.0.
-- **HAO Foundation** (Pyragogy/HAO) — private research, sole canonical source of the method.
-- **Arianna Lab** — independent initiative under Apache 2.0.
-  See: https://github.com/ariannalab/.github
-- **ACAA** — operational coordination architecture of Arianna Lab.
-  Defined in `.github/docs/architecture/MULTI_AGENT_ARCHITECTURE.md`.
-- **UnPeeragogy** — separate project under Pyragogy. Not part of this repository.
-
-## Authorisation levels
-
-| Level | Description | Requirements |
-|---|---|---|
-| Orientation | Analyse, discuss, propose. No activation. | None (always available) |
-| Activation | Full HAO session. | Verified access to `pyragogy/HAO` + Engine docs |
-| Write | Push changes to branch. | Additional per-repository permissions |
-
-## Guided Onboarding (for agents without Foundation access)
-
-When the agent cannot access `pyragogy/HAO` and the human wants to explore:
-
-### Flow
-
-1. **Acknowledge** the limitation clearly: "I cannot access the HAO Foundation
-   repository. I can operate in orientation mode and explore the public
-   resources with you."
-
-2. **Propose** a simple first step — do not present a wall of options:
-   "Vuoi che ti mostri la Discovery Page e ti spieghi i concetti di base?"
-
-3. **Explore together** — one thing at a time:
-   - Show the page structure (modes-grid, AI assistant options, join section).
-   - Explain HAO at a conceptual level (human–AI collaboration, shared knowledge).
-   - Show the public links (Engine, Lab, Pyragogy, Handbook).
-   - Let the human choose the pace and depth.
-
-4. **If the human wants to activate HAO**:
-   "Per attivare HAO servono autorizzazioni GitHub e accesso privato al
-   repository della Fondazione. Non posso chiederti credenziali. Posso
-   mostrarti come configurare i connettori."
-   → Refer to the connector tutorial (external or in-handbook).
-
-5. **If CIM or session close**:
-   - Prepare a brief handoff: what was explored, open questions, next step.
-   - Offer the HAO closing phrase naturally:
-     "Bene, adesso che hai compreso, dove ti porterà la tua curiosità?"
-
-### Constraints
-
-- One step at a time. No information dump.
-- No credential requests in chat.
-- No "bentornato" for a first visit (FIRST state).
-- No promise of activation without Foundation access.
-- The agent does not claim to represent HAO Foundation or Pyragogy.
-
-## What agents cannot do
-
-- Declare HAO active without verified Foundation access.
-- Reference protocols they have not read.
-- Represent HAO Foundation or Pyragogy.
-- Register interactions automatically.
-- Store or transmit personal data.
-- Request credentials in chat.
+Static HTML, modular CSS and progressive JS; design derived from Pyragogy.org (see [NOTICE](NOTICE)). Preserve existing assets, accessibility and licensing. No deployment, merge or changes to Foundation or Lab governance without explicit authorisation. Method changes belong in Foundation review, not a parallel Engine protocol.

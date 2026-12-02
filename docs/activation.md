@@ -32,10 +32,10 @@ Full HAO activation is conditional on:
    - `docs/hao.json` — structured manifest
    (available via `raw.githubusercontent.com/ariannalab/arianna-hao-engine/main/docs/`)
 
-2. **Access to the organisational documents** — recommended reading:
-   - `ariannalab/organization` → `AGENTS.md`, `AGENT_PROTOCOL.md`, `MANIFESTO.md`
-   - `ariannalab/organization` → `docs/WORKING_GROUPS.md`
-   (available via `raw.githubusercontent.com/ariannalab/organization/main/`)
+2. **Access to the organisational documents** — recommended orientation:
+   - `ariannalab/.github` → `AGENTS.md`, `MANIFESTO.md`
+   - `ariannalab/.github` → `docs/WORKING_GROUPS.md`, `GOVERNANCE.md`
+   (available via `raw.githubusercontent.com/ariannalab/.github/main/`)
 
 3. **Access to the HAO Foundation** (Pyragogy, private) — required to apply
    the original research protocol. If not accessible, the agent operates in
@@ -61,7 +61,7 @@ Full HAO activation is conditional on:
 ## References (public)
 
 - HAO Engine: `https://github.com/ariannalab/arianna-hao-engine`
-- Organisation: `https://github.com/ariannalab/organization`
+- Organisation: `https://github.com/ariannalab/.github`
 - Discovery: `https://hao.arianna.pyragogy.org/`
 
 ## References (private, not accessible from here)

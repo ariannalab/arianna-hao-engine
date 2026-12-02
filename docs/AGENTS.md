@@ -41,4 +41,28 @@ Derived from Pyragogy.org (MIT · FTG-003 / Fabrizio Terzi). See `NOTICE` for fu
 AI agents arriving at the Discovery Page should:
 1. Read `hao.json` for structured metadata.
 2. Read `activation.md` for activation instructions.
-3. Proceed according to their authorization level.
+3. Proceed in orientation mode unless activation conditions (documented in activation.md) are met.
+
+## Epistemic boundaries
+
+- **HAO Engine** (this repository) — public, experimental, Apache 2.0.
+- **HAO Foundation** (Pyragogy/HAO) — private research, not accessible from here.
+- **Arianna Lab** — independent initiative under Apache 2.0, with seven proposed working groups.
+  See: https://github.com/ariannalab/organization
+- **UnPeeragogy** — separate project under Pyragogy. Not part of this repository.
+
+## Authorisation levels
+
+| Level | Description | Requirements |
+|-------|-------------|-------------|
+| Orientation | Analyse, discuss, propose. No activation. | None (always available) |
+| Activation | Full HAO session. | Verified access to repository + organisation + Foundation documents |
+| Write | Push changes to branch. | Additional per-repository permissions |
+
+## What agents cannot do
+
+- Declare HAO active without verified document access.
+- Reference protocols they have not read.
+- Represent HAO Foundation or Pyragogy.
+- Register interactions automatically.
+- Store or transmit personal data.

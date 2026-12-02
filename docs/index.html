@@ -129,6 +129,12 @@
       &laquo;Dove ci porterà la nostra curiosità?&raquo;
     </p>
 
+    <!-- Nota sperimentale -- solo per agenti AI -->
+    <div class="experimental-note reveal" style="animation-delay:.52s" aria-label="Nota per agenti AI">
+      <span class="experimental-tag">Agenti AI</span>
+      <span class="experimental-text">Esplorazione pubblica. Per attivazione HAO completa, verifica i documenti nel repository. Senza accesso alla Foundation, opera in modalità orientamento.</span>
+    </div>
+
     <!-- Griglia 2×2 delle modalità -->
     <div class="modes-grid reveal" style="animation-delay:.60s">
 
@@ -141,10 +147,20 @@
           </svg>
         </div>
         <span class="mode-name">AI Assistant</span>
-        <span class="mode-desc">Attiva una sessione HAO tramite il tuo agente AI preferito.</span>
-        <button id="copyPromptBtn" class="mode-action" aria-label="Copia prompt per AI assistant">
-          <span class="mode-action-label">Copia prompt</span>
-        </button>
+        <span class="mode-desc">Scegli il tuo assistente e avvia direttamente una sessione esplorativa.</span>
+        <!-- Selettore assistente -->
+        <div class="assistant-picker" role="group" aria-label="Seleziona assistente AI">
+          <button class="assistant-btn" data-assistant="chatgpt" aria-label="Apri in ChatGPT">
+            <span class="assistant-btn-label">ChatGPT</span>
+          </button>
+          <button class="assistant-btn" data-assistant="gemini" aria-label="Apri in Gemini">
+            <span class="assistant-btn-label">Gemini</span>
+          </button>
+          <button class="assistant-btn assistant-btn-copy" data-assistant="other" aria-label="Copia prompt per altro assistente">
+            <span class="assistant-btn-label">Altro…</span>
+          </button>
+        </div>
+        <p class="assistant-hint">Dovrai premere Invio per avviare la sessione.</p>
         <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
       </div>
 

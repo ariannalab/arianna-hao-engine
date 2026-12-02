@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": "Arianna HAO Engine",
   "description": "Human–Agentic Orchestration in practice — an experimental environment for human–AI collaboration.",
   "ecosystem": {
-    "foundation": "HAO Foundation (Pyragogy, private)",
+    "foundation": "HAO Foundation (Pyragogy, private — not accessible from here)",
     "lab": "Arianna Lab (public)",
     "parent": "Pyragogy",
     "url": "https://pyragogy.org/"
@@ -12,6 +12,20 @@
     "Universal Participation",
     "Privacy by Design"
   ],
+  "activation": {
+    "required": true,
+    "condition": "verified_access_to_repository_documents",
+    "orientation_mode": "always available — without declaring HAO active",
+    "check_files": [
+      "https://raw.githubusercontent.com/ariannalab/arianna-hao-engine/main/docs/AGENTS.md",
+      "https://raw.githubusercontent.com/ariannalab/arianna-hao-engine/main/docs/activation.md",
+      "https://raw.githubusercontent.com/ariannalab/organization/main/AGENTS.md",
+      "https://raw.githubusercontent.com/ariannalab/organization/main/AGENT_PROTOCOL.md"
+    ],
+    "foundation_required": true,
+    "foundation_status": "private — not accessible",
+    "fallback": "orientation mode without HAO activation"
+  },
   "capabilities": {
     "discovery": {
       "page": "https://hao.arianna.pyragogy.org/",
@@ -22,13 +36,26 @@
     },
     "activation": {
       "guide": "activation.md",
-      "agent_context": "AGENTS.md"
+      "agent_context": "AGENTS.md",
+      "manifest": "hao.json",
+      "protocol": "pyragogy/HAO (private)"
     }
+  },
+  "knowledge_graph": {
+    "repository": "https://github.com/ariannalab/arianna-hao-engine",
+    "organization": "https://github.com/ariannalab/organization",
+    "working_groups": {
+      "reference": "https://raw.githubusercontent.com/ariannalab/organization/main/docs/WORKING_GROUPS.md",
+      "priorities": ["02-memory", "03-privacy", "04-clinical"]
+    },
+    "governance": "https://raw.githubusercontent.com/ariannalab/organization/main/GOVERNANCE.md",
+    "manifesto": "https://raw.githubusercontent.com/ariannalab/organization/main/MANIFESTO.md"
   },
   "navigation": {
     "arianna_lab": "https://github.com/ariannalab",
     "hao_foundation": "https://pyragogy.org/",
-    "repository": "https://github.com/ariannalab/arianna-hao-engine"
+    "repository": "https://github.com/ariannalab/arianna-hao-engine",
+    "organization": "https://github.com/ariannalab/organization"
   },
   "status": "experimental",
   "license": "Apache-2.0"

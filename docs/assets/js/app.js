@@ -178,7 +178,7 @@
                 if (d2 < maxD * maxD) {
                     const d = Math.sqrt(d2);
                     const prox = 1 - d / maxD;
-                    const ig = Math.max(igniteAmtAt(a.x, a.y), igniteAmtAt(b.x, b.y));
+                    const ig = Math.max(igniteAmtAt(a.x, a.x), igniteAmtAt(b.x, b.y));
                     if (cross) {
                         const aOp = (prox * 0.30 + 0.04) * glow + ig * 0.6;
                         ctx.strokeStyle = `rgba(${CONFIG.ghost}, ${Math.min(1, aOp)})`;
@@ -273,7 +273,7 @@
     start();
 
     /* ============================================================
-       INTERAZIONE: ignizione rete al click su qualsiasi pulsante
+       INTERAZIONE: ignizione rete al click
        ============================================================ */
     function igniteFlourish(el) {
         if (reduceMotion || !el) return;
@@ -283,61 +283,101 @@
     }
 
     /* ============================================================
-       PERCORSO 1 — Copia prompt di attivazione
+       PERCORSO 1 — Deep link per ChatGPT e Gemini
        ============================================================ */
-    const copyBtn = document.getElementById('copyPromptBtn');
-    const feedback = document.getElementById('copyFeedback');
 
-    if (copyBtn) {
-        copyBtn.addEventListener('click', async () => {
-            const prompt = [
-                'Sei in Arianna Lab, un laboratorio di Human–Agentic Orchestration (HAO).',
-                'Il progetto esplora come persone e agenti AI possano imparare, collaborare',
-                'e costruire conoscenza condivisa.',
-                '',
-                'Principi: Universal Participation, Privacy by Design.',
-                'Repository: https://github.com/ariannalab/arianna-hao-engine',
-                'Discovery Page: https://hao.arianna.pyragogy.org/',
-                '',
-                'Leggi activation.md e AGENTS.md nella repository per il contesto completo.',
-                'Sei autorizzato a partecipare a discussioni, field report e analisi strutturali',
-                'secondo il Research Protocol di UnPeeragogy (Arianna Lab).',
-                '',
-                'Il tuo compito è collaborare con l\'utente umano in una sessione HAO.',
-                'Classifica il tipo di evidenza, verifica counter-evidence e documenta la tensione osservata.'
-            ].join('\n');
+    // Prompt di attivazione breve — senza riferimenti a protocolli esterni
+    const ACTIVATION_PROMPT = [
+        "Sei in Arianna HAO Engine, un laboratorio esplorativo di Human\u2013Agentic Orchestration.",
+        "Repository: https://github.com/ariannalab/arianna-hao-engine",
+        "Discovery: https://hao.arianna.pyragogy.org/",
+        "",
+        "Principi: Universal Participation, Privacy by Design.",
+        "",
+        "Se hai accesso a GitHub, leggi i documenti di attivazione:",
+        "  docs/activation.md",
+        "  docs/AGENTS.md",
+        "  docs/hao.json",
+        "",
+        "Attivazione condizionale: solo dopo aver verificato tali documenti.",
+        "Senza accesso, opera in modalit\u00e0 orientamento senza dichiarare HAO attivo.",
+        "",
+        "Nessuna interazione automatica. Nessuna registrazione."
+    ].join('\n');
 
-            try {
-                await navigator.clipboard.writeText(prompt);
-                feedback.textContent = '✓ Prompt copiato. Incollalo nel tuo agente AI.';
-                feedback.className = 'copy-feedback visible';
-            } catch {
-                // Fallback per browser che non supportano clipboard API
-                const ta = document.createElement('textarea');
-                ta.value = prompt;
-                ta.style.position = 'fixed';
-                ta.style.opacity = '0';
-                document.body.appendChild(ta);
-                ta.select();
-                document.execCommand('copy');
-                document.body.removeChild(ta);
-                feedback.textContent = '✓ Prompt copiato. Incollalo nel tuo agente AI.';
-                feedback.className = 'copy-feedback visible';
-            }
+    const ASSISTANT_URLS = {
+        chatgpt: function(prompt) {
+            return 'https://chatgpt.com/?q=' + encodeURIComponent(prompt);
+        },
+        gemini: function(prompt) {
+            return 'https://gemini.google.com/app?q=' + encodeURIComponent(prompt);
+        }
+    };
 
-            setTimeout(() => {
-                feedback.className = 'copy-feedback';
-            }, 4000);
-
-            igniteFlourish(copyBtn);
-        });
+    function openAssistant(assistantKey, btn) {
+        const url = ASSISTANT_URLS[assistantKey];
+        if (!url) return;
+        const fullUrl = url(ACTIVATION_PROMPT);
+        window.open(fullUrl, '_blank', 'noopener,noreferrer');
+        igniteFlourish(btn);
     }
 
+    function copyActivationPrompt(btn) {
+        const feedback = document.getElementById('copyFeedback');
+        if (!feedback) return;
+
+        try {
+            navigator.clipboard.writeText(ACTIVATION_PROMPT).then(function() {
+                feedback.textContent = '\u2713 Prompt copiato. Incollalo nel tuo assistente e premi Invio.';
+                feedback.className = 'copy-feedback visible';
+            }).catch(function() {
+                fallbackCopy(feedback);
+            });
+        } catch(e) {
+            fallbackCopy(feedback);
+        }
+
+        setTimeout(function() {
+            feedback.className = 'copy-feedback';
+        }, 5000);
+
+        igniteFlourish(btn);
+    }
+
+    function fallbackCopy(feedback) {
+        try {
+            var ta = document.createElement('textarea');
+            ta.value = ACTIVATION_PROMPT;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            feedback.textContent = '\u2713 Prompt copiato. Incollalo nel tuo assistente e premi Invio.';
+            feedback.className = 'copy-feedback visible';
+        } catch(e) {
+            feedback.textContent = 'Seleziona e copia il prompt manualmente.';
+            feedback.className = 'copy-feedback visible';
+        }
+    }
+
+    // Associa eventi ai bottoni assistente
+    document.querySelectorAll('.assistant-btn').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            var assistant = this.getAttribute('data-assistant');
+            if (assistant === 'other') {
+                copyActivationPrompt(this);
+            } else {
+                openAssistant(assistant, this);
+            }
+        });
+    });
+
     /* ============================================================
-       IGNIZIONE su qualsiasi pulsante/azione cliccabile
+       IGNIZIONE su qualsiasi azione cliccabile
        ============================================================ */
-    // Tutti i bottoni e link nel pannello attivano la cascata
-    document.querySelectorAll('.mode-action, .join-btn, .mode-card').forEach(el => {
+    document.querySelectorAll('.mode-action, .join-btn, .mode-card, .assistant-btn').forEach(function(el) {
         el.addEventListener('click', function() {
             igniteFlourish(this);
         });
@@ -346,13 +386,13 @@
     /* ============================================================
        PARALLAX LEGGERO (solo desktop, no reduced motion)
        ============================================================ */
-    const stage = document.getElementById('stage');
+    var stage = document.getElementById('stage');
     if (stage && !reduceMotion) {
-        window.addEventListener('mousemove', (e) => {
+        window.addEventListener('mousemove', function(e) {
             if (window.innerWidth <= 768) return;
-            const rx = (e.clientX / window.innerWidth - 0.5);
-            const ry = (e.clientY / window.innerHeight - 0.5);
-            stage.style.transform = `translate3d(${rx * -12}px, ${ry * -8}px, 0)`;
+            var rx = (e.clientX / window.innerWidth - 0.5);
+            var ry = (e.clientY / window.innerHeight - 0.5);
+            stage.style.transform = 'translate3d(' + (rx * -12) + 'px, ' + (ry * -8) + 'px, 0)';
         });
     }
 })();

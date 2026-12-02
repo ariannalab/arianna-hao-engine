@@ -536,6 +536,18 @@
     color: rgba(var(--ghost), 0.30);
 }
 
+.experimental-link {
+    color: rgb(var(--ai));
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.experimental-link:hover {
+    color: rgba(var(--ghost), 0.65);
+    text-decoration: underline;
+}
+
 /* ================================================================
    PANEL NAV (navigazione discreta)
    ================================================================ */

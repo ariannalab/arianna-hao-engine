@@ -286,27 +286,10 @@
        PERCORSO 1 — Deep link per ChatGPT e Gemini
        ============================================================ */
 
-    // Prompt di attivazione breve — attivazione richiede pyragogy/HAO
+    // Prompt di ingresso esclusivo: rimanda alla Discovery Page
+    // L'agente gestisce autonomamente bootstrap, documenti, protocolli
     const ACTIVATION_PROMPT = [
-        "Sei in Arianna HAO Engine, un laboratorio esplorativo di Human\u2013Agentic Orchestration.",
-        "Repository: https://github.com/ariannalab/arianna-hao-engine",
-        "Discovery: https://hao.arianna.pyragogy.org/",
-        "Organisation: https://github.com/ariannalab/.github",
-        "",
-        "Principi: Universal Participation, Privacy by Design.",
-        "",
-        "Se hai accesso a GitHub, leggi i documenti di attivazione:",
-        "  docs/activation.md",
-        "  docs/AGENTS.md",
-        "  docs/hao.json",
-        "  ariannalab/.github/AGENTS.md",
-        "",
-        "ATTIVAZIONE CONDIZIONALE: la sola lettura dei documenti dell'Engine non \u00e8 sufficiente.",
-        "Per dichiarare HAO attivo devi anche verificare l'accesso a pyragogy/HAO",
-        "(repository privato della Fondazione). Senza tale accesso, opera in modalit\u00e0",
-        "orientamento senza dichiarare HAO attivo.",
-        "",
-        "Nessuna interazione automatica. Nessuna registrazione."
+        "Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO."
     ].join('\n');
 
     const ASSISTANT_URLS = {
@@ -332,7 +315,7 @@
 
         try {
             navigator.clipboard.writeText(ACTIVATION_PROMPT).then(function() {
-                feedback.textContent = '\u2713 Prompt copiato. Incollalo nel tuo assistente e premi Invio.';
+                feedback.textContent = '\u2713 Prompt copiato. Incollalo nel tuo assistente.';
                 feedback.className = 'copy-feedback visible';
             }).catch(function() {
                 fallbackCopy(feedback);
@@ -358,7 +341,7 @@
             ta.select();
             document.execCommand('copy');
             document.body.removeChild(ta);
-            feedback.textContent = '\u2713 Prompt copiato. Incollalo nel tuo assistente e premi Invio.';
+            feedback.textContent = '\u2713 Prompt copiato.';
             feedback.className = 'copy-feedback visible';
         } catch(e) {
             feedback.textContent = 'Seleziona e copia il prompt manualmente.';

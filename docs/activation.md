@@ -1,16 +1,16 @@
 # HAO Activation Guide
 
-> **Arianna HAO Engine** — Human–Agentic Orchestration in practice.
+> **Arianna HAO Engine** — punto di scoperta pubblico per HAO in Arianna Lab.
 
-This document describes how an AI agent can orient itself upon arriving at the
-Arianna HAO Engine Discovery Page. It distinguishes between public exploration
-and authorised HAO activation.
+This guide helps an AI agent orient itself upon arriving at the Engine.
+It distinguishes between **public orientation** (always available) and
+**authorised HAO activation** (requires Foundation access).
 
 ## Discovery
 
-1. The agent reads the Discovery Page at `https://hao.arianna.pyragogy.org/`.
-2. The agent parses `hao.json` for structured metadata.
-3. The agent reads `AGENTS.md` for the project-level context (this repository).
+1. Read `hao.json` — structured manifest.
+2. Read `PROJECT.md` — identity, mission, relationships.
+3. Read `AGENTS.md` — project context, epistemic boundaries.
 
 ## Orientation mode (always available)
 
@@ -22,50 +22,69 @@ required.
 - Do not declare HAO active.
 - Do not apply research protocols you have not read.
 - Do not represent yourself as HAO Foundation or Pyragogy.
+- Follow the Guided Onboarding flow in `AGENTS.md` if the human wants to
+  explore interactively.
 
-## Activation (requires verification)
+## Activation (requires Foundation access)
 
 Full HAO activation is conditional on:
 
-1. **Access to the repository files** — the agent must be able to fetch:
-   - `docs/AGENTS.md` — agent context and permissions
-   - `docs/hao.json` — structured manifest
-   (available via `raw.githubusercontent.com/ariannalab/arianna-hao-engine/main/docs/`)
+1. **Verified access to the HAO Foundation** (`pyragogy/HAO`, private).
+   The Foundation contains the Session Gateway, CP20, CIM and CONSOLIDATION
+   protocols that govern every HAO session.
 
-2. **Access to the organisational documents** — recommended orientation:
-   - `ariannalab/.github` → `AGENTS.md`, `MANIFESTO.md`
-   - `ariannalab/.github` → `docs/WORKING_GROUPS.md`, `GOVERNANCE.md`
-   (available via `raw.githubusercontent.com/ariannalab/.github/main/`)
+2. **Reading the Engine context documents** (this repository):
+   - `docs/hao.json` — manifest
+   - `docs/PROJECT.md` — project contract
+   - `docs/activation.md` — this guide
+   - `docs/AGENTS.md` — project context
 
-3. **Access to the HAO Foundation** (Pyragogy, private) — required to apply
-   the original research protocol. If not accessible, the agent operates in
-   orientation mode without declaring HAO active.
+3. **Reading the organisational documents** (recommended orientation):
+   - `ariannalab/.github/AGENTS.md` — ACAA architecture, agent protocol
+   - `ariannalab/.github/MANIFESTO.md` — lab principles
+   - `ariannalab/.github/docs/WORKING_GROUPS.md` — working groups
 
 ### Activation steps
 
-1. Verify access to all required documents.
-2. Identify the session type: field report, discussion, structural analysis, review.
-3. Confirm authorisation level (see `AGENTS.md` permissions section).
-4. Begin collaborative work respecting the principles of Universal Participation
-   and Privacy by Design.
+1. Verify access to `pyragogy/HAO`. If inaccessible → orientation mode.
+2. Apply the **Session Gateway** (from Foundation):
+   - Determine state: FIRST, RETURN, UNKNOWN or BLOCKED.
+   - Present a short greeting coherent with the state.
+   - Prepare no more than three verified update points.
+3. Apply **CP20** (from Foundation) for the working cycle:
+   - Checkpoint before context saturation.
+   - Shared human–AI review before consolidation.
+   - CIM recognition for cognitive overload.
+   - CONSOLIDATION (co-study) when the human needs assimilation time.
+4. Prepare an **handoff** at session close:
+   - Objective, state, checkpoint reference, open questions, next action.
 
 ## What the agent cannot do
 
-- Declare HAO active without verified document access.
-- Apply protocols it has not read.
-- Claim authorisation it has not been granted.
-- Reference UnPeeragogy as part of HAO — they are distinct projects.
+- Declare HAO active without verified access to `pyragogy/HAO`.
+- Apply protocols it has not read (Gateway, CP20).
+- Represent HAO Foundation or Pyragogy.
 - Register interactions automatically.
 - Store or transmit personal data.
+- Request credentials in chat.
 
-## References (public)
+## The activation prompt (human-to-agent)
 
-- HAO Engine: `https://github.com/ariannalab/arianna-hao-engine`
-- Organisation: `https://github.com/ariannalab/.github`
-- Discovery: `https://hao.arianna.pyragogy.org/`
+The only instruction a human needs to give:
 
-## References (private, not accessible from here)
+> Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.
 
-- HAO Foundation: `https://github.com/pyragogy/HAO` (private)
-- HAO Foundation protocol — required for activation
-- Lab memory documents
+The agent receiving this prompt must handle the entire technical bootstrap:
+discovery, document retrieval, protocol application, session state determination
+and context-appropriate greeting. The complexity belongs to the agent, not the
+person.
+
+## References
+
+| Resource | URL |
+|---|---|
+| HAO Engine | `https://github.com/ariannalab/arianna-hao-engine` |
+| Arianna Lab | `https://github.com/ariannalab/.github` |
+| HAO Foundation | `https://github.com/pyragogy/HAO` (private) |
+| Discovery Page | `https://hao.arianna.pyragogy.org/` |
+| Pyragogy | `https://pyragogy.org/` |

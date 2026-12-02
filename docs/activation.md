@@ -66,6 +66,6 @@ Full HAO activation is conditional on:
 
 ## References (private, not accessible from here)
 
-- HAO Foundation (Pyragogy): `https://github.com/pyragogy/HAO`
-- Original research protocol
+- HAO Foundation: `https://github.com/pyragogy/HAO` (private)
+- HAO Foundation protocol — required for activation
 - Lab memory documents

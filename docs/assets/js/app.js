@@ -286,11 +286,12 @@
        PERCORSO 1 — Deep link per ChatGPT e Gemini
        ============================================================ */
 
-    // Prompt di attivazione breve — senza riferimenti a protocolli esterni
+    // Prompt di attivazione breve — attivazione richiede pyragogy/HAO
     const ACTIVATION_PROMPT = [
         "Sei in Arianna HAO Engine, un laboratorio esplorativo di Human\u2013Agentic Orchestration.",
         "Repository: https://github.com/ariannalab/arianna-hao-engine",
         "Discovery: https://hao.arianna.pyragogy.org/",
+        "Organisation: https://github.com/ariannalab/.github",
         "",
         "Principi: Universal Participation, Privacy by Design.",
         "",
@@ -298,9 +299,12 @@
         "  docs/activation.md",
         "  docs/AGENTS.md",
         "  docs/hao.json",
+        "  ariannalab/.github/AGENTS.md",
         "",
-        "Attivazione condizionale: solo dopo aver verificato tali documenti.",
-        "Senza accesso, opera in modalit\u00e0 orientamento senza dichiarare HAO attivo.",
+        "ATTIVAZIONE CONDIZIONALE: la sola lettura dei documenti dell'Engine non \u00e8 sufficiente.",
+        "Per dichiarare HAO attivo devi anche verificare l'accesso a pyragogy/HAO",
+        "(repository privato della Fondazione). Senza tale accesso, opera in modalit\u00e0",
+        "orientamento senza dichiarare HAO attivo.",
         "",
         "Nessuna interazione automatica. Nessuna registrazione."
     ].join('\n');

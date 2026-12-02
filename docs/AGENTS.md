@@ -48,7 +48,7 @@ AI agents arriving at the Discovery Page should:
 - **HAO Engine** (this repository) — public, experimental, Apache 2.0.
 - **HAO Foundation** (Pyragogy/HAO) — private research, not accessible from here.
 - **Arianna Lab** — independent initiative under Apache 2.0, with seven proposed working groups.
-  See: https://github.com/ariannalab/organization
+  See: https://github.com/ariannalab/.github
 - **UnPeeragogy** — separate project under Pyragogy. Not part of this repository.
 
 ## Authorisation levels

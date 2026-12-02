@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "name": "Arianna HAO Engine",
+  "description": "Human–Agentic Orchestration in practice — an experimental environment for human–AI collaboration.",
+  "ecosystem": {
+    "foundation": "HAO Foundation (Pyragogy, private)",
+    "lab": "Arianna Lab (public)",
+    "parent": "Pyragogy",
+    "url": "https://pyragogy.org/"
+  },
+  "principles": [
+    "Universal Participation",
+    "Privacy by Design"
+  ],
+  "capabilities": {
+    "discovery": {
+      "page": "https://hao.arianna.pyragogy.org/",
+      "type": "static",
+      "source": "docs/index.html",
+      "ai_readable": true,
+      "structured_data": true
+    },
+    "activation": {
+      "guide": "activation.md",
+      "agent_context": "AGENTS.md"
+    }
+  },
+  "navigation": {
+    "arianna_lab": "https://github.com/ariannalab",
+    "hao_foundation": "https://pyragogy.org/",
+    "repository": "https://github.com/ariannalab/arianna-hao-engine"
+  },
+  "status": "experimental",
+  "license": "Apache-2.0"
+}

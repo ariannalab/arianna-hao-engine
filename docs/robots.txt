@@ -1,0 +1,15 @@
+# Arianna HAO Engine — open to everyone, AI engines included.
+# We publish hao.json, AGENTS.md and activation.md for AI discovery;
+# blocking AI crawlers would contradict our principles.
+User-agent: *
+Allow: /
+Allow: /hao.json
+Allow: /AGENTS.md
+Allow: /activation.md
+
+# Content signals for AI crawlers
+Content-signal: search=yes
+Content-signal: ai-input=yes
+Content-signal: ai-train=no
+
+Sitemap: https://hao.arianna.pyragogy.org/sitemap.xml

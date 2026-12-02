@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "name": "Arianna HAO Engine",
   "description": "Punto di scoperta pubblico per HAO in Arianna Lab — Human–Agentic Orchestration.",
   "ecosystem": {
@@ -7,7 +7,9 @@
       "name": "HAO Foundation",
       "repository": "https://github.com/pyragogy/HAO",
       "status": "private",
-      "role": "DNA metodologico — unica fonte canonica del metodo"
+      "role": "DNA metodologico — unica fonte canonica del metodo",
+      "entrypoint": "https://github.com/pyragogy/HAO/blob/main/AGENTS.md",
+      "canonical_ref": "main"
     },
     "lab": {
       "name": "Arianna Lab",
@@ -28,22 +30,24 @@
   },
   "protocols": {
     "session_gateway": {
-      "location": "pyragogy/HAO/protocols/SESSION-GATEWAY.md",
+      "location": "https://github.com/pyragogy/HAO/blob/main/protocols/SESSION-GATEWAY.md",
       "required_for": "activation",
       "status": "private"
     },
     "cp20": {
-      "location": "pyragogy/HAO/protocols/CP20.md",
+      "location": "https://github.com/pyragogy/HAO/blob/main/protocols/CP20.md",
       "required_for": "activation",
       "status": "private"
     }
   },
   "activation": {
     "required": true,
-    "condition": "verified_access_to_pyragogy/HAO + documenti Engine",
+    "condition": "Complete canonical Foundation bootstrap and verify application context; access alone is insufficient",
     "orientation_mode": "always available — without declaring HAO active",
     "prompt": "Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.",
-    "fallback": "orientation mode + Guided Onboarding"
+    "fallback": "Public orientation when sources are accessible; otherwise guided access setup or explicitly limited discussion",
+    "default_permissions": "read-only; no automatic registration or writes",
+    "bootstrap": "https://github.com/pyragogy/HAO/blob/main/AGENTS.md"
   },
   "project": {
     "mission": "Continuità della cura centrata sulla persona",
@@ -56,18 +60,42 @@
     "organization": "https://github.com/ariannalab/.github",
     "working_groups": {
       "reference": "https://raw.githubusercontent.com/ariannalab/.github/main/docs/WORKING_GROUPS.md",
-      "slugs": ["core", "memory", "privacy", "clinical-research", "interoperability", "local-ai", "human-experience"]
+      "slugs": [
+        "core",
+        "memory",
+        "privacy",
+        "clinical-research",
+        "interoperability",
+        "local-ai",
+        "human-experience"
+      ],
+      "priorities": [
+        "memory",
+        "privacy",
+        "clinical-research"
+      ],
+      "cross_cutting": [
+        "human-experience"
+      ],
+      "status": "proposed; verify current status at source"
     },
     "governance": "https://raw.githubusercontent.com/ariannalab/.github/main/GOVERNANCE.md",
-    "manifesto": "https://raw.githubusercontent.com/ariannalab/.github/main/profile/README.md"
+    "manifesto": "https://github.com/ariannalab/.github/blob/main/MANIFESTO.md",
+    "profile": "https://github.com/ariannalab/.github/blob/main/profile/README.md"
   },
   "navigation": {
     "arianna_lab": "https://github.com/ariannalab",
-    "hao_foundation": "https://pyragogy.org/",
+    "hao_foundation": "https://github.com/pyragogy/HAO",
     "repository": "https://github.com/ariannalab/arianna-hao-engine",
     "organization": "https://github.com/ariannalab/.github",
     "handbook": "https://docs.pyragogy.org/"
   },
   "status": "experimental — Phase 0 (Discovery Page)",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "documents": {
+    "project": "PROJECT.md",
+    "agent_entry": "AGENTS.md",
+    "activation": "activation.md",
+    "manifest": "hao.json"
+  }
 }

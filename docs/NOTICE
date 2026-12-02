@@ -1,0 +1,25 @@
+Arianna HAO Engine — NOTICE
+
+This project contains material derived from Pyragogy.org, copyright (c) 2026
+Fabrizio Terzi, licensed under the MIT License.
+
+The following files are based on or adapted from the Pyragogy.org source code
+(https://github.com/FTG-003/pyragogy.org) and are used in accordance with its
+MIT license terms:
+
+- docs/assets/css/fonts.css
+- docs/assets/css/tokens.css       (design tokens adapted)
+- docs/assets/css/base.css         (reset and base styles adapted)
+- docs/assets/css/layout.css       (layout regions adapted)
+- docs/assets/css/components.css   (component styles adapted)
+- docs/assets/js/app.js            (neural canvas engine adapted)
+- docs/index.html                  (HTML structure adapted)
+
+The following font files are redistributed under the SIL Open Font License 1.1:
+- Fraunces (normal, italic) — copyright (c) 2020 The Fraunces Project Authors
+- Inter — copyright (c) 2020 The Inter Project Authors
+- Plus Jakarta Sans — copyright (c) 2022 The Plus Jakarta Sans Project Authors
+
+All original code and assets created specifically for Arianna HAO Engine are
+Copyright (c) 2026 Pyragogy, licensed under the Apache License, Version 2.0.
+See LICENSE for details.

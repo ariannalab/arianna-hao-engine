@@ -1,0 +1,35 @@
+/* Arianna HAO Engine — Design tokens
+   Derived from Pyragogy.org (MIT · FTG-003 / Fabrizio Terzi).
+   Adapted for Arianna HAO Engine — Human–Agentic Orchestration.
+   ============================================================ */
+
+:root {
+    /* --- Palette --- */
+    --obsidian: #050505;
+    --ai: 70, 210, 255;         /* freddo — agent artificial */
+    --human: 255, 176, 120;     /* caldo — humano */
+    --ghost: 230, 235, 248;     /* UI / testo */
+
+    /* --- Easing --- */
+    --reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* --- Typography --- */
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    --font-ui: 'Plus Jakarta Sans', 'Inter', sans-serif;
+
+    /* --- Spacing fluid --- */
+    --space-xs: clamp(0.25rem, 0.5vw, 0.5rem);
+    --space-sm: clamp(0.5rem, 1vw, 1rem);
+    --space-md: clamp(1rem, 2vw, 1.5rem);
+    --space-lg: clamp(1.5rem, 3vw, 2.5rem);
+    --space-xl: clamp(2rem, 4vw, 3.5rem);
+
+    /* --- Panel --- */
+    --panel-padding: clamp(2rem, 5vw, 3.5rem);
+    --panel-radius: 16px;
+    --panel-border: 1px solid rgba(var(--ghost), 0.08);
+
+    /* --- Layout --- */
+    --stage-max: 40rem;
+}

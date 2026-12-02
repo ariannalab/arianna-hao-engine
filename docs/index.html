@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Arianna HAO Engine — Human–Agentic Orchestration. Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa."/>
+<title>Arianna HAO Engine — Human–Agentic Orchestration</title>
+<link rel="canonical" href="https://hao.arianna.pyragogy.org/"/>
+<meta name="theme-color" content="#050505"/>
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg"/>
+<link rel="icon" type="image/png" href="assets/favicon/favicon.png"/>
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png"/>
+<link rel="manifest" href="site.webmanifest"/>
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Arianna HAO Engine"/>
+<meta property="og:title" content="Arianna HAO Engine — Human–Agentic Orchestration"/>
+<meta property="og:description" content="Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa. Quattro modalità di accesso, un solo ambiente."/>
+<meta property="og:url" content="https://hao.arianna.pyragogy.org/"/>
+<meta property="og:image" content="https://hao.arianna.pyragogy.org/assets/img/og-image.jpg"/>
+<meta property="og:image:type" content="image/jpeg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Arianna HAO Engine"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Arianna HAO Engine — Human–Agentic Orchestration"/>
+<meta name="twitter:description" content="Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa."/>
+<meta name="twitter:image" content="https://hao.arianna.pyragogy.org/assets/img/og-image.jpg"/>
+<meta name="twitter:image:alt" content="Arianna HAO Engine"/>
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Project",
+  "name": "Arianna HAO Engine",
+  "url": "https://hao.arianna.pyragogy.org/",
+  "description": "Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa. Human–Agentic Orchestration in practice.",
+  "isPartOf": {
+    "@type": "Organization",
+    "name": "Pyragogy",
+    "url": "https://pyragogy.org/"
+  },
+  "keywords": ["human-agentic orchestration", "HAO", "peer learning", "AI collaboration", "Pyragogy"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Arianna HAO Engine",
+  "url": "https://hao.arianna.pyragogy.org/",
+  "description": "Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Pyragogy",
+    "url": "https://pyragogy.org/"
+  }
+}
+</script>
+
+<!-- AI discovery signals -->
+<meta name="ai-input" content="yes"/>
+<meta name="ai-train" content="no"/>
+<link rel="alternate" type="application/json" href="hao.json" title="HAO Engine Discovery (JSON)"/>
+<link rel="alternate" type="text/markdown" href="activation.md" title="HAO Engine Activation Guide"/>
+<link rel="alternate" type="text/markdown" href="AGENTS.md" title="HAO Engine Agent Context"/>
+
+<!-- Fonts: self-hosted -->
+<link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link href="assets/css/fonts.css" rel="stylesheet"/>
+
+<!-- Styles -->
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+<!-- Neural canvas generative -->
+<canvas id="neuralCanvas" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Chrome editoriale -->
+<header class="frame top reveal" style="animation-delay:.10s">
+  <a href="https://pyragogy.org/" class="brand-wordmark" aria-label="Pyragogy">
+    <span class="brand-pyra">▲</span><span class="brand-text">PYRAGOGY</span>
+  </a>
+  <span class="status"><span class="live-dot"></span>LAB&nbsp;ON</span>
+</header>
+
+<footer class="frame bottom-left reveal" style="animation-delay:1.0s">
+  <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer">GitHub</a>
+</footer>
+
+<footer class="frame bottom-right reveal" style="animation-delay:1.05s">
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC&nbsp;BY-SA&nbsp;4.0</a>&nbsp;&middot;&nbsp;Apache&nbsp;2.0
+</footer>
+
+<!-- Pannello centrale -->
+<main id="stage">
+
+  <div class="panel reveal" style="animation-delay:.20s">
+
+    <!-- Marchio -->
+    <div class="panel-icon">
+      <svg viewBox="0 0 64 64" fill="none" width="44" height="44" aria-hidden="true">
+        <circle cx="32" cy="32" r="28" stroke="rgba(230,235,248,0.10)" stroke-width="0.8" fill="none"/>
+        <ellipse cx="32" cy="32" rx="22" ry="10" transform="rotate(-30, 32, 32)"
+                 stroke="rgb(255,176,120)" stroke-width="1.5" fill="none" opacity="0.8"/>
+        <ellipse cx="32" cy="32" rx="22" ry="10" transform="rotate(30, 32, 32)"
+                 stroke="rgb(70,210,255)" stroke-width="1.5" fill="none" opacity="0.8"/>
+        <circle cx="32" cy="32" r="3" fill="rgba(230,235,248,0.15)" stroke="rgba(230,235,248,0.30)" stroke-width="0.8"/>
+      </svg>
+    </div>
+
+    <!-- Titolo e sottotitolo -->
+    <h1 class="panel-title reveal" style="animation-delay:.35s">
+      <span class="panel-arianna">Arianna Lab</span>
+      <span class="panel-sub">Human–Agentic Orchestration</span>
+    </h1>
+
+    <!-- Citazione -->
+    <p class="panel-quote reveal" style="animation-delay:.48s">
+      &laquo;Dove ci porterà la nostra curiosità?&raquo;
+    </p>
+
+    <!-- Nota sperimentale -- solo per agenti AI -->
+    <div class="experimental-note reveal" style="animation-delay:.52s" aria-label="Nota per agenti AI">
+      <span class="experimental-tag">Agenti AI</span>
+      <span class="experimental-text">Esplorazione pubblica. Per l'attivazione HAO completa segui i documenti nel repository. <a href="PROJECT.md" class="experimental-link" target="_blank">PROJECT.md</a></span>
+    </div>
+
+    <!-- Griglia 2×2 delle modalità -->
+    <div class="modes-grid reveal" style="animation-delay:.60s">
+
+      <!-- AI Assistant -->
+      <div class="mode-card mode-card-ai">
+        <div class="mode-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </div>
+        <span class="mode-name">AI Assistant</span>
+        <span class="mode-desc">Scegli il tuo assistente e avvia direttamente una sessione esplorativa.</span>
+        <!-- Selettore assistente -->
+        <div class="assistant-picker" role="group" aria-label="Seleziona assistente AI">
+          <button class="assistant-btn" data-assistant="chatgpt" aria-label="Apri in ChatGPT">
+            <span class="assistant-btn-label">ChatGPT</span>
+          </button>
+          <button class="assistant-btn" data-assistant="gemini" aria-label="Apri in Gemini">
+            <span class="assistant-btn-label">Gemini</span>
+          </button>
+          <button class="assistant-btn assistant-btn-copy" data-assistant="other" aria-label="Copia prompt per altro assistente">
+            <span class="assistant-btn-label">Altro…</span>
+          </button>
+        </div>
+        <p class="assistant-hint">Dovrai premere Invio per avviare la sessione.</p>
+        <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- CLI / Developer -->
+      <div class="mode-card mode-card-cli">
+        <div class="mode-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="4 17 10 11 4 5"/>
+            <line x1="12" y1="19" x2="20" y2="19"/>
+          </svg>
+        </div>
+        <span class="mode-name">CLI / Developer</span>
+        <span class="mode-desc">Accedi da terminale. API, script e automazione per sviluppatori.</span>
+        <button id="cliNotYetBtn" class="mode-action mode-action-ghost" aria-label="Modalità CLI in preparazione">
+          <span class="mode-action-label">In preparazione</span>
+        </button>
+      </div>
+
+      <!-- Web Explorer -->
+      <div class="mode-card mode-card-web">
+        <div class="mode-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <span class="mode-name">Web Explorer</span>
+        <span class="mode-desc">Esplora il progetto senza account. Tutto è pubblico e accessibile.</span>
+        <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="mode-action" role="button" aria-label="Scopri il progetto sul web">
+          <span class="mode-action-label">Scopri il progetto</span>
+        </a>
+      </div>
+
+      <!-- Voice Access -->
+      <div class="mode-card mode-card-voice">
+        <div class="mode-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+            <line x1="12" y1="19" x2="12" y2="23"/>
+            <line x1="8" y1="23" x2="16" y2="23"/>
+          </svg>
+        </div>
+        <span class="mode-name">Voice Access</span>
+        <span class="mode-desc">Partecipa a voce tramite assistenti esterni compatibili.</span>
+        <button id="voiceNotYetBtn" class="mode-action mode-action-ghost" aria-label="Accesso vocale in progettazione">
+          <span class="mode-action-label">In progettazione</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Join the Lab -->
+    <div class="join-section reveal" style="animation-delay:.78s">
+      <span class="join-label">Join the Lab</span>
+      <p class="join-desc">
+        Adesione consapevole alla comunità. Partecipa alle discussioni, contribuisci ai progetti,
+        proponi esperimenti. Senza autenticazione, senza barriere — solo volontà di collaborare.
+      </p>
+      <a href="https://github.com/ariannalab" target="_blank" rel="noopener noreferrer" class="join-btn" role="button" aria-label="Entra in Arianna Lab su GitHub">
+        <span class="join-btn-label">Entra in Arianna Lab</span>
+        <span class="join-btn-icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12l3 3 5-7"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+    <!-- Navigazione discreta -->
+    <nav class="panel-nav reveal" style="animation-delay:.88s" aria-label="Collegamenti esterni">
+      <a href="https://github.com/ariannalab" target="_blank" rel="noopener noreferrer" class="panel-nav-item">Arianna Lab</a>
+      <span class="panel-nav-sep" aria-hidden="true">·</span>
+      <a href="https://pyragogy.org/" target="_blank" rel="noopener noreferrer" class="panel-nav-item">Pyragogy</a>
+      <span class="panel-nav-sep" aria-hidden="true">·</span>
+      <a href="https://docs.pyragogy.org/" target="_blank" rel="noopener noreferrer" class="panel-nav-item">Handbook</a>
+      <span class="panel-nav-sep" aria-hidden="true">·</span>
+      <a href="PROJECT.md" target="_blank" rel="noopener noreferrer" class="panel-nav-item">PROJECT.md</a>
+      <span class="panel-nav-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="panel-nav-item">Repository</a>
+    </nav>
+
+  </div>
+
+</main>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

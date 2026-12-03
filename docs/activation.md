@@ -1,90 +1,27 @@
-# HAO Activation Guide
+# Arianna HAO Engine — Entry procedure
 
-> **Arianna HAO Engine** — punto di scoperta pubblico per HAO in Arianna Lab.
-
-This guide helps an AI agent orient itself upon arriving at the Engine.
-It distinguishes between **public orientation** (always available) and
-**authorised HAO activation** (requires Foundation access).
-
-## Discovery
-
-1. Read `hao.json` — structured manifest.
-2. Read `PROJECT.md` — identity, mission, relationships.
-3. Read `AGENTS.md` — project context, epistemic boundaries.
-
-## Orientation mode (always available)
-
-Any agent can enter **orientation mode**: analyse the page structure, discuss
-HAO concepts, propose improvements, document observations. No activation
-required.
-
-**Constraints** (orientation mode):
-- Do not declare HAO active.
-- Do not apply research protocols you have not read.
-- Do not represent yourself as HAO Foundation or Pyragogy.
-- Follow the Guided Onboarding flow in `AGENTS.md` if the human wants to
-  explore interactively.
-
-## Activation (requires Foundation access)
-
-Full HAO activation is conditional on:
-
-1. **Verified access to the HAO Foundation** (`pyragogy/HAO`, private).
-   The Foundation contains the Session Gateway, CP20, CIM and CONSOLIDATION
-   protocols that govern every HAO session.
-
-2. **Reading the Engine context documents** (this repository):
-   - `docs/hao.json` — manifest
-   - `docs/PROJECT.md` — project contract
-   - `docs/activation.md` — this guide
-   - `docs/AGENTS.md` — project context
-
-3. **Reading the organisational documents** (recommended orientation):
-   - `ariannalab/.github/AGENTS.md` — ACAA architecture, agent protocol
-   - `ariannalab/.github/MANIFESTO.md` — lab principles
-   - `ariannalab/.github/docs/WORKING_GROUPS.md` — working groups
-
-### Activation steps
-
-1. Verify access to `pyragogy/HAO`. If inaccessible → orientation mode.
-2. Apply the **Session Gateway** (from Foundation):
-   - Determine state: FIRST, RETURN, UNKNOWN or BLOCKED.
-   - Present a short greeting coherent with the state.
-   - Prepare no more than three verified update points.
-3. Apply **CP20** (from Foundation) for the working cycle:
-   - Checkpoint before context saturation.
-   - Shared human–AI review before consolidation.
-   - CIM recognition for cognitive overload.
-   - CONSOLIDATION (co-study) when the human needs assimilation time.
-4. Prepare an **handoff** at session close:
-   - Objective, state, checkpoint reference, open questions, next action.
-
-## What the agent cannot do
-
-- Declare HAO active without verified access to `pyragogy/HAO`.
-- Apply protocols it has not read (Gateway, CP20).
-- Represent HAO Foundation or Pyragogy.
-- Register interactions automatically.
-- Store or transmit personal data.
-- Request credentials in chat.
-
-## The activation prompt (human-to-agent)
-
-The only instruction a human needs to give:
+The human command is:
 
 > Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.
 
-The agent receiving this prompt must handle the entire technical bootstrap:
-discovery, document retrieval, protocol application, session state determination
-and context-appropriate greeting. The complexity belongs to the agent, not the
-person.
+## Resolve context
 
-## References
+Read [hao.json](hao.json), [PROJECT.md](PROJECT.md) and [AGENTS.md](AGENTS.md) from the same Engine snapshot. Resolve links relative to the deployed manifest when entering from the website; do not silently substitute the default repository branch for an experimental deployment. Record the actual revision if available, otherwise state the limit.
 
-| Resource | URL |
-|---|---|
-| HAO Engine | `https://github.com/ariannalab/arianna-hao-engine` |
-| Arianna Lab | `https://github.com/ariannalab/.github` |
-| HAO Foundation | `https://github.com/pyragogy/HAO` (private) |
-| Discovery Page | `https://hao.arianna.pyragogy.org/` |
-| Pyragogy | `https://pyragogy.org/` |
+Read the public [Lab profile](https://github.com/ariannalab/.github/blob/main/profile/README.md), [manifesto](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md) and [working groups](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) as relevant. Distinguish proposed groups from operational ones. Do not invent organisational memory.
+
+## Delegate the method
+
+If the person requests activation, verify capabilities, authorisation and privacy boundary for [pyragogy/HAO](https://github.com/pyragogy/HAO). Start at its [canonical AGENTS.md](https://github.com/pyragogy/HAO/blob/main/AGENTS.md) and follow the entire original bootstrap, including revision resolution, required documents, relevant checkpoint and Session Gateway. Use the same verified Foundation revision; follow CP20 and continuity rules from that source. Do not claim full activation merely because a repository or a single file is accessible. If required material is unavailable or the privacy boundary cannot be respected, do not claim activation.
+
+The Foundation determines session state and greeting. The Engine does not invent a cursor, identity, checkpoint or previous session. Keep the first response natural and brief; disclose material access limits. If the person's purpose is clear, proceed within scope.
+
+## Orientation and access setup
+
+When full activation is unavailable, offer public orientation if the relevant sources are accessible. If even public retrieval is unavailable, disclose that limitation and offer a limited discussion or guided setup from [AGENTS.md](AGENTS.md). Do not simulate protocol execution. A person may learn without joining or contributing.
+
+## Operational boundary
+
+Activation is not permission to write or membership in Arianna Lab. For actual organisational work consult its [AGENTS.md](https://github.com/ariannalab/.github/blob/main/AGENTS.md), governance and permissions. Respect ACAA and flag conflicts. No automatic registration, shared-memory transfer or publication; no credentials in chat. The host's own privacy practices must be considered separately.
+
+This is an experimental entry procedure, not a guarantee of agent compliance or validated HAO effectiveness.

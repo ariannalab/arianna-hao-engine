@@ -68,7 +68,7 @@
 <link href="assets/css/base.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/layout.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/components.css?v=hao-portable" rel="stylesheet"/>
-<link href="assets/css/curiosity.css" rel="stylesheet">
+<link href="assets/css/curiosity.css?v=agent-entry" rel="stylesheet">
 </head>
 <body>
 
@@ -86,7 +86,7 @@
       </a>
     <nav class="public-nav" aria-label="Navigazione principale">
       <a href="#scopri">Il progetto</a>
-      <a href="#prova">Prova</a>
+      <a href="#prova">Collega l’assistente</a>
       <a href="#partecipa">Partecipa</a>
     </nav>
   </div>
@@ -99,55 +99,17 @@
       <div>
         <p class="hero__label">Pyragogy · Arianna Lab</p>
         <h1 id="hero-title">Dove ci porterà oggi la nostra <em>curiosità?</em></h1>
-        <p class="lead">Prendi una domanda che ti interessa. Prova a guardarla da un’altra parte e scopri che cosa cambia.</p>
+        <p class="lead">Porta una domanda al tuo assistente. Collegalo ad Arianna Lab per conoscere il progetto e, se hai accesso alla Foundation, avviare HAO.</p>
         <a class="curiosity-link" href="#scopri">Scopri il progetto <span aria-hidden="true">↓</span></a>
       </div>
       <section id="prova" class="notebook" aria-labelledby="notebook-title">
-        <h2 id="notebook-title" tabindex="-1">Una domanda, per cominciare</h2>
-        <noscript><p>Puoi fare l’esercizio su carta. Scrivi la domanda, immagina una risposta provvisoria, poi cerca qualcosa che potrebbe farti cambiare idea. Annota il prossimo passo.</p></noscript>
-        <div id="exercise" hidden>
-          <div class="exercise-stage" data-stage>
-            <label for="curiosity-question">Che cosa vorresti capire meglio?</label>
-            <textarea id="curiosity-question" rows="3" maxlength="1600" placeholder="Per esempio: come faccio a ricordare quello che leggo?"></textarea>
-            <div class="exercise-actions">
-              <button type="button" class="cta" data-next>Parti dalla tua domanda</button>
-              <button type="button" class="mc-btn" id="curiosity-example">Prova con un esempio</button>
-            </div>
-          </div>
-          <div class="exercise-stage" data-stage hidden>
-            <p class="working-question"></p>
-            <label for="curiosity-idea">Che risposta daresti oggi?</label>
-            <p id="idea-hint">Scrivi la tua prima spiegazione. Anche un dubbio va bene.</p>
-            <textarea id="curiosity-idea" rows="3" maxlength="1600" aria-describedby="idea-hint"></textarea>
-            <div class="exercise-actions">
-              <button type="button" class="cta" data-next>Metti alla prova l’idea</button>
-              <button type="button" class="mc-btn" data-back>Indietro</button>
-            </div>
-          </div>
-          <div class="exercise-stage" data-stage hidden>
-            <p class="working-question"></p>
-            <label for="curiosity-check">Che cosa potrebbe farti cambiare idea?</label>
-            <p id="check-hint">Cerca un controesempio, una fonte da verificare o una piccola prova concreta.</p>
-            <textarea id="curiosity-check" rows="3" maxlength="1600" aria-describedby="check-hint"></textarea>
-            <div class="exercise-actions">
-              <button type="button" class="cta" data-next>Rileggi il percorso</button>
-              <button type="button" class="mc-btn" data-back>Indietro</button>
-            </div>
-          </div>
-          <div class="exercise-stage" data-stage hidden>
-            <h3>Il tuo punto della situazione</h3>
-            <textarea id="curiosity-summary" rows="7" readonly aria-label="Riepilogo dell’esercizio"></textarea>
-            <p>Puoi fermarti qui, tenere una copia o usare il riepilogo per continuare nel tuo assistente.</p>
-            <div class="exercise-actions">
-              <button type="button" class="cta" id="curiosity-save">Scarica gli appunti</button>
-              <button type="button" class="mc-btn" id="curiosity-copy">Copia gli appunti</button>
-              <button type="button" class="mc-btn" data-back>Indietro</button>
-            </div>
-            <a class="curiosity-link" href="#accesso">Continua con un assistente</a>
-          </div>
-          <p id="exercise-status" role="status"></p>
-          <p class="notebook-note">Qui puoi provare senza account. Gli appunti restano in questa scheda finché scegli di copiarli o scaricarli. Evita dati personali o sanitari.</p>
-        </div>
+        <h2 id="notebook-title">Collega il tuo assistente</h2>
+        <ol class="setup-steps">
+          <li><strong>Collega GitHub.</strong> Usa l’integrazione del tuo assistente e accedi con il tuo account GitHub. <a href="#istruzioni-github">Vedi come fare</a>.</li>
+          <li><strong>Aggiungi Arianna Lab.</strong> Seleziona <a href="https://github.com/ariannalab/.github"><code>ariannalab/.github</code></a>, la repo pubblica del laboratorio.</li>
+          <li><strong>Per attivare HAO, aggiungi la Foundation.</strong> <a href="https://github.com/pyragogy/HAO"><code>pyragogy/HAO</code></a> è privata. Serve che il tuo account e l’integrazione abbiano il permesso di leggerla. Per iniziare basta la lettura.</li>
+        </ol>
+        <a class="cta" href="#accesso">Apri il prompt di avvio</a>
       </section>
     </section>
 
@@ -158,7 +120,7 @@
       </div>
       <div>
         <p>Pyragogy studia come persone e assistenti artificiali possono imparare attraverso il confronto. HAO è il metodo di collaborazione in sperimentazione. Arianna Lab lo esplora nel contesto della continuità della cura.</p>
-        <p>L’esercizio qui sopra è un primo assaggio. Una domanda iniziale, un’idea da mettere alla prova, un momento per rileggere il percorso.</p>
+        <p>Puoi leggere il progetto e seguire le discussioni pubbliche anche senza collegare un assistente.</p>
         <a class="curiosity-link" href="PROJECT.md">Leggi del progetto</a>
         <a class="curiosity-link" href="https://arianna.pyragogy.org/">Esplora Arianna.ai</a>
       </div>
@@ -167,10 +129,10 @@
     <section id="accesso" class="editorial-section" aria-labelledby="assistant-title">
       <div>
         <p class="hero__label">Con un assistente AI</p>
-        <h2 id="assistant-title">Porta avanti la tua domanda</h2>
+        <h2 id="assistant-title">Avvia HAO</h2>
       </div>
       <div>
-        <p>Il prompt contiene una traccia introduttiva per lavorare insieme nella chat. Per continuare l’esercizio, aggiungi tu gli appunti che vuoi condividere. Il servizio che scegli può richiedere un account.</p>
+        <p>Apri una nuova chat con i pulsanti qui sotto, oppure usa «Copia prompt» per incollarlo nella chat dove hai già aggiunto le repo. L’assistente verifica quali documenti può leggere e ti dice se può completare l’avvio.</p>
             <div class="mode-card__actions">
               <button class="mc-btn" data-assistant="chatgpt" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.5 8.5c0-3.3-2.7-6-6-6-2.5 0-4.6 1.5-5.5 3.7-1.1-.4-2.3-.6-3.5-.6-4.1 0-7.5 3.1-7.5 7s3.4 7 7.5 7c1.3 0 2.5-.3 3.6-.8.8.6 1.7 1 2.6 1.3.3-1 .9-1.8 1.7-2.4.7-.5 1.5-.9 2.4-1 2.2-.5 3.7-2.5 3.7-4.8 0-.4 0-.7-.1-1.1 1.1-.7 1.8-1.9 1.8-3.3zM15.4 4.2c1.6 0 3 1.3 3 3 0 .2 0 .4-.1.5-.9-.6-2-1-3.2-1.2-.7-1.2-1.8-2.2-3-2.8.7-.3 1.5-.5 2.3-.5zm-9.4 9.4c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 1-.9 1.7-2 1.7zm3.5 4.7c-1.6 0-3-1-3-2.3 0-1.3 1.4-2.3 3-2.3s3 1 3 2.3c0 1.3-1.4 2.3-3 2.3zm3.5-5.9c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 .9-.9 1.7-2 1.7z"/></svg><span>ChatGPT</span></button>
               <button class="mc-btn" data-assistant="gemini" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9Z"/></svg><span>Gemini</span></button>
@@ -181,17 +143,31 @@
             <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
             <details id="promptDetails" class="mode-card__hint">
               <summary>Mostra il prompt</summary>
-              <textarea id="activationPrompt" aria-label="Prompt HAO" rows="8" readonly>Lavora con me in questa chat seguendo le pratiche di base di HAO (Human–Agentic Orchestration), il metodo di Pyragogy per imparare e costruire conoscenza insieme.
+              <textarea id="activationPrompt" aria-label="Prompt HAO" rows="8" readonly>Aiutami a entrare in Arianna Lab e, se ho accesso alla Foundation, ad attivare HAO. Lavora in sola lettura.
 
-Se il mio obiettivo è già chiaro, inizia a lavorarci. Altrimenti chiedimi soltanto su cosa voglio lavorare, con una frase naturale. Evita preamboli, elenchi di regole e annunci di attivazione. Distingui fatti, ipotesi e decisioni quando serve, adatta la profondità al mio riscontro e metti alla prova le idee. Se chiedo #CP20 o chiudiamo un blocco, confronta ciò che è emerso nella chat e chiedimi cosa confermare, correggere o lasciare aperto.
+Apri ariannalab/.github e verifica la lettura di profile/README.md. Usa il profilo per spiegarmi in una frase che cosa fa il laboratorio. Se non riesci a leggerlo, dimmi quale accesso o strumento manca e guidami un passo alla volta se ti chiedo aiuto. Non chiedere credenziali o token.
 
-Quando chiedo di riprendere un lavoro precedente o consultare i protocolli, suggerisci il collegamento facoltativo di GitHub alla repo privata https://github.com/pyragogy/HAO. Offrimi aiuto un passo alla volta se lo desidero. Se scelgo di collegarla, verifica di poter leggere main e segui AGENTS.md e il Session Gateway prima di dichiarare completato l’avvio della Foundation. Se l’accesso manca, descrivi il limite quando è rilevante e continua usando questa chat. Usa accessi autorizzati in sola lettura, senza chiedere token. Non inventare memoria, permessi o checkpoint.</textarea>
+Per attivare HAO, verifica che puoi leggere la repo privata https://github.com/pyragogy/HAO. Parti da AGENTS.md su main e completa il bootstrap e il Session Gateway. Indica la revisione e l’ultimo checkpoint che hai verificato. Se la Foundation non è accessibile o il bootstrap si ferma, dichiara il limite. Se hai letto i documenti pubblici, possiamo orientarci su Arianna Lab. Non dichiarare HAO attivo finché il bootstrap non è completato.
+
+Se ti ho già dato una domanda, affrontala nel perimetro disponibile. Altrimenti chiedimi soltanto su cosa voglio lavorare.</textarea>
             </details>
-        <details class="assistant-help">
-          <summary>Come scelgo un assistente?</summary>
-          <p>Scegli quello che conosci già. Puoi usare anche «Copia prompt» e incollarlo in una chat a tua scelta. L’esercizio sopra funziona direttamente qui.</p>
-          <p>Per terminale o voce usa un assistente che accetti il prompt in quell’interfaccia. Le capacità e i permessi dipendono dall’assistente.</p>
-        </details>
+        <section id="istruzioni-github" class="provider-guide" aria-labelledby="provider-title">
+          <h3 id="provider-title">Dove collego GitHub?</h3>
+          <details class="assistant-help">
+            <summary>Claude</summary>
+            <p>Nella chat, apri <strong>+</strong> e scegli <strong>Aggiungi da GitHub</strong>. Cerca la repo o incolla il suo URL. Aggiungi Arianna Lab e, se autorizzata, la Foundation. Poi invia il prompt nella stessa chat.</p>
+            <a class="curiosity-link" href="https://support.claude.com/it/articles/10167454-usa-l-integrazione-github">Guida Claude</a>
+          </details>
+          <details class="assistant-help">
+            <summary>ChatGPT</summary>
+            <p>Apri <strong>Impostazioni → Plugin → GitHub</strong> e collega l’account. Seleziona le repo da autorizzare. Torna a una chat o modalità che rende disponibile GitHub e invia il prompt.</p>
+            <a class="curiosity-link" href="https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt">Guida ChatGPT</a>
+          </details>
+          <details class="assistant-help">
+            <summary>Gemini o un altro assistente</summary>
+            <p>Verifica se la chat che stai usando offre accesso a GitHub e alle repo private. Se manca l’accesso, puoi leggere i materiali pubblici di Arianna Lab e usare il prompt per orientarti. Per attivare HAO serve un ambiente che possa leggere la Foundation.</p>
+          </details>
+        </section>
       </div>
     </section>
 
@@ -266,6 +242,5 @@ Quando chiedo di riprendere un lavoro precedente o consultare i protocolli, sugg
 </footer>
 
 <script src="assets/js/app.js?v=hao-prefill"></script>
-<script src="assets/js/curiosity.js"></script>
 </body>
 </html>

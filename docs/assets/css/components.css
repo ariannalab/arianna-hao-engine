@@ -1,591 +1,323 @@
-/* Arianna HAO Engine — Components (panel, modes grid, join)
-   Derived from Pyragogy.org (MIT · FTG-003 / Fabrizio Terzi).
-   Adapted for Arianna HAO Engine — Human–Agentic Orchestration.
+/* Arianna HAO Engine — Components (Accessible Light)
    ============================================================ */
 
-/* --- Live dot --- */
-.live-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: rgb(var(--ai));
-    box-shadow: 0 0 10px rgba(var(--ai), 0.9);
-    animation: livePulse 2.4s ease-in-out infinite;
-}
-
-@keyframes livePulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50%      { opacity: 0.35; transform: scale(0.8); }
-}
-
-/* ================================================================
-   PANNELLO UNICO CENTRALE
-   ================================================================ */
-
-.panel {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: clamp(1.5rem, 3.5vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem);
-    border-radius: 14px;
-    border: 1px solid rgba(var(--ghost), 0.07);
-    background: rgba(255, 255, 255, 0.015);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.015),
-                0 24px 80px -24px rgba(0, 0, 0, 0.7);
-    width: 100%;
-    max-width: 38rem;
-    transition: border-color 0.6s ease, box-shadow 0.6s ease;
-}
-
-.panel:hover {
-    border-color: rgba(var(--ghost), 0.10);
-}
-
-/* --- Icona marchio --- */
-.panel-icon {
-    margin-bottom: 1rem;
-    opacity: 0.75;
-}
-
-/* --- Titolo --- */
-.panel-title {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-    margin: 0 0 1rem;
-}
-
-.panel-arianna {
-    font-family: var(--font-serif);
-    font-weight: 380;
-    font-size: clamp(28px, 5vw, 48px);
-    line-height: 1.02;
-    letter-spacing: -0.015em;
-    color: rgba(var(--ghost), 0.96);
-    text-wrap: balance;
-}
-
-.panel-sub {
-    font-family: var(--font-sans);
-    font-weight: 500;
-    font-size: clamp(10px, 1.2vw, 13px);
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: rgba(var(--ghost), 0.50);
-}
-
-.panel-sub::before,
-.panel-sub::after {
-    content: '';
-    display: inline-block;
-    width: 0.5rem;
-    height: 1px;
-    background: rgba(var(--ghost), 0.20);
-    vertical-align: middle;
-    margin: 0 0.5rem;
-}
-
-/* --- Citazione --- */
-.panel-quote {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-weight: 380;
-    font-size: clamp(16px, 2.4vw, 24px);
-    line-height: 1.2;
-    color: rgba(var(--ghost), 0.70);
-    margin: 0 0 1.5rem;
-    text-wrap: balance;
-    letter-spacing: -0.01em;
-}
-
-/* ================================================================
-   GRIGLIA MODALITÀ 2×2
-   ================================================================ */
-
-.modes-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.75rem;
-    width: 100%;
-    max-width: 34rem;
-    margin-bottom: 1.5rem;
-}
-
-/* --- Card singola --- */
+/* === Mode Card === */
 .mode-card {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 0.4rem;
-    padding: 1rem 0.75rem;
-    border-radius: 10px;
-    border: 1px solid rgba(var(--ghost), 0.06);
-    background: rgba(255, 255, 255, 0.01);
-    transition: border-color 0.4s ease, background 0.4s ease, transform 0.3s ease;
-    position: relative;
+    padding: var(--space-md);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .mode-card:hover {
-    border-color: rgba(var(--ghost), 0.12);
-    background: rgba(255, 255, 255, 0.025);
-    transform: translateY(-1px);
+    border-color: var(--border-strong);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.mode-card__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.mode-card__icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    color: var(--text-secondary);
+}
+
+.mode-card__icon svg {
+    width: 100%;
+    height: 100%;
 }
 
 /* Accento colore per tipo */
-.mode-card-ai .mode-icon { color: rgba(var(--ai), 0.8); }
-.mode-card-cli .mode-icon { color: rgba(var(--ghost), 0.55); }
-.mode-card-web .mode-icon { color: rgba(var(--human), 0.8); }
-.mode-card-voice .mode-icon { color: rgba(var(--human), 0.6); }
+.mode-card--ai .mode-card__icon { color: var(--accent-blue); }
+.mode-card--cli .mode-card__icon { color: var(--accent-slate); }
+.mode-card--web .mode-card__icon { color: var(--primary); }
+.mode-card--voice .mode-card__icon { color: var(--accent-amber); }
 
-/* Accento bordo per tipo */
-.mode-card-ai:hover { border-color: rgba(var(--ai), 0.25); }
-.mode-card-cli:hover { border-color: rgba(var(--ghost), 0.15); }
-.mode-card-web:hover { border-color: rgba(var(--human), 0.25); }
-.mode-card-voice:hover { border-color: rgba(var(--human), 0.20); }
-
-.mode-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
+.mode-card__title-group {
+    flex: 1;
+    min-width: 0;
 }
 
-.mode-name {
+.mode-card__title {
     font-family: var(--font-sans);
+    font-size: 1rem;
     font-weight: 600;
-    font-size: 12px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: rgba(var(--ghost), 0.80);
+    color: var(--text-main);
+    margin-bottom: 0.15em;
+    line-height: 1.3;
 }
 
-.mode-desc {
-    font-family: var(--font-ui);
-    font-size: 11px;
-    line-height: 1.4;
-    color: rgba(var(--ghost), 0.45);
-    margin: 0;
-    max-width: 22ch;
-}
-
-/* --- Pulsante azione nella card --- */
-.mode-action {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 0.3rem;
-    padding: 7px 16px;
-    border-radius: 2px;
-    font-family: var(--font-sans);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-decoration: none;
-    border: 1px solid rgba(var(--ai), 0.25);
-    background: rgba(var(--ai), 0.05);
-    color: rgba(var(--ghost), 0.80);
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-.mode-action:hover,
-.mode-action:focus-visible {
-    border-color: rgba(var(--ai), 0.50);
-    background: rgba(var(--ai), 0.10);
-    color: rgba(var(--ghost), 0.95);
-    transform: translateY(-1px);
-    outline: none;
-}
-
-.mode-action:active {
-    transform: translateY(0) scale(0.97);
-}
-
-/* --- Pulsante ghost (per card "in preparazione" / "in progettazione") --- */
-.mode-action-ghost {
-    border-color: rgba(var(--ghost), 0.10);
-    background: transparent;
-    color: rgba(var(--ghost), 0.40);
-    cursor: default;
-    pointer-events: none;
-}
-
-.mode-action-ghost:hover {
-    border-color: rgba(var(--ghost), 0.10);
-    background: transparent;
-    color: rgba(var(--ghost), 0.40);
-    transform: none;
-}
-
-/* --- Feedback copia --- */
-.copy-feedback {
-    font-family: var(--font-sans);
-    font-size: 10px;
-    letter-spacing: 0.06em;
-    color: rgb(var(--ai));
-    min-height: 1.1em;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    line-height: 1;
-}
-
-.copy-feedback.visible {
-    opacity: 1;
-}
-
-/* ================================================================
-   JOIN THE LAB
-   ================================================================ */
-
-.join-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-    width: 100%;
-    padding-top: 1.25rem;
-    border-top: 1px solid rgba(var(--ghost), 0.06);
-}
-
-.join-label {
-    font-family: var(--font-sans);
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 0.20em;
-    text-transform: uppercase;
-    color: rgba(var(--ghost), 0.40);
-}
-
-.join-desc {
-    font-family: var(--font-ui);
-    font-size: 12px;
-    line-height: 1.5;
-    color: rgba(var(--ghost), 0.45);
-    max-width: 32ch;
-    margin: 0;
-}
-
-.join-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    margin-top: 0.2rem;
-    padding: 12px 28px;
-    border-radius: 2px;
-    font-family: var(--font-ui);
-    font-size: 14px;
+.mode-card__status {
+    display: inline-block;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.04em;
-    text-decoration: none;
-    border: 1px solid rgba(var(--ghost), 0.12);
-    background: rgba(var(--ghost), 0.03);
-    color: rgba(var(--ghost), 0.75);
-    transition: all 0.4s var(--reveal-ease);
+    text-transform: uppercase;
+    padding: 0.15em 0.5em;
+    border-radius: var(--radius-sm);
+    line-height: 1.4;
 }
 
-.join-btn:hover,
-.join-btn:focus-visible {
-    border-color: rgba(var(--human), 0.50);
-    background: rgba(var(--human), 0.06);
-    color: rgba(var(--ghost), 0.95);
-    box-shadow: 0 0 0 1px rgba(var(--human), 0.15),
-                0 18px 60px -24px rgba(var(--human), 0.5);
-    transform: translateY(-1px);
-    outline: none;
+.mode-card__status--available {
+    background: rgba(23, 78, 64, 0.08);
+    color: var(--primary);
 }
 
-.join-btn:active {
-    transform: translateY(0) scale(0.985);
+.mode-card__status--planned {
+    background: rgba(90, 110, 106, 0.08);
+    color: var(--text-muted);
 }
 
-.join-btn-icon {
-    display: flex;
-    transition: transform 0.3s ease;
+.mode-card__desc {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+    flex: 1;
 }
 
-.join-btn:hover .join-btn-icon {
-    transform: translateX(2px);
-}
-
-/* ================================================================
-   REVEAL ANIMATION
-   ================================================================ */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    animation: reveal 1s var(--reveal-ease) forwards;
-}
-
-@keyframes reveal {
-    to { opacity: 1; transform: translateY(0); }
-}
-
-/* ================================================================
-   REDUCED MOTION
-   ================================================================ */
-
-@media (prefers-reduced-motion: reduce) {
-    .reveal { animation: none; opacity: 1; transform: none; }
-    .live-dot { animation: none; }
-    .mode-card:hover { transform: none; }
-    .mode-action:hover { transform: none; }
-    .mode-action:active { transform: none; }
-    .join-btn:hover { transform: none; }
-    .join-btn:hover .join-btn-icon { transform: none; }
-}
-
-/* ================================================================
-   MOBILE OVERRIDES
-   ================================================================ */
-
-@media (max-width: 640px) {
-    .panel {
-        padding: 1.25rem;
-        border-radius: 12px;
-        max-width: 100%;
-    }
-
-    .panel-arianna {
-        font-size: clamp(24px, 7vw, 36px);
-    }
-
-    .panel-sub {
-        font-size: 10px;
-    }
-
-    .panel-sub::before,
-    .panel-sub::after {
-        width: 0.35rem;
-        margin: 0 0.35rem;
-    }
-
-    .panel-quote {
-        font-size: clamp(15px, 4vw, 20px);
-        margin-bottom: 1.25rem;
-    }
-
-    .modes-grid {
-        gap: 0.5rem;
-    }
-
-    .mode-card {
-        padding: 0.75rem 0.5rem;
-    }
-
-    .mode-desc {
-        font-size: 10px;
-    }
-
-    .mode-action {
-        font-size: 10px;
-        padding: 6px 12px;
-    }
-
-    .join-section {
-        padding-top: 1rem;
-    }
-
-    .join-desc {
-        font-size: 11px;
-    }
-
-    .join-btn {
-        width: 100%;
-        justify-content: center;
-        font-size: 13px;
-        padding: 11px 24px;
-    }
-}
-
-@media (max-width: 420px) {
-    .panel {
-        padding: 1rem 0.75rem;
-    }
-
-    .panel-arianna {
-        font-size: clamp(20px, 6vw, 28px);
-    }
-
-    .modes-grid {
-        gap: 0.4rem;
-    }
-
-    .mode-card {
-        padding: 0.6rem 0.4rem;
-    }
-
-    .mode-name {
-        font-size: 10px;
-    }
-
-    .mode-desc {
-        font-size: 9px;
-    }
-
-    .mode-action {
-        font-size: 9px;
-        padding: 5px 10px;
-    }
-
-    .join-desc {
-        font-size: 10px;
-    }
-}
-
-/* ================================================================
-   ASSISTANT PICKER (AI Assistant mode card)
-   ================================================================ */
-
+/* === Assistant picker (AI Assistant card) === */
 .assistant-picker {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    justify-content: center;
-    width: 100%;
-    margin-top: 0.3rem;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
 }
 
 .assistant-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 6px 14px;
-    border-radius: 2px;
-    font-family: var(--font-ui);
-    font-size: 11px;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    font-size: 0.9375rem;
     font-weight: 600;
-    letter-spacing: 0.03em;
-    text-decoration: none;
-    border: 1px solid rgba(var(--ghost), 0.08);
-    background: rgba(var(--ghost), 0.02);
-    color: rgba(var(--ghost), 0.55);
+    border: 2px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text-secondary);
     cursor: pointer;
-    transition: all 0.3s var(--reveal-ease);
-    line-height: 1;
+    transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+    text-decoration: none;
+    line-height: 1.2;
 }
 
-.assistant-btn:hover,
+.assistant-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
 .assistant-btn:focus-visible {
-    border-color: rgba(var(--ai), 0.40);
-    background: rgba(var(--ai), 0.04);
-    color: rgb(var(--ai));
-    outline: none;
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
 }
 
-.assistant-btn:active {
-    transform: scale(0.97);
+.assistant-btn--copy {
+    border-style: dashed;
+    color: var(--text-muted);
 }
 
-.assistant-btn-copy {
-    border-color: rgba(var(--ghost), 0.06);
-    color: rgba(var(--ghost), 0.35);
-}
-
-.assistant-btn-copy:hover,
-.assistant-btn-copy:focus-visible {
-    border-color: rgba(var(--ghost), 0.18);
-    background: rgba(var(--ghost), 0.03);
-    color: rgba(var(--ghost), 0.65);
+.assistant-btn--copy:hover {
+    border-color: var(--border-strong);
+    color: var(--text-secondary);
+    background: var(--bg);
 }
 
 .assistant-hint {
-    font-family: var(--font-ui);
-    font-size: 9px;
-    letter-spacing: 0.03em;
-    color: rgba(var(--ghost), 0.20);
-    margin: 0.2rem 0 0;
-    line-height: 1;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+    margin: 0 0 0.5rem;
+    line-height: 1.4;
 }
 
-/* ================================================================
-   EXPERIMENTAL NOTE
-   ================================================================ */
+.copy-feedback {
+    font-size: 0.8125rem;
+    color: var(--primary);
+    min-height: 1.25em;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    line-height: 1.4;
+}
 
-.experimental-note {
-    display: flex;
+.copy-feedback.visible {
+    opacity: 1;
+}
+
+/* === Mode action (per Web Explorer e altri CTA) === */
+.mode-action {
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.3rem 0.6rem;
-    border-radius: 2px;
-    background: rgba(var(--ai), 0.02);
-    border: 1px solid rgba(var(--ai), 0.06);
-    margin-bottom: 0.5rem;
-    width: auto;
-}
-
-.experimental-tag {
-    font-family: var(--font-sans);
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: rgb(var(--ai));
-    flex-shrink: 0;
-}
-
-.experimental-text {
-    font-family: var(--font-ui);
-    font-size: 10px;
-    line-height: 1.4;
-    color: rgba(var(--ghost), 0.30);
-}
-
-.experimental-link {
-    color: rgb(var(--ai));
-    text-decoration: none;
+    min-height: 44px;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.9375rem;
     font-weight: 600;
-    transition: color 0.2s ease;
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-sm);
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background var(--transition-fast), border-color var(--transition-fast);
+    line-height: 1.2;
 }
 
-.experimental-link:hover {
-    color: rgba(var(--ghost), 0.65);
-    text-decoration: underline;
+.mode-action:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: #fff;
+    text-decoration: none;
 }
 
-/* ================================================================
-   PANEL NAV (navigazione discreta)
-   ================================================================ */
+.mode-action:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
 
+.mode-action:active {
+    transform: scale(0.98);
+}
+
+/* Ghost action (per modalità in progettazione) */
+.mode-action--ghost {
+    background: transparent;
+    color: var(--text-muted);
+    border-color: var(--border);
+    pointer-events: none;
+    cursor: default;
+}
+
+/* === Join Section === */
+.join-section {
+    margin-top: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.join-section__title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.join-section__desc {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    max-width: 42ch;
+    margin: 0 auto var(--space-md);
+    line-height: 1.6;
+}
+
+.join-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0.75rem 1.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-sm);
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background var(--transition-fast), border-color var(--transition-fast);
+    line-height: 1.2;
+}
+
+.join-btn:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: #fff;
+    text-decoration: none;
+}
+
+.join-btn:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+
+/* === Footer nav inline === */
 .panel-nav {
+    margin-top: var(--space-lg);
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 0.25rem;
-    flex-wrap: wrap;
-    margin-top: 0.5rem;
-    padding-top: 0.8rem;
-    border-top: 1px solid rgba(var(--ghost), 0.04);
-    width: 100%;
+    gap: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
 }
 
-.panel-nav-item {
-    font-family: var(--font-ui);
-    font-size: 10px;
-    letter-spacing: 0.04em;
-    color: rgba(var(--ghost), 0.20);
-    text-decoration: none;
-    transition: color 0.3s ease;
-    padding: 0.2rem 0.3rem;
+.panel-nav a {
+    color: var(--text-secondary);
+    font-weight: 500;
 }
 
-.panel-nav-item:hover,
-.panel-nav-item:focus-visible {
-    color: rgb(var(--ai));
-    outline: none;
+.panel-nav__sep {
+    color: var(--border);
 }
 
-.panel-nav-sep {
-    color: rgba(var(--ghost), 0.08);
-    font-size: 10px;
+/* === Responsive adjustments === */
+@media (max-width: 36rem) {
+    .mode-card {
+        padding: var(--space-sm);
+    }
+
+    .mode-card__header {
+        gap: 0.5rem;
+    }
+
+    .mode-card__icon {
+        width: 1.75rem;
+        height: 1.75rem;
+    }
+
+    .join-section {
+        padding: var(--space-md);
+    }
+
+    .assistant-btn {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.875rem;
+        min-height: 40px;
+    }
 }
 
+@media (max-width: 24rem) {
+    .assistant-picker {
+        flex-direction: column;
+    }
+
+    .assistant-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* === Reduced motion safety === */
 @media (prefers-reduced-motion: reduce) {
-    .assistant-btn:hover { transform: none; }
-    .assistant-btn:active { transform: none; }
+    .mode-card:hover {
+        box-shadow: none;
+        transform: none;
+    }
+
+    .mode-action:active,
+    .join-btn:active {
+        transform: none;
+    }
 }

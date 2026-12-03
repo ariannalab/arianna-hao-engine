@@ -1,35 +1,65 @@
-/* Arianna HAO Engine — Design tokens
-   Derived from Pyragogy.org (MIT · FTG-003 / Fabrizio Terzi).
-   Adapted for Arianna HAO Engine — Human–Agentic Orchestration.
+/* Arianna HAO Engine — Design tokens (Accessible Light)
+   Refactor: accessible, professional, person-centred.
+   Derived from Pyragogy.org visual identity.
    ============================================================ */
 
 :root {
-    /* --- Palette --- */
-    --obsidian: #050505;
-    --ai: 70, 210, 255;         /* freddo — agent artificial */
-    --human: 255, 176, 120;     /* caldo — humano */
-    --ghost: 230, 235, 248;     /* UI / testo */
+    /* --- Palette chiara e accessibile --- */
+    --bg: #F7F9F8;
+    --surface: #FFFFFF;
+    --primary: #174E40;
+    --primary-hover: #1F6A57;
+    --text-main: #263B3A;
+    --text-secondary: #526660;
+    --text-muted: #5A726A;
+    --border: #DCE7E2;
+    --border-strong: #B8C9C2;
+    --focus: #1A6B5A;
 
-    /* --- Easing --- */
-    --reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    /* --- Colori secondari per accento modale --- */
+    --accent-blue: #1B6B8A;
+    --accent-amber: #B87A3A;
+    --accent-green: var(--primary);
+    --accent-slate: #5A6E6A;
+
+    /* --- Opzioni per modalità scura (futura) --- */
+    --link: var(--primary);
+    --link-hover: var(--primary-hover);
+    --code-bg: #EDF1EF;
+
+    /* --- Radius --- */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
 
     /* --- Typography --- */
-    --font-serif: 'Fraunces', Georgia, serif;
+    --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
     --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
-    --font-ui: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    --font-ui: 'Plus Jakarta Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
 
-    /* --- Spacing fluid --- */
+    /* --- Fluid spacing --- */
     --space-xs: clamp(0.25rem, 0.5vw, 0.5rem);
-    --space-sm: clamp(0.5rem, 1vw, 1rem);
-    --space-md: clamp(1rem, 2vw, 1.5rem);
-    --space-lg: clamp(1.5rem, 3vw, 2.5rem);
+    --space-sm: clamp(0.5rem, 1vw, 0.75rem);
+    --space-md: clamp(1rem, 1.5vw, 1.5rem);
+    --space-lg: clamp(1.5rem, 2.5vw, 2.5rem);
     --space-xl: clamp(2rem, 4vw, 3.5rem);
 
-    /* --- Panel --- */
-    --panel-padding: clamp(2rem, 5vw, 3.5rem);
-    --panel-radius: 16px;
-    --panel-border: 1px solid rgba(var(--ghost), 0.08);
+    /* --- Container max-width --- */
+    --content-max: 48rem;
+    --content-wide: 64rem;
 
-    /* --- Layout --- */
-    --stage-max: 40rem;
+    /* --- Transitions --- */
+    --transition-fast: 0.15s ease;
+    --transition-base: 0.25s ease;
+}
+
+/* Riduzione movimento */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }

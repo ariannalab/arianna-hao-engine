@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "mode": "public_orientation",
+  "asOf": "2026-12-03",
+  "sourceRevision": "56ab89096e5f9e1f10d796286b1e832fa0033272",
+  "project": [
+    {
+      "label": "Disponibile",
+      "text": "Arianna.ai è un prototipo esplorabile con dati inventati, dalla vista dell’assistito e del professionista."
+    },
+    {
+      "label": "In costruzione",
+      "text": "Architettura della memoria, criteri di privacy e sicurezza e protocolli di validazione clinica."
+    },
+    {
+      "label": "Prossimo obiettivo",
+      "text": "Avviare il lavoro dei tre gruppi prioritari e definire le specifiche minime per la continuità della cura."
+    }
+  ],
+  "groupsNote": "Le fonti pubbliche descrivono i mandati dei gruppi. Gli incarichi, l’operatività e gli avanzamenti dei singoli gruppi restano da verificare.",
+  "groups": [
+    {
+      "number": "01",
+      "name": "Piattaforma Core",
+      "key": "core",
+      "mandate": "Applicazione e contratti di integrazione",
+      "milestone": "Mappa delle dipendenze",
+      "status": "Mandato proposto",
+      "priority": false
+    },
+    {
+      "number": "02",
+      "name": "Architettura della memoria",
+      "key": "memory",
+      "mandate": "Memoria longitudinale, provenienza, incertezza",
+      "milestone": "RFC di specifica",
+      "status": "Mandato proposto",
+      "priority": true
+    },
+    {
+      "number": "03",
+      "name": "Privacy e sicurezza",
+      "key": "privacy",
+      "mandate": "Threat model, custodia, de-identificazione",
+      "milestone": "Modello delle minacce e test sintetici",
+      "status": "Mandato proposto",
+      "priority": true
+    },
+    {
+      "number": "04",
+      "name": "Validazione clinica",
+      "key": "clinical-research",
+      "mandate": "Utilità, sicurezza e carico di lavoro",
+      "milestone": "Protocollo con revisione qualificata",
+      "status": "Mandato proposto",
+      "priority": true
+    },
+    {
+      "number": "05",
+      "name": "Interoperabilità",
+      "key": "interoperability",
+      "mandate": "FSE/FHIR e scambio di dati",
+      "milestone": "Inventario standard e interfacce",
+      "status": "Mandato proposto",
+      "priority": false
+    },
+    {
+      "number": "06",
+      "name": "Intelligenza locale",
+      "key": "local-ai",
+      "mandate": "Inferenza locale indipendente dal modello",
+      "milestone": "Benchmark sintetico riproducibile",
+      "status": "Mandato proposto",
+      "priority": false
+    },
+    {
+      "number": "07",
+      "name": "Esperienza umana",
+      "key": "human-experience",
+      "mandate": "Usabilità per assistiti, caregiver e clinici",
+      "milestone": "Piano di ricerca su accessibilità e usabilità",
+      "status": "Mandato proposto",
+      "priority": false
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stato del progetto",
+      "url": "https://github.com/ariannalab/.github/blob/56ab89096e5f9e1f10d796286b1e832fa0033272/profile/README.md"
+    },
+    {
+      "label": "Mandati dei gruppi",
+      "url": "https://github.com/ariannalab/.github/blob/56ab89096e5f9e1f10d796286b1e832fa0033272/docs/WORKING_GROUPS.md"
+    }
+  ]
+}

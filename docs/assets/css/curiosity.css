@@ -30,25 +30,11 @@
 }
 .notebook h2, .editorial-section h2 { font-size: clamp(1.65rem, 3.4vw, 2.6rem); }
 .notebook h2 { margin-bottom: 1rem; }
-.exercise-stage label { display: block; font-weight: 700; }
-.exercise-stage textarea {
-  display: block;
-  width: 100%;
-  resize: vertical;
-  font: inherit;
-  color: inherit;
-  background: #fff;
-  padding: .65rem .8rem;
-  border: 1px solid #6b7b72;
-  border-radius: .55rem;
-  margin-block: .55rem .85rem;
-}
-.exercise-stage textarea::placeholder { color: #52635c; }
-.exercise-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
-.exercise-actions button { cursor: pointer; text-align: left; }
-.working-question { margin-bottom: .65rem; overflow-wrap: anywhere; }
-.notebook-note { margin-top: 1rem; font-size: .9rem; color: var(--muted); }
-#exercise-status:not(:empty) { margin-top: .7rem; }
+.setup-steps { margin: 0 0 1.15rem; padding-left: 1.45rem; }
+.setup-steps li + li { margin-top: .75rem; }
+.setup-steps code { overflow-wrap: anywhere; }
+.provider-guide { margin-top: 1.5rem; scroll-margin-top: 1rem; }
+.provider-guide .assistant-help { border-bottom: 1px solid var(--line); }
 .editorial-section {
   border-top: 1px solid var(--line);
   padding-block: clamp(1.5rem, 4vw, 3rem);

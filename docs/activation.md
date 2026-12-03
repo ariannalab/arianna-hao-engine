@@ -4,11 +4,9 @@ The human command is:
 
 > Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.
 
-## Start in the current chat
+## Connect the assistant
 
-Use the self-contained prompt under **Con un assistente AI** on the [HAO Engine page](https://hao.arianna.pyragogy.org/). It starts a local HAO session using only the conversation. Web retrieval and GitHub access are optional at this stage. Work on the person's objective, distinguish evidence from hypotheses, and propose a local checkpoint for human review when appropriate.
-
-Recommend connecting GitHub in read-only mode to the private Foundation when the person wants canonical protocols, checkpoint retrieval or continuity between sessions. Begin with the person’s objective and mention GitHub when it becomes relevant. Avoid announcing activation until the canonical bootstrap has completed. Offer one-step guidance on request. Local HAO does not imply access to shared memory or completion of the Foundation bootstrap.
+The [Engine website](https://hao.arianna.pyragogy.org/) explains how to connect GitHub and provides the startup prompt. Add the public repository [ariannalab/.github](https://github.com/ariannalab/.github) for Lab orientation and the private [pyragogy/HAO](https://github.com/pyragogy/HAO) repository for canonical activation, if the account and its integration are authorised to read it. Reading the Lab profile is enough for public orientation. The Foundation bootstrap determines whether HAO can be activated.
 
 ## Resolve context for Foundation activation
 

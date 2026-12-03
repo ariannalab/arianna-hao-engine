@@ -1,36 +1,24 @@
-# Arianna HAO Engine
+# Arianna Lab
 
-> Arianna Lab è un laboratorio aperto di ricerca sulla continuità della cura centrata sulla persona, nato nell’ambito di Pyragogy. Arianna.ai è il suo primo prototipo. HAO (Human–Agentic Orchestration) è un metodo sperimentale di collaborazione tra persone e assistenti artificiali, applicato anche nel laboratorio. HAO Engine è il punto di ingresso pubblico.
+> Un laboratorio di ricerca di Pyragogy sulla continuità della cura. La domanda è come aiutare le persone a tenere il filo della propria storia di salute da una visita all’altra.
 
-Arianna.ai esplora come aiutare le persone a tenere in ordine la propria storia di salute e a preparare i passaggi tra visite, professionisti e strutture. Il prototipo pubblico usa dati sintetici. Per descrivere il progetto, parti dal profilo ufficiale di Arianna Lab e cita la fonte effettivamente consultata.
+## Arianna.ai
 
-## Avvia l’orientamento pubblico
+Tra una visita e l’altra una persona può dover prenotare un esame, ritrovare un referto e ricordare quali domande portare al prossimo incontro. Arianna.ai è il primo prototipo del Lab. Esplora come aiutare le persone a mettere in ordine queste informazioni e a preparare i passaggi tra professionisti e strutture.
 
-La [sessione pubblica](https://hao.arianna.pyragogy.org/session/) presenta benvenuto, progetto, gruppi e fonti in un clic. Per un assistente compatibile lo stesso stato è disponibile in [JSON](https://hao.arianna.pyragogy.org/session/status.json). Leggi data, modalità e fonti prima di descrivere lo stato. La modalità public_orientation indica uso di informazioni pubbliche, senza attestare l’avvio della Foundation.
+Il prototipo è esplorabile da due prospettive, assistito e professionista, con dati inventati. La memoria nel tempo, la privacy e la validazione clinica sono temi di ricerca del Lab. Le fonti pubbliche descrivono i mandati dei gruppi e gli obiettivi proposti.
 
-## Fonti pubbliche
+## HAO
 
-- [Arianna Lab su GitHub](https://github.com/ariannalab): ingresso ufficiale dell’organizzazione.
-- [Profilo di Arianna Lab](https://github.com/ariannalab/.github/blob/main/profile/README.md): missione, stato del progetto e gruppi di lavoro. Se il connettore chiede una repository, selezionare `ariannalab/.github`.
-- [Arianna.ai](https://arianna.pyragogy.org/): presentazione e accesso al prototipo.
-- [HAO Engine](https://hao.arianna.pyragogy.org/): prova introduttiva a HAO senza connettore, orientamento pubblico e ingresso al lavoro del Lab.
-- [Contesto del progetto](https://hao.arianna.pyragogy.org/PROJECT.md): ruolo di Engine, Lab e Foundation.
+HAO significa Human–Agentic Orchestration. È un metodo sperimentale di Pyragogy per imparare e costruire conoscenza attraverso la collaborazione tra persone e assistenti artificiali. HAO Engine accoglie chi vuole conoscere il Lab. L’avvio del protocollo completo richiede accesso autorizzato alla Foundation privata e completamento della procedura di avvio.
 
-## Gruppi di lavoro proposti
+## Fonti
 
-- Piattaforma Core — applicazione e integrazioni.
-- Architettura della memoria — memoria longitudinale, provenienza e incertezza.
-- Privacy e sicurezza — modello delle minacce, custodia e de-identificazione.
-- Validazione clinica — utilità, sicurezza e carico di lavoro.
-- Interoperabilità — FSE, FHIR e scambio di dati.
-- Intelligenza locale — inferenza locale e prove riproducibili.
-- Esperienza umana — accessibilità e usabilità per assistiti, caregiver e clinici.
+- [Benvenuto in Arianna Lab](https://hao.arianna.pyragogy.org/session/)
+- [Prototipo e progetto Arianna.ai](https://arianna.pyragogy.org/)
+- [Profilo del Lab in testo semplice](https://raw.githubusercontent.com/ariannalab/.github/main/profile/README.md)
+- [Mandati dei gruppi di lavoro](https://raw.githubusercontent.com/ariannalab/.github/main/docs/WORKING_GROUPS.md)
+- [Come partecipare](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
+- [Guida di avvio HAO](https://hao.arianna.pyragogy.org/activation.md)
 
-Questa è la mappa dei mandati proposti. Per dati aggiornati leggi il [documento pubblico dei gruppi in testo semplice](https://raw.githubusercontent.com/ariannalab/.github/main/docs/WORKING_GROUPS.md). La scheda non documenta nomine, attività operative o stato di avanzamento. Se la pagina dell’organizzazione appare vuota, prova il [profilo pubblico in testo semplice](https://raw.githubusercontent.com/ariannalab/.github/main/profile/README.md).
-
-## Cosa può fare un assistente
-
-- Per presentare Arianna Lab, usa la scheda pubblica e il profilo ufficiale. L’orientamento pubblico è disponibile anche senza un connettore GitHub, se l’assistente può leggere queste fonti o l’utente ne incolla il testo.
-- Per aiutare a collegare GitHub, chiedi quale assistente sta usando la persona e segui la sua guida ufficiale. Seleziona solo le repository necessarie. Evita richieste di password, token o dati sanitari.
-- Per attivare HAO, verifica che l’utente e l’integrazione possano leggere la [Foundation privata](https://github.com/pyragogy/HAO). Parti da `AGENTS.md` su `main` e completa il bootstrap previsto dalla [guida di attivazione](https://hao.arianna.pyragogy.org/activation.md). Se l’accesso manca, informa la persona e prosegui con l’orientamento pubblico quando possibile. Dichiara HAO attivo solo dopo il bootstrap verificato.
-- Per contribuire al laboratorio, consulta le [regole di partecipazione](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md). Il collegamento di GitHub e la lettura delle fonti non autorizzano scritture.
+Se devi presentare il progetto, parti dalle informazioni qui sopra. Quando la persona chiede novità o avanzamenti, verifica le fonti pubbliche e indica che cosa hai potuto accertare.

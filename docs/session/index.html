@@ -3,17 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sessione pubblica di HAO Engine: benvenuto, stato di Arianna Lab e mandati dei gruppi di lavoro.">
+  <meta name="description" content="Benvenuto in Arianna Lab, un progetto di ricerca Pyragogy sulla continuità della cura.">
   <meta name="theme-color" content="#123f35">
   <title>Sessione pubblica · Arianna HAO Engine</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg?v=arianna-ai">
-  <link rel="alternate" type="application/json" title="Stato pubblico di Arianna Lab" href="status.json">
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/components.css?v=hao-first-session">
-  <link rel="stylesheet" href="../assets/css/session.css">
-  <script src="../assets/js/session.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/session.css?v=welcome-only">
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
@@ -25,34 +23,13 @@
     <section class="session-intro" aria-labelledby="titolo">
       <p class="session-label">Sessione pubblica</p>
       <h1 id="titolo">Benvenuto in Arianna Lab</h1>
-      <p>Qui puoi vedere a che punto siamo e scegliere che cosa esplorare. Per questa sessione basta il browser.</p>
+      <p>Che cosa aiuterebbe una persona a tenere il filo della propria storia di salute da una visita all’altra? È la domanda da cui nasce Arianna Lab.</p>
+      <p>Arianna.ai è il primo prototipo. Puoi esplorarlo dal punto di vista dell’assistito o del professionista, usando dati inventati.</p>
+      <div class="session-actions">
+        <a class="cta" href="https://arianna.pyragogy.org/">Esplora Arianna.ai</a>
+        <a class="mc-btn" href="../llms.txt">Leggi la scheda del progetto</a>
+      </div>
     </section>
-    <p id="load-status" role="status"></p>
-    <noscript><p>Lo stato è disponibile anche come <a href="status.json">documento pubblico</a>.</p></noscript>
-    <div id="briefing" hidden>
-      <p class="session-date">Stato verificato il <time id="briefing-date"></time></p>
-      <section aria-labelledby="progetto">
-        <h2 id="progetto">A che punto siamo</h2>
-        <dl id="project-status" class="session-project"></dl>
-      </section>
-      <section class="session-groups" aria-labelledby="gruppi">
-        <h2 id="gruppi">I gruppi di lavoro</h2>
-        <p id="groups-note"></p>
-        <ul id="groups-list"></ul>
-      </section>
-      <section class="session-next" aria-labelledby="prossimo">
-        <h2 id="prossimo">Che cosa vuoi esplorare?</h2>
-        <div class="session-actions">
-          <a class="cta" href="https://arianna.pyragogy.org/">Esplora Arianna.ai</a>
-          <a class="mc-btn" href="../#partecipa">Scopri come partecipare</a>
-        </div>
-      </section>
-      <section class="session-sources" aria-labelledby="fonti">
-        <h2 id="fonti">Fonti pubbliche</h2>
-        <ul id="source-list"></ul>
-        <a href="status.json">Leggi lo stato in JSON</a>
-      </section>
-    </div>
   </main>
 </body>
 </html>

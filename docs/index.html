@@ -67,7 +67,7 @@
 <link href="assets/css/base.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/layout.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/components.css?v=hao-portable" rel="stylesheet"/>
-<link href="assets/css/curiosity.css?v=agent-entry" rel="stylesheet">
+<link href="assets/css/curiosity.css?v=public-and-return" rel="stylesheet">
 </head>
 <body>
 
@@ -85,7 +85,7 @@
       </a>
     <nav class="public-nav" aria-label="Navigazione principale">
       <a href="#scopri">Il progetto</a>
-      <a href="#prova">Collega l’assistente</a>
+      <a href="#accesso">Usa un assistente</a>
       <a href="#partecipa">Partecipa</a>
     </nav>
   </div>
@@ -99,16 +99,14 @@
         <p class="hero__label">Pyragogy · Arianna Lab</p>
         <h1 id="hero-title">Dove ci porterà oggi la nostra <em>curiosità?</em></h1>
         <p class="lead">Scopri Arianna Lab e come lavoriamo con l’intelligenza artificiale. Se usi già un assistente AI, qui trovi come collegarlo al progetto e iniziare.</p>
-        <a class="curiosity-link" href="#scopri">Scopri il progetto <span aria-hidden="true">↓</span></a>
+        <a class="cta" href="#accesso" data-entry="public">Fatti spiegare Arianna Lab</a>
+        <a class="curiosity-link" href="#scopri">Leggi del progetto</a>
       </div>
       <section id="prova" class="notebook" aria-labelledby="notebook-title">
-        <h2 id="notebook-title">Collega il tuo assistente</h2>
-        <ol class="setup-steps">
-          <li><strong>Collega GitHub.</strong> Usa l’integrazione del tuo assistente e accedi con il tuo account GitHub. <a href="#istruzioni-github">Vedi come fare</a>.</li>
-          <li><strong>Trova Arianna Lab.</strong> Parti da <a href="https://github.com/ariannalab">github.com/ariannalab</a>. Se il connettore ti chiede una repository, scegli <code>ariannalab/.github</code>.</li>
-          <li><strong>Per attivare HAO, aggiungi la Foundation.</strong> <a href="https://github.com/pyragogy/HAO"><code>pyragogy/HAO</code></a> è privata. Serve che il tuo account e l’integrazione abbiano il permesso di leggerla. Per iniziare basta la lettura.</li>
-        </ol>
-        <a class="cta" href="#accesso">Apri il prompt di avvio</a>
+        <h2 id="notebook-title">Riprendi il lavoro</h2>
+        <p>Chiedi al tuo assistente che cosa è cambiato in Arianna Lab, quali decisioni sono aperte e da dove puoi ripartire.</p>
+        <a class="cta curiosity-return" href="#accesso" data-entry="collaborator">Riprendi il lavoro</a>
+        <a class="curiosity-link" href="#istruzioni-github">Come collegare GitHub</a>
       </section>
     </section>
 
@@ -126,13 +124,18 @@
       </div>
     </section>
 
-    <section id="accesso" class="editorial-section" aria-labelledby="assistant-title">
+    <section id="accesso" class="editorial-section" aria-labelledby="assistant-title" tabindex="-1">
       <div>
         <p class="hero__label">Con un assistente AI</p>
-        <h2 id="assistant-title">Avvia HAO</h2>
+        <h2 id="assistant-title">Apri il tuo assistente</h2>
       </div>
       <div>
-        <p>Apri una nuova chat con i pulsanti qui sotto, oppure usa «Copia prompt» per incollarlo nella chat dove hai già aggiunto le repo. L’assistente verifica quali documenti può leggere e ti dice se può completare l’avvio.</p>
+        <fieldset class="entry-options">
+          <legend>Scegli da dove partire</legend>
+          <label><input type="radio" name="entry-mode" value="public" checked> Fatti spiegare Arianna Lab</label>
+          <label><input type="radio" name="entry-mode" value="collaborator"> Riprendi il lavoro</label>
+        </fieldset>
+        <p id="entry-hint">Il prompt include una descrizione del progetto. Puoi usarlo anche in una chat senza connettore o accesso al web.</p>
             <div class="mode-card__actions">
               <button class="mc-btn" data-assistant="chatgpt" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.5 8.5c0-3.3-2.7-6-6-6-2.5 0-4.6 1.5-5.5 3.7-1.1-.4-2.3-.6-3.5-.6-4.1 0-7.5 3.1-7.5 7s3.4 7 7.5 7c1.3 0 2.5-.3 3.6-.8.8.6 1.7 1 2.6 1.3.3-1 .9-1.8 1.7-2.4.7-.5 1.5-.9 2.4-1 2.2-.5 3.7-2.5 3.7-4.8 0-.4 0-.7-.1-1.1 1.1-.7 1.8-1.9 1.8-3.3zM15.4 4.2c1.6 0 3 1.3 3 3 0 .2 0 .4-.1.5-.9-.6-2-1-3.2-1.2-.7-1.2-1.8-2.2-3-2.8.7-.3 1.5-.5 2.3-.5zm-9.4 9.4c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 1-.9 1.7-2 1.7zm3.5 4.7c-1.6 0-3-1-3-2.3 0-1.3 1.4-2.3 3-2.3s3 1 3 2.3c0 1.3-1.4 2.3-3 2.3zm3.5-5.9c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 .9-.9 1.7-2 1.7z"/></svg><span>ChatGPT</span></button>
               <button class="mc-btn" data-assistant="gemini" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9Z"/></svg><span>Gemini</span></button>
@@ -143,13 +146,16 @@
             <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
             <details id="promptDetails" class="mode-card__hint">
               <summary>Mostra il prompt</summary>
-              <textarea id="activationPrompt" aria-label="Prompt HAO" rows="8" readonly>Aiutami a entrare in Arianna Lab e, se ho accesso alla Foundation, ad attivare HAO. Lavora in sola lettura.
+              <textarea id="publicPrompt" aria-label="Prompt per conoscere Arianna Lab" rows="8" readonly>Spiegami in italiano, con parole semplici, che cos’è Arianna Lab. Usa questo contesto anche se non puoi aprire link.
 
-Apri ariannalab/.github e verifica la lettura di profile/README.md. Usa il profilo per spiegarmi in una frase che cosa fa il laboratorio. Se non riesci a leggerlo, dimmi quale accesso o strumento manca e guidami un passo alla volta se ti chiedo aiuto. Non chiedere credenziali o token.
+Arianna Lab è un laboratorio aperto di ricerca sulla continuità della cura centrata sulla persona, nato nell’ambito di Pyragogy. Studia come aiutare le persone a tenere in ordine la propria storia di salute e a preparare i passaggi tra visite, professionisti e strutture. Arianna.ai è il primo prototipo: oggi si può esplorare con dati sintetici, da due punti di vista, assistito e professionista. L’architettura della memoria, i criteri di privacy e sicurezza e la validazione clinica sono in costruzione. I gruppi hanno mandati proposti: verifica il loro stato prima di attribuire attività. HAO (Human–Agentic Orchestration) è un metodo sperimentale di collaborazione tra persone e assistenti artificiali, applicato anche nel laboratorio.
 
-Per attivare HAO, verifica che puoi leggere la repo privata https://github.com/pyragogy/HAO. Parti da AGENTS.md su main e completa il bootstrap e il Session Gateway. Indica la revisione e l’ultimo checkpoint che hai verificato. Se la Foundation non è accessibile o il bootstrap si ferma, dichiara il limite. Se hai letto i documenti pubblici, possiamo orientarci su Arianna Lab. Non dichiarare HAO attivo finché il bootstrap non è completato.
+Se puoi navigare, parti da https://hao.arianna.pyragogy.org/llms.txt e verifica le notizie più recenti sul profilo pubblico di https://github.com/ariannalab. Cita le fonti che hai effettivamente letto. Se non puoi navigare, usa il contesto qui sopra e indica che è una panoramica. In poche frasi distingui lo scopo del Lab, che cosa posso esplorare oggi e che cosa resta da costruire. Se ti ho fatto una domanda, rispondi a quella.</textarea>
+              <textarea id="collaboratorPrompt" aria-label="Prompt per riprendere il lavoro" rows="8" readonly>Aiutami a riprendere il lavoro in Arianna Lab, in sola lettura. Il contesto ufficiale è https://github.com/ariannalab e la repository del laboratorio è ariannalab/.github.
 
-Se ti ho già dato una domanda, affrontala nel perimetro disponibile. Altrimenti chiedimi soltanto su cosa voglio lavorare.</textarea>
+Verifica le fonti che puoi leggere. Parti da profile/README.md, poi consulta i documenti del gruppo pertinente e, se disponibili, le issue, le pull request o i checkpoint pertinenti. Fammi un breve punto con data e fonti: che cosa è avanzato, quali decisioni sono ancora aperte e quale prossimo passo posso valutare. Per dire che qualcosa è cambiato, usa un riferimento precedente verificabile; altrimenti descrivi lo stato attuale. Se manca accesso, indicami quale fonte manca e usa i documenti pubblici disponibili.
+
+Se ti chiedo di attivare HAO e hai accesso autorizzato alla Foundation privata https://github.com/pyragogy/HAO, parti da AGENTS.md su main e completa il bootstrap e il Session Gateway. Indica revisione e ultimo checkpoint verificati. Dichiara HAO attivo solo dopo il completamento. Non chiedere credenziali o token. Per co-creare, aiutami a preparare una proposta o una bozza; qualsiasi scrittura richiede un’autorizzazione esplicita.</textarea>
             </details>
         <section id="istruzioni-github" class="provider-guide" aria-labelledby="provider-title">
           <h3 id="provider-title">Dove collego GitHub?</h3>
@@ -266,6 +272,6 @@ Se ti ho già dato una domanda, affrontala nel perimetro disponibile. Altrimenti
   </div>
 </footer>
 
-<script src="assets/js/app.js?v=hao-prefill"></script>
+<script src="assets/js/app.js?v=public-and-return"></script>
 </body>
 </html>

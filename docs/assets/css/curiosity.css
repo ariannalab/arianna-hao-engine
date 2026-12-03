@@ -50,3 +50,18 @@
 @media (max-width: 800px) {
   .curiosity-hero, .editorial-section { grid-template-columns: minmax(0, 1fr); }
 }
+
+.curiosity-hero .lead + .cta { margin-top: .9rem; }
+.curiosity-hero .cta + .curiosity-link { margin-left: .55rem; }
+.curiosity-return { margin-top: .9rem; }
+.entry-options { border: 0; padding: 0; margin: 0 0 .45rem; }
+.entry-options legend { font-weight: 700; }
+.entry-options label {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: .35rem;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+#publicPrompt, #collaboratorPrompt { width: 100%; color: inherit; font: inherit; }

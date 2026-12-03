@@ -6,7 +6,7 @@ The human command is:
 
 ## Connect the assistant
 
-The [Engine website](https://hao.arianna.pyragogy.org/) explains how to connect GitHub and provides the startup prompt. Add the public repository [ariannalab/.github](https://github.com/ariannalab/.github) for Lab orientation and the private [pyragogy/HAO](https://github.com/pyragogy/HAO) repository for canonical activation, if the account and its integration are authorised to read it. Reading the Lab profile is enough for public orientation. The Foundation bootstrap determines whether HAO can be activated.
+The [Engine website](https://hao.arianna.pyragogy.org/) offers two prompts. **Fatti spiegare Arianna Lab** contains a public project overview that works without repository access. **Riprendi il lavoro** asks the assistant to verify the latest accessible project sources before giving a progress summary. For collaboration, connect [ariannalab/.github](https://github.com/ariannalab/.github). For canonical HAO activation, explicitly request it and connect [pyragogy/HAO](https://github.com/pyragogy/HAO) if both the account and its integration are authorised to read it. The Foundation bootstrap determines whether HAO can be activated.
 
 ## Resolve context for Foundation activation
 

@@ -1,7 +1,12 @@
 (function () {
     'use strict';
 
-    const prompt = document.getElementById('activationPrompt');
+    const publicPrompt = document.getElementById('publicPrompt');
+    const collaboratorPrompt = document.getElementById('collaboratorPrompt');
+    const modeOptions = document.querySelectorAll('[name="entry-mode"]');
+    const hint = document.getElementById('entry-hint');
+    const publicHint = hint.textContent;
+    let prompt = publicPrompt;
     const feedback = document.getElementById('copyFeedback');
     const assistantUrls = {
         chatgpt: 'https://chatgpt.com/',
@@ -23,9 +28,31 @@
     }
 
     const claude = document.querySelector('[data-assistant="claude"]');
-    const claudeUrl = new URL(claude.href);
-    claudeUrl.searchParams.set('q', prompt.value);
-    claude.href = claudeUrl.href;
+    function selectMode(mode) {
+        const collaborator = mode === 'collaborator';
+        prompt = collaborator ? collaboratorPrompt : publicPrompt;
+        publicPrompt.hidden = collaborator;
+        collaboratorPrompt.hidden = !collaborator;
+        hint.textContent = collaborator
+            ? 'Se hai già collegato le repo in una chat, usa «Copia prompt» e incollalo lì. Puoi chiedere di attivare HAO se hai accesso anche alla Foundation.'
+            : publicHint;
+        feedback.textContent = '';
+        const url = new URL(claude.href);
+        url.searchParams.set('q', prompt.value);
+        claude.href = url.href;
+    }
+
+    modeOptions.forEach(option => {
+        option.addEventListener('change', () => selectMode(option.value));
+    });
+    document.querySelectorAll('[data-entry]').forEach(link => {
+        link.addEventListener('click', () => {
+            const option = [...modeOptions].find(input => input.value === link.dataset.entry);
+            option.checked = true;
+            selectMode(option.value);
+        });
+    });
+    selectMode([...modeOptions].find(option => option.checked).value);
 
     document.querySelectorAll('[data-assistant]').forEach(control => {
         control.addEventListener('click', () => {

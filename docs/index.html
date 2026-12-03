@@ -155,101 +155,106 @@
         <h2 class="section-title" id="modes-title">Scegli come partecipare</h2>
       </div>
 
-      <!-- Postazione di controllo — full width -->
-      <article class="control-station" aria-labelledby="station-title">
-        <div class="control-station__accent"></div>
-        <div class="control-station__body">
-          <div class="control-station__label-row">
-            <p class="control-station__label">Postazione di controllo</p>
-            <span class="mode-card__status mode-card__status--available">Disponibile</span>
+      <!-- Griglia 2×2 di modalità -->
+      <div class="modes-grid-2x2">
+
+        <!-- AI Assistant — primaria -->
+        <article class="mode-card mode-card--primary" aria-labelledby="card-ai-title">
+          <div class="mode-card__accent"></div>
+          <div class="mode-card__body">
+            <div class="mode-card__header">
+              <div class="mode-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                </svg>
+              </div>
+              <div class="mode-card__title-group">
+                <span class="mode-card__label">Postazione di controllo</span>
+                <h3 id="card-ai-title" class="mode-card__title">Assistente AI</h3>
+              </div>
+            </div>
+            <p class="mode-card__desc">
+              Scegli il tuo assistente, attiva con un Invio e inizia.
+              Nessuna installazione, nessun account.
+            </p>
+            <div class="mode-card__actions">
+              <button class="mc-btn" data-assistant="chatgpt" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.5 8.5c0-3.3-2.7-6-6-6-2.5 0-4.6 1.5-5.5 3.7-1.1-.4-2.3-.6-3.5-.6-4.1 0-7.5 3.1-7.5 7s3.4 7 7.5 7c1.3 0 2.5-.3 3.6-.8.8.6 1.7 1 2.6 1.3.3-1 .9-1.8 1.7-2.4.7-.5 1.5-.9 2.4-1 2.2-.5 3.7-2.5 3.7-4.8 0-.4 0-.7-.1-1.1 1.1-.7 1.8-1.9 1.8-3.3zM15.4 4.2c1.6 0 3 1.3 3 3 0 .2 0 .4-.1.5-.9-.6-2-1-3.2-1.2-.7-1.2-1.8-2.2-3-2.8.7-.3 1.5-.5 2.3-.5zm-9.4 9.4c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 1-.9 1.7-2 1.7zm3.5 4.7c-1.6 0-3-1-3-2.3 0-1.3 1.4-2.3 3-2.3s3 1 3 2.3c0 1.3-1.4 2.3-3 2.3zm3.5-5.9c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 .9-.9 1.7-2 1.7z"/></svg><span>ChatGPT</span></button>
+              <button class="mc-btn" data-assistant="gemini" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9Z"/></svg><span>Gemini</span></button>
+              <button class="mc-btn mc-btn--copy" data-assistant="other" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copia prompt</span></button>
+            </div>
+            <p class="mode-card__hint">Il prompt si apre o si copia automaticamente nell'assistente scelto.</p>
+            <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
           </div>
-          <h3 id="station-title" class="control-station__title">Assistente AI</h3>
-          <p class="control-station__desc">
-            Scegli il tuo assistente, attiva la sessione con un Invio
-            e inizia a esplorare. Nessuna installazione, nessun account.
-          </p>
-          <div class="assistant-picker" role="group" aria-label="Seleziona un assistente">
-            <button class="launch-btn" data-assistant="chatgpt" type="button">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.5 8.5c0-3.3-2.7-6-6-6-2.5 0-4.6 1.5-5.5 3.7-1.1-.4-2.3-.6-3.5-.6-4.1 0-7.5 3.1-7.5 7s3.4 7 7.5 7c1.3 0 2.5-.3 3.6-.8.8.6 1.7 1 2.6 1.3.3-1 .9-1.8 1.7-2.4.7-.5 1.5-.9 2.4-1 2.2-.5 3.7-2.5 3.7-4.8 0-.4 0-.7-.1-1.1 1.1-.7 1.8-1.9 1.8-3.3zM15.4 4.2c1.6 0 3 1.3 3 3 0 .2 0 .4-.1.5-.9-.6-2-1-3.2-1.2-.7-1.2-1.8-2.2-3-2.8.7-.3 1.5-.5 2.3-.5zm-9.4 9.4c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 1-.9 1.7-2 1.7zm3.5 4.7c-1.6 0-3-1-3-2.3 0-1.3 1.4-2.3 3-2.3s3 1 3 2.3c0 1.3-1.4 2.3-3 2.3zm3.5-5.9c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 .9-.9 1.7-2 1.7z"/></svg>
-              <span>ChatGPT</span>
-            </button>
-            <button class="launch-btn" data-assistant="gemini" type="button">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2L9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9L12 2z"/></svg>
-              <span>Gemini</span>
-            </button>
-            <button class="launch-btn launch-btn--copy" data-assistant="other" type="button">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
-              <span>Copia prompt</span>
-            </button>
+        </article>
+
+        <!-- Web Explorer -->
+        <article class="mode-card mode-card--secondary" aria-labelledby="card-web-title">
+          <div class="mode-card__body">
+            <div class="mode-card__header">
+              <div class="mode-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <div class="mode-card__title-group">
+                <h3 id="card-web-title" class="mode-card__title">Esplorazione web</h3>
+              </div>
+              <span class="mode-card__status mode-card__status--available">Disponibile</span>
+            </div>
+            <p class="mode-card__desc">
+              Documenti, protocolli e codice. Tutto pubblico, senza registrazione.
+            </p>
+            <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="mode-card__link">Scopri il progetto <span aria-hidden="true">→</span></a>
           </div>
-          <p class="control-station__hint">Il prompt di attivazione verrà copiato o aperto automaticamente nell'assistente scelto.</p>
-          <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
-        </div>
-      </article>
+        </article>
 
-      <!-- Altre modalità — box unico centrato -->
-      <div class="altre-modalita" aria-label="Altre modalità di accesso">
-        <div class="altre-modalita__inner">
-
-          <article class="am-row">
-            <div class="am-row__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"/>
-                <line x1="2" y1="12" x2="22" y2="12"/>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-              </svg>
+        <!-- Terminale -->
+        <article class="mode-card mode-card--secondary" aria-labelledby="card-term-title">
+          <div class="mode-card__body">
+            <div class="mode-card__header">
+              <div class="mode-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"/>
+                  <line x1="12" y1="19" x2="20" y2="19"/>
+                </svg>
+              </div>
+              <div class="mode-card__title-group">
+                <h3 id="card-term-title" class="mode-card__title">Terminale</h3>
+              </div>
+              <span class="mode-card__status mode-card__status--planned">In progettazione</span>
             </div>
-            <div class="am-row__text">
-              <h3 class="am-row__title">Esplorazione web</h3>
-              <p class="am-row__desc">Documenti, protocolli e codice sorgente. Tutto pubblico, senza account.</p>
-            </div>
-            <span class="am-row__status am-row__status--available">Disponibile</span>
-            <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="am-row__action" aria-label="Apri il repository">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </article>
+            <p class="mode-card__desc">
+              API, script e automazione per integrazioni personalizzate.
+            </p>
+          </div>
+        </article>
 
-          <div class="am-divider" role="separator" aria-hidden="true"></div>
-
-          <article class="am-row">
-            <div class="am-row__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="4 17 10 11 4 5"/>
-                <line x1="12" y1="19" x2="20" y2="19"/>
-              </svg>
+        <!-- Accesso vocale -->
+        <article class="mode-card mode-card--secondary" aria-labelledby="card-voice-title">
+          <div class="mode-card__body">
+            <div class="mode-card__header">
+              <div class="mode-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="23"/>
+                  <line x1="8" y1="23" x2="16" y2="23"/>
+                </svg>
+              </div>
+              <div class="mode-card__title-group">
+                <h3 id="card-voice-title" class="mode-card__title">Accesso vocale</h3>
+              </div>
+              <span class="mode-card__status mode-card__status--planned">In progettazione</span>
             </div>
-            <div class="am-row__text">
-              <h3 class="am-row__title">Terminale</h3>
-              <p class="am-row__desc">API, script e automazione. Presto disponibile per sviluppatori.</p>
-            </div>
-            <span class="am-row__status am-row__status--planned">In progettazione</span>
-            <span class="am-row__action am-row__action--disabled" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 10 4 15 9 20"/><line x1="20" y1="4" x2="9.4" y2="15"/></svg>
-            </span>
-          </article>
+            <p class="mode-card__desc">
+              Interagisci a voce tramite assistenti esterni compatibili.
+            </p>
+          </div>
+        </article>
 
-          <div class="am-divider" role="separator" aria-hidden="true"></div>
-
-          <article class="am-row">
-            <div class="am-row__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-                <line x1="12" y1="19" x2="12" y2="23"/>
-                <line x1="8" y1="23" x2="16" y2="23"/>
-              </svg>
-            </div>
-            <div class="am-row__text">
-              <h3 class="am-row__title">Accesso vocale</h3>
-              <p class="am-row__desc">Interagisci a voce tramite assistenti esterni compatibili.</p>
-            </div>
-            <span class="am-row__status am-row__status--planned">In progettazione</span>
-            <span class="am-row__action am-row__action--disabled" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 10 4 15 9 20"/><line x1="20" y1="4" x2="9.4" y2="15"/></svg>
-            </span>
-          </article>
-
-        </div>
       </div>
     </section>
 

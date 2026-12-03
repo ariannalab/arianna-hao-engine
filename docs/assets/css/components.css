@@ -1,5 +1,5 @@
 /* ========================================================
-   COMPONENTS — Mode cards, bottoni, action elements
+   COMPONENTS — Bottoni, action elements, feedback
    Allineato all'estetica Arianna.ai
    ======================================================== */
 
@@ -52,205 +52,57 @@
 }
 
 /* ===========================================
-   MODE CARDS
+   MC-BTN — Launch buttons (primary card)
    =========================================== */
 
-.mode-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: var(--space-lg);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-  box-shadow: var(--shadow-card);
-}
-
-.mode-card--primary {
-  background: var(--soft);
-  border-color: var(--line);
-  box-shadow: none;
-}
-
-.mode-card__header {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-md);
-}
-
-.mode-card__icon {
-  width: 36px;
-  height: 36px;
-  flex: 0 0 auto;
-  color: var(--primary);
-  display: grid;
-  place-items: center;
-}
-.mode-card__icon svg {
-  width: 28px;
-  height: 28px;
-}
-
-.mode-card--primary .mode-card__icon {
-  color: var(--forest);
-}
-
-.mode-card__title-group {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.mode-card__title {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--primary);
-  margin: 0;
-}
-
-.mode-card__status {
-  font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 2px 8px;
-  border-radius: 99px;
-  display: inline-block;
-  width: fit-content;
-}
-.mode-card__status--available {
-  background: var(--soft);
-  color: var(--forest);
-  border: 1px solid var(--line);
-}
-.mode-card__status--planned {
-  background: transparent;
-  color: var(--muted);
-  border: 1px solid var(--line);
-}
-
-.mode-card__desc {
-  font-size: 0.87rem;
-  line-height: 1.6;
-  color: var(--muted);
-  max-width: 50ch;
-}
-
-/* Action link (modo Web Explorer) */
-.mode-action {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.87rem;
-  color: var(--primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  padding: 8px 0;
-}
-.mode-action:hover {
-  color: var(--forest);
-}
-
-/* ===========================================
-   LANCIO — Launch buttons (postazione controllo)
-   =========================================== */
-
-.assistant-picker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-sm);
-}
-
-.launch-btn {
+.mc-btn {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   line-height: 1;
-  padding: 12px 24px;
+  padding: 10px 20px;
   border: 1.5px solid var(--primary);
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--primary);
   cursor: pointer;
-  transition: background var(--ease), color var(--ease), box-shadow var(--ease);
+  transition: background var(--ease), color var(--ease);
   min-height: 44px;
 }
-.launch-btn svg {
+.mc-btn svg,
+.mc-btn svg * {
   width: 18px;
   height: 18px;
   flex: 0 0 auto;
-}
-.launch-btn span {
   pointer-events: none;
 }
-.launch-btn:hover {
+.mc-btn span {
+  pointer-events: none;
+}
+.mc-btn:hover {
   background: var(--primary);
   color: var(--paper);
 }
-.launch-btn:active {
+.mc-btn:active {
   background: var(--forest);
 }
-.launch-btn--copy {
+.mc-btn--copy {
   border-color: var(--line);
   color: var(--muted);
   font-weight: 500;
 }
-.launch-btn--copy:hover {
+.mc-btn--copy:hover {
   background: var(--soft);
   color: var(--primary);
   border-color: var(--muted);
 }
 
-/* Legacy assistant-btn (still used in mode cards) */
-.assistant-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-body);
-  font-size: 0.87rem;
-  font-weight: 600;
-  line-height: 1;
-  padding: 10px 18px;
-  border: 1.5px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--surface);
-  color: var(--primary);
-  cursor: pointer;
-  transition: border-color var(--ease), background var(--ease);
-}
-.assistant-btn:hover {
-  border-color: var(--primary);
-}
-.assistant-btn:active {
-  background: var(--soft);
-}
-.assistant-btn > span {
-  pointer-events: none;
-}
-
-.assistant-btn--copy {
-  border-color: var(--line);
-  color: var(--muted);
-  font-weight: 500;
-}
-.assistant-btn--copy:hover {
-  border-color: var(--muted);
-  color: var(--primary);
-}
-
-.assistant-hint {
-  font-size: 0.78rem;
-  color: var(--muted);
-  line-height: 1.5;
-  margin-top: 0;
-}
+/* ===========================================
+   COPY FEEDBACK
+   =========================================== */
 
 .copy-feedback {
   font-size: 0.82rem;
@@ -264,81 +116,13 @@
 }
 
 /* ===========================================
-   PLANNED MODES
-   =========================================== */
-
-.planned-mode {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-md);
-  padding: var(--space-md);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-}
-.planned-mode__icon {
-  width: 28px;
-  height: 28px;
-  flex: 0 0 auto;
-  color: var(--muted);
-  display: grid;
-  place-items: center;
-}
-.planned-mode__icon svg {
-  width: 22px;
-  height: 22px;
-}
-.planned-mode__text {
-  flex: 1;
-}
-.planned-mode__text h3 {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.9rem;
-  margin-bottom: 2px;
-  color: var(--primary);
-}
-.planned-mode__text p {
-  font-size: 0.82rem;
-  color: var(--muted);
-  line-height: 1.5;
-  max-width: 35ch;
-}
-.planned-mode__tag {
-  font-size: 0.68rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  border-radius: 99px;
-  padding: 2px 10px;
-  white-space: nowrap;
-  margin-top: 2px;
-  flex: 0 0 auto;
-}
-
-/* ===========================================
-   RESPONSIVE — componenti
+   RESPONSIVE
    =========================================== */
 
 @media (max-width: 640px) {
-  .mode-card {
-    padding: var(--space-md);
-  }
-  .mode-card__icon {
-    width: 28px;
-    height: 28px;
-  }
-  .mode-card__icon svg {
-    width: 22px;
-    height: 22px;
-  }
-  .assistant-btn {
+  .mc-btn {
     font-size: 0.82rem;
     padding: 8px 14px;
-  }
-  .planned-mode {
-    padding: var(--space-sm) var(--space-md);
+    min-height: 40px;
   }
 }

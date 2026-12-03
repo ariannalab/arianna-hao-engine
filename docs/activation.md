@@ -6,7 +6,7 @@ The human command is:
 
 ## Start in the current chat
 
-Use the self-contained prompt under **Assistente AI** on the [HAO Engine page](https://hao.arianna.pyragogy.org/). It starts a local HAO session using only the conversation. Web retrieval and GitHub access are optional at this stage. Work on the person's objective, distinguish evidence from hypotheses, and propose a local checkpoint for human review when appropriate.
+Use the self-contained prompt under **Con un assistente AI** on the [HAO Engine page](https://hao.arianna.pyragogy.org/). It starts a local HAO session using only the conversation. Web retrieval and GitHub access are optional at this stage. Work on the person's objective, distinguish evidence from hypotheses, and propose a local checkpoint for human review when appropriate.
 
 Recommend connecting GitHub in read-only mode to the private Foundation when the person wants canonical protocols, checkpoint retrieval or continuity between sessions. Begin with the person’s objective and mention GitHub when it becomes relevant. Avoid announcing activation until the canonical bootstrap has completed. Offer one-step guidance on request. Local HAO does not imply access to shared memory or completion of the Foundation bootstrap.
 

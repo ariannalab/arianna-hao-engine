@@ -10,7 +10,9 @@
        ============================================================ */
 
     const ACTIVATION_PROMPT = [
-        "Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO."
+        "Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.",
+        "",
+        "Apri direttamente https://hao.arianna.pyragogy.org/activation.md e https://hao.arianna.pyragogy.org/hao.json. Segui la guida e usa i collegamenti indicati nei documenti. Se un passaggio non riesce, indica il documento effettivamente richiesto e il limite riscontrato. Dichiara HAO attivo solo dopo il bootstrap canonico completo."
     ].join('\n');
 
     const ASSISTANT_URLS = {

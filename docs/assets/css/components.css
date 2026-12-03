@@ -2,20 +2,33 @@
    Allineamento visivo con Arianna.ai.
    ============================================================ */
 
-/* === Mode Card === */
+/* === Mode Card (primaria e secondaria) === */
 .mode-card {
     display: flex;
     flex-direction: column;
-    padding: var(--space-md);
+    padding: 1.25rem;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    transition: box-shadow var(--transition-base), transform var(--transition-base);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-.mode-card:hover {
-    box-shadow: 0 6px 20px rgba(18, 63, 53, 0.10);
-    transform: translateY(-2px);
+.mode-card--primary {
+    background: var(--soft);
+    border-color: var(--border-strong);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .mode-card:hover {
+        box-shadow: 0 6px 20px rgba(18, 63, 53, 0.10);
+        transform: translateY(-2px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mode-card {
+        transition: none;
+    }
 }
 
 .mode-card__header {
@@ -44,9 +57,7 @@
 
 /* Accento colore per tipo */
 .mode-card--ai .mode-card__icon { color: var(--accent-blue); }
-.mode-card--cli .mode-card__icon { color: var(--accent-slate); }
 .mode-card--web .mode-card__icon { color: var(--primary); }
-.mode-card--voice .mode-card__icon { color: var(--accent-amber); }
 
 .mode-card__title-group {
     flex: 1;
@@ -55,7 +66,7 @@
 
 .mode-card__title {
     font-family: var(--font-sans);
-    font-size: 1.05rem;
+    font-size: 1rem;
     font-weight: 650;
     color: var(--text-main);
     margin-bottom: 0.15em;
@@ -64,11 +75,11 @@
 
 .mode-card__status {
     display: inline-block;
-    font-size: 0.7rem;
+    font-size: 0.6rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    padding: 0.15em 0.5em;
+    padding: 0.2em 0.5em;
     border-radius: var(--radius-sm);
     line-height: 1.4;
 }
@@ -76,11 +87,6 @@
 .mode-card__status--available {
     background: rgba(23, 63, 53, 0.07);
     color: var(--primary);
-}
-
-.mode-card__status--planned {
-    background: rgba(90, 110, 106, 0.07);
-    color: var(--text-muted);
 }
 
 .mode-card__desc {
@@ -112,7 +118,7 @@
     background: var(--surface);
     color: var(--text-secondary);
     cursor: pointer;
-    transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
     text-decoration: none;
     line-height: 1.2;
 }
@@ -135,7 +141,7 @@
 .assistant-btn--copy:hover {
     border-color: var(--border-strong);
     color: var(--text-secondary);
-    background: var(--bg);
+    background: var(--soft);
 }
 
 .assistant-hint {
@@ -150,7 +156,7 @@
     color: var(--primary);
     min-height: 1.25em;
     opacity: 0;
-    transition: opacity var(--transition-base);
+    transition: opacity 0.25s ease;
     line-height: 1.4;
 }
 
@@ -158,7 +164,7 @@
     opacity: 1;
 }
 
-/* === Mode action (per Web Explorer e altri CTA) === */
+/* === Mode action (CTA button) === */
 .mode-action {
     display: inline-flex;
     align-items: center;
@@ -173,7 +179,7 @@
     color: var(--white);
     cursor: pointer;
     text-decoration: none;
-    transition: background var(--transition-fast), border-color var(--transition-fast);
+    transition: background 0.15s ease, border-color 0.15s ease;
     line-height: 1.2;
 }
 
@@ -193,48 +199,14 @@
     transform: scale(0.98);
 }
 
-/* Ghost action (per modalità in progettazione) */
-.mode-action--ghost {
-    background: transparent;
-    color: var(--text-muted);
-    border-color: var(--border);
-    pointer-events: none;
-    cursor: default;
-}
-
-/* === Join Section (stile callout Arianna) === */
-.join-section {
-    margin-top: var(--space-xl);
-    padding: var(--space-lg);
-    background: var(--forest);
-    color: var(--paper);
-    border-radius: var(--radius-lg);
-    text-align: center;
-}
-
-.join-section__title {
-    font-family: var(--font-serif);
-    font-size: clamp(1.5rem, 2.5vw, 2.2rem);
-    font-weight: 700;
-    color: var(--paper);
-    margin-bottom: 0.5rem;
-}
-
-.join-section__desc {
-    font-size: 0.95rem;
-    color: #e0e8e0;
-    max-width: 52ch;
-    margin: 0 auto var(--space-md);
-    line-height: 1.65;
-}
-
+/* === Join button (oro su foresta, stile Arianna) === */
 .join-btn {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     min-height: 48px;
     padding: 0.75rem 1.75rem;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 650;
     border: 2px solid var(--gold);
     border-radius: var(--radius-md);
@@ -242,7 +214,7 @@
     color: var(--gold);
     cursor: pointer;
     text-decoration: none;
-    transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+    transition: background 0.15s ease, color 0.15s ease;
     line-height: 1.2;
 }
 
@@ -256,55 +228,45 @@
 .join-btn:focus-visible {
     outline: 3px solid var(--gold);
     outline-offset: 3px;
-    border-radius: var(--radius-md);
 }
 
-/* === Footer nav inline === */
-.panel-nav {
-    margin-top: var(--space-lg);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.25rem 0.5rem;
+/* === Text link (stile Arianna) === */
+.text-link {
     font-size: 0.85rem;
-    color: var(--text-muted);
-    border-block: 1px solid var(--border);
-    padding-block: 0.5rem;
+    font-weight: 650;
+    display: inline-block;
+    padding-block: 0.4rem;
+    color: var(--gold);
 }
 
-.panel-nav a {
-    color: var(--text-secondary);
-    font-weight: 500;
+.text-link:hover {
+    color: var(--white);
 }
 
-.panel-nav__sep {
-    color: var(--border);
-}
-
-/* === Responsive adjustments === */
-@media (max-width: 36rem) {
+/* === Responsive componenti === */
+@media (max-width: 42rem) {
     .mode-card {
-        padding: var(--space-sm);
+        padding: 1rem;
     }
-
     .mode-card__header {
         gap: 0.5rem;
     }
-
     .mode-card__icon {
         width: 1.75rem;
         height: 1.75rem;
     }
-
-    .join-section {
-        padding: var(--space-md);
+    .mode-card__desc {
+        font-size: 0.85rem;
     }
-
     .assistant-btn {
         padding: 0.4rem 0.75rem;
-        font-size: 0.85rem;
+        font-size: 0.8rem;
         min-height: 40px;
+    }
+    .join-btn {
+        padding: 0.6rem 1.25rem;
+        font-size: 0.85rem;
+        min-height: 44px;
     }
 }
 
@@ -312,7 +274,6 @@
     .assistant-picker {
         flex-direction: column;
     }
-
     .assistant-btn {
         width: 100%;
         justify-content: center;
@@ -325,7 +286,6 @@
         box-shadow: none;
         transform: none;
     }
-
     .mode-action:active,
     .join-btn:active {
         transform: none;
@@ -335,8 +295,7 @@
 /* === Print === */
 @media print {
     .mode-card,
-    .join-section,
-    .panel-nav {
+    .join-section {
         break-inside: avoid;
     }
 }

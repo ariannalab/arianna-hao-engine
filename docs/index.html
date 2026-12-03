@@ -79,15 +79,13 @@
 <!-- Skip link per navigazione da tastiera -->
 <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 
-<!-- (Nessuno sfondo decorativo — design pulito, essenziale) -->
-
 <div class="page-wrapper">
 
-  <!-- Header -->
+  <!-- Header stile Arianna: foresta, marchio oro -->
   <header class="page-header" role="banner">
     <a class="page-header__brand" href="https://pyragogy.org/" aria-label="Pyragogy — homepage">
       <!-- Arianna mark in stile tracciato continuo -->
-      <svg class="page-header__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <svg class="page-header__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
         <path d="M7 37 20.5 11a4 4 0 0 1 7 0L41 37" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M13 27h19c5.5 0 7 8 1.5 9.5-3.5 1-6.5-1.5-6.5-4.5v-4.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
         <circle cx="7" cy="37" r="2.5" fill="currentColor"/>
@@ -101,41 +99,73 @@
     </div>
   </header>
 
-  <!-- Contenuto principale -->
   <main id="main-content" class="page-main">
 
-    <!-- Hero -->
+    <!-- Hero: due colonne -->
     <section class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title" class="hero__title">Arianna Lab</h1>
-      <p class="hero__subtitle">Human–Agentic Orchestration</p>
-      <p class="hero__intro">
-        Un laboratorio aperto dove persone e agenti di intelligenza artificiale
-        imparano, collaborano e costruiscono conoscenza condivisa.
-        Tutti possono partecipare, senza autenticazione e senza barriere.
-      </p>
+      <div class="hero__text">
+        <p class="eyebrow">Ricerca · Sperimentazione · Aperto</p>
+        <h1 id="hero-title" class="hero__title">Arianna Lab</h1>
+        <p class="hero__subtitle">Human–Agentic Orchestration</p>
+        <p class="hero__intro">
+          Un laboratorio aperto dove persone e agenti di intelligenza artificiale
+          imparano, collaborano e costruiscono conoscenza condivisa.
+          Tutti possono partecipare, senza autenticazione e senza barriere.
+        </p>
+      </div>
+      <aside class="hero__steps" aria-label="Come funziona">
+        <p class="hero__steps-label">Come funziona</p>
+        <ol class="hero__steps-list">
+          <li class="hero__step">
+            <span class="hero__step-num" aria-hidden="true">01</span>
+            <div class="hero__step-content">
+              <strong>Scegli la modalità</strong>
+              <span>Assistente AI, web o terminale — come preferisci.</span>
+            </div>
+          </li>
+          <li class="hero__step">
+            <span class="hero__step-num" aria-hidden="true">02</span>
+            <div class="hero__step-content">
+              <strong>Attiva la sessione</strong>
+              <span>Premi Invio nel tuo assistente o apri il progetto.</span>
+            </div>
+          </li>
+          <li class="hero__step">
+            <span class="hero__step-num" aria-hidden="true">03</span>
+            <div class="hero__step-content">
+              <strong>Esplora e contribuisci</strong>
+              <span>Partecipa alle discussioni, proponi esperimenti.</span>
+            </div>
+          </li>
+        </ol>
+      </aside>
     </section>
 
-    <!-- Sezione introduttiva (per non tecnici) -->
-    <div class="hero-intro">
-      <h2 class="hero-intro__heading">Come funziona</h2>
-      <p class="hero-intro__text">
-        Puoi esplorare Arianna Lab nel modo che preferisci.
-        Scegli l'accesso più adatto a te tra le modalità disponibili.
-        Non serve creare un account: tutto è pubblico e aperto.
-      </p>
+    <!-- Principle strip -->
+    <div class="principle-strip" aria-label="I principi del laboratorio">
+      <span>Accesso senza barriere</span>
+      <span>Attivazione immediata</span>
+      <span>Aperto a tutti</span>
     </div>
 
     <!-- Modalità di accesso -->
-    <section class="modes-section" aria-labelledby="modes-title">
-      <h2 id="modes-title" class="modes-section__heading">Modalità di accesso</h2>
+    <section class="modes-section section-line" aria-labelledby="modes-title">
+      <div class="section-head">
+        <p class="section-label">Accesso</p>
+        <h2 id="modes-title" class="section-title">Modalità di accesso</h2>
+        <p class="section-intro">
+          Puoi esplorare Arianna Lab nel modo che preferisci.
+          Scegli l'accesso più adatto a te.
+        </p>
+      </div>
 
       <div class="modes-grid">
 
-        <!-- AI Assistant -->
-        <article class="mode-card mode-card--ai" aria-labelledby="card-ai-title">
+        <!-- AI Assistant — card principale, prominente -->
+        <article class="mode-card mode-card--ai mode-card--primary" aria-labelledby="card-ai-title">
           <div class="mode-card__header">
             <div class="mode-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="3"/>
                 <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
               </svg>
@@ -174,7 +204,7 @@
         <article class="mode-card mode-card--web" aria-labelledby="card-web-title">
           <div class="mode-card__header">
             <div class="mode-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="10"/>
                 <line x1="2" y1="12" x2="22" y2="12"/>
                 <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
@@ -198,74 +228,62 @@
           </a>
         </article>
 
-        <!-- CLI / Developer -->
-        <article class="mode-card mode-card--cli" aria-labelledby="card-cli-title">
-          <div class="mode-card__header">
-            <div class="mode-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="4 17 10 11 4 5"/>
-                <line x1="12" y1="19" x2="20" y2="19"/>
-              </svg>
-            </div>
-            <div class="mode-card__title-group">
-              <h3 id="card-cli-title" class="mode-card__title">Terminale</h3>
-              <span class="mode-card__status mode-card__status--planned">In preparazione</span>
-            </div>
+        <!-- Planned modes: CLI + Voice (compatti, lista) -->
+        <div class="planned-modes" aria-label="Modalità in preparazione">
+          <p class="planned-modes__label">In preparazione</p>
+          <div class="planned-modes__list">
+            <article class="planned-mode">
+              <div class="planned-mode__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"/>
+                  <line x1="12" y1="19" x2="20" y2="19"/>
+                </svg>
+              </div>
+              <div class="planned-mode__text">
+                <h3>Terminale</h3>
+                <p> API, script e automazione per sviluppatori.</p>
+              </div>
+              <span class="planned-mode__tag">In progettazione</span>
+            </article>
+            <article class="planned-mode">
+              <div class="planned-mode__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="23"/>
+                  <line x1="8" y1="23" x2="16" y2="23"/>
+                </svg>
+              </div>
+              <div class="planned-mode__text">
+                <h3>Accesso vocale</h3>
+                <p>Partecipa a voce tramite assistenti esterni compatibili.</p>
+              </div>
+              <span class="planned-mode__tag">In progettazione</span>
+            </article>
           </div>
-
-          <p class="mode-card__desc">
-            Accedi da terminale. API, script e automazione per sviluppatori.
-            In fase di progettazione.
-          </p>
-
-          <span class="mode-action mode-action--ghost" aria-disabled="true">
-            <span>In preparazione</span>
-          </span>
-        </article>
-
-        <!-- Voice Access -->
-        <article class="mode-card mode-card--voice" aria-labelledby="card-voice-title">
-          <div class="mode-card__header">
-            <div class="mode-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-                <line x1="12" y1="19" x2="12" y2="23"/>
-                <line x1="8" y1="23" x2="16" y2="23"/>
-              </svg>
-            </div>
-            <div class="mode-card__title-group">
-              <h3 id="card-voice-title" class="mode-card__title">Accesso vocale</h3>
-              <span class="mode-card__status mode-card__status--planned">In progettazione</span>
-            </div>
-          </div>
-
-          <p class="mode-card__desc">
-            Partecipa a voce tramite assistenti esterni compatibili.
-            In fase di progettazione.
-          </p>
-
-          <span class="mode-action mode-action--ghost" aria-disabled="true">
-            <span>In progettazione</span>
-          </span>
-        </article>
+        </div>
 
       </div>
     </section>
 
-    <!-- Join the Lab -->
+    <!-- Join the Lab — callout foresta stile Arianna -->
     <section class="join-section" aria-labelledby="join-title">
-      <h2 id="join-title" class="join-section__title">Join the Lab</h2>
-      <p class="join-section__desc">
-        Adesione consapevole alla comunità. Partecipa alle discussioni,
-        contribuisci ai progetti, proponi esperimenti. Senza autenticazione,
-        senza barriere — solo volontà di collaborare.
-      </p>
-      <a href="https://github.com/ariannalab"
-         target="_blank" rel="noopener noreferrer"
-         class="join-btn" role="button">
-        <span>Entra in Arianna Lab</span>
-      </a>
+      <div class="join-section__text">
+        <p class="section-label">La comunità</p>
+        <h2 id="join-title" class="join-section__title">Join the Lab</h2>
+        <p class="join-section__desc">
+          Adesione consapevole alla comunità. Partecipa alle discussioni,
+          contribuisci ai progetti, proponi esperimenti. Senza autenticazione,
+          senza barriere — solo volontà di collaborare.
+        </p>
+      </div>
+      <div class="join-section__action">
+        <a href="https://github.com/ariannalab"
+           target="_blank" rel="noopener noreferrer"
+           class="join-btn" role="button">
+          <span>Entra in Arianna Lab</span>
+        </a>
+      </div>
     </section>
 
     <!-- Navigation links -->
@@ -283,19 +301,55 @@
 
   </main>
 
-  <!-- Footer -->
+  <!-- Footer stile Arianna: foresta, colonne, social -->
   <footer class="page-footer" role="contentinfo">
-    <span>
-      <a href="https://pyragogy.org/" target="_blank" rel="noopener noreferrer">Pyragogy</a>
-      &middot;
-      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
-      &middot; Apache 2.0
-    </span>
-    <span class="page-footer__links">
-      <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <span class="page-footer__sep" aria-hidden="true">·</span>
+    <div class="page-footer__grid">
+      <div class="page-footer__brand">
+        <a class="page-footer__brandlink" href="https://pyragogy.org/" aria-label="Pyragogy">
+          <svg class="page-header__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+            <path d="M7 37 20.5 11a4 4 0 0 1 7 0L41 37" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13 27h19c5.5 0 7 8 1.5 9.5-3.5 1-6.5-1.5-6.5-4.5v-4.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="7" cy="37" r="2.5" fill="currentColor"/>
+          </svg>
+          <span class="page-footer__brandword">Arianna<span class="page-footer__brandsuffix">.hao</span></span>
+        </a>
+        <p>
+          Human–Agentic Orchestration in practice.<br/>
+          Un progetto di ricerca <a href="https://pyragogy.org">Pyragogy</a>.
+        </p>
+      </div>
+      <nav class="page-footer__group" aria-label="Risorse">
+        <h2>Risorse</h2>
+        <ul>
+          <li><a href="https://github.com/ariannalab/arianna-hao-engine">Repository</a></li>
+          <li><a href="PROJECT.md">PROJECT.md</a></li>
+          <li><a href="activation.md">Attivazione</a></li>
+          <li><a href="hao.json">HAO Engine (JSON)</a></li>
+        </ul>
+      </nav>
+      <nav class="page-footer__group" aria-label="Ecosistema">
+        <h2>Ecosistema</h2>
+        <ul>
+          <li><a href="https://github.com/ariannalab">Arianna Lab</a></li>
+          <li><a href="https://pyragogy.org">Pyragogy</a></li>
+          <li><a href="https://docs.pyragogy.org">Documentazione</a></li>
+          <li><a href="https://arianna.pyragogy.org/">Arianna.ai</a></li>
+        </ul>
+      </nav>
+      <nav class="page-footer__group" aria-label="Sviluppo">
+        <h2>Sviluppo</h2>
+        <ul>
+          <li><a href="https://github.com/ariannalab/arianna-hao-engine/issues">Segnala un problema</a></li>
+          <li><a href="https://github.com/ariannalab/arianna-hao-engine/pulls">Pull requests</a></li>
+          <li><a href="mailto:info@pyragogy.org">info@pyragogy.org</a></li>
+          <li><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="page-footer__bottom">
+      <span>&copy; 2026 Pyragogy &middot; Apache 2.0</span>
       <span>HAO Engine &mdash; v0.3</span>
-    </span>
+    </div>
   </footer>
 
 </div>

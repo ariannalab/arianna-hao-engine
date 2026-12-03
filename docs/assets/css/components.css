@@ -226,3 +226,14 @@ header[data-site-header] :focus-visible { outline-color: var(--gold); }
 @media (max-width: 380px) {
   header[data-site-header].page-header .public-nav { gap: 0 .75rem; }
 }
+
+#promptDetails summary {
+  min-height: 44px;
+  padding-block: .65rem;
+  cursor: pointer;
+}
+#activationPrompt {
+  width: 100%;
+  color: inherit;
+  font: inherit;
+}

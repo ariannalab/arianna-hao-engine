@@ -65,3 +65,5 @@
   cursor: pointer;
 }
 #promptDetails textarea { width: 100%; color: inherit; font: inherit; }
+
+.welcome-hero { display: block; max-width: 760px; }

@@ -6,7 +6,7 @@ The human command is:
 
 ## Connect the assistant
 
-The [Engine website](https://hao.arianna.pyragogy.org/) offers three prompts. **Prova HAO** is a short, guided practice that uses only the chat and ends with a reviewable note. **Fatti spiegare Arianna Lab** contains a public project overview that works without repository access. **Riprendi il lavoro** asks the assistant to verify the latest accessible project sources before giving a progress summary. For collaboration, connect [ariannalab/.github](https://github.com/ariannalab/.github). For canonical HAO activation, explicitly request it and connect [pyragogy/HAO](https://github.com/pyragogy/HAO) if both the account and its integration are authorised to read it. The Foundation bootstrap determines whether HAO can be activated.
+The [Engine website](https://hao.arianna.pyragogy.org/) opens a public welcome page. The [project brief](https://hao.arianna.pyragogy.org/llms.txt) gives assistants public context. To activate HAO with the Foundation, explicitly request it and connect [pyragogy/HAO](https://github.com/pyragogy/HAO) if both the account and its integration are authorised to read it. The Foundation bootstrap determines whether HAO can be activated.
 
 ## Resolve context for Foundation activation
 

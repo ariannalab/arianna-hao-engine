@@ -12,6 +12,18 @@ Arianna.ai esplora come aiutare le persone a tenere in ordine la propria storia 
 - [HAO Engine](https://hao.arianna.pyragogy.org/): guida per collegare un assistente e prompt di avvio.
 - [Contesto del progetto](https://hao.arianna.pyragogy.org/PROJECT.md): ruolo di Engine, Lab e Foundation.
 
+## Gruppi di lavoro proposti
+
+- Piattaforma Core — applicazione e integrazioni.
+- Architettura della memoria — memoria longitudinale, provenienza e incertezza.
+- Privacy e sicurezza — modello delle minacce, custodia e de-identificazione.
+- Validazione clinica — utilità, sicurezza e carico di lavoro.
+- Interoperabilità — FSE, FHIR e scambio di dati.
+- Intelligenza locale — inferenza locale e prove riproducibili.
+- Esperienza umana — accessibilità e usabilità per assistiti, caregiver e clinici.
+
+Questa è la mappa dei mandati proposti. Per dati aggiornati leggi il [documento pubblico dei gruppi in testo semplice](https://raw.githubusercontent.com/ariannalab/.github/main/docs/WORKING_GROUPS.md). La scheda non documenta nomine, attività operative o stato di avanzamento. Se la pagina dell’organizzazione appare vuota, prova il [profilo pubblico in testo semplice](https://raw.githubusercontent.com/ariannalab/.github/main/profile/README.md).
+
 ## Cosa può fare un assistente
 
 - Per presentare Arianna Lab, usa la scheda pubblica e il profilo ufficiale. L’orientamento pubblico è disponibile anche senza un connettore GitHub, se l’assistente può leggere queste fonti o l’utente ne incolla il testo.

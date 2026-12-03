@@ -1,41 +1,52 @@
-/* Arianna HAO Engine — Design tokens (Accessible Light)
-   Refactor: accessible, professional, person-centred.
-   Derived from Pyragogy.org visual identity.
+/* Arianna HAO Engine — Design tokens
+   Allineamento visivo con Arianna.ai (pyragogy.org).
+   Palette calda, professionale, accessibile.
    ============================================================ */
 
 :root {
-    /* --- Palette chiara e accessibile --- */
-    --bg: #F7F9F8;
-    --surface: #FFFFFF;
-    --primary: #174E40;
-    --primary-hover: #1F6A57;
-    --text-main: #263B3A;
-    --text-secondary: #526660;
-    --text-muted: #5A726A;
-    --border: #DCE7E2;
-    --border-strong: #B8C9C2;
-    --focus: #1A6B5A;
+    /* --- Arianna palette (da arianna.pyragogy.org) --- */
+    --forest:  #123F35;
+    --ink:     #173F35;
+    --paper:   #FFF9EF;
+    --white:   #FFFFFF;
+    --gold:    #F4C44E;
+    --muted:   #52635C;
+    --line:    #C9D3CA;
+    --soft:    #EDF1EB;
+    --terra:   #9D3D27;
 
-    /* --- Colori secondari per accento modale --- */
-    --accent-blue: #1B6B8A;
+    /* --- Aliases semantiche --- */
+    --bg:             var(--paper);
+    --surface:        var(--white);
+    --primary:        var(--ink);
+    --primary-hover:  #205747;
+    --text-main:      var(--ink);
+    --text-secondary: var(--muted);
+    --text-muted:     #6A7C74;
+    --border:         var(--line);
+    --border-strong:  #B3C1B8;
+    --focus:          var(--terra);
+
+    /* --- Colori accento per modalità --- */
+    --accent-blue:  #1B6B8A;
     --accent-amber: #B87A3A;
     --accent-green: var(--primary);
     --accent-slate: #5A6E6A;
 
-    /* --- Opzioni per modalità scura (futura) --- */
-    --link: var(--primary);
+    /* --- Link --- */
+    --link:      var(--ink);
     --link-hover: var(--primary-hover);
-    --code-bg: #EDF1EF;
+    --code-bg:   var(--soft);
 
     /* --- Radius --- */
-    --radius-sm: 4px;
+    --radius-sm: 6px;
     --radius-md: 8px;
     --radius-lg: 12px;
 
-    /* --- Typography --- */
-    --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
-    --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
-    --font-ui: 'Plus Jakarta Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    /* --- Typography (Georgia per titoli, system-ui per corpo) --- */
+    --font-serif: Georgia, 'Times New Roman', serif;
+    --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-ui: system-ui, -apple-system, 'Segoe UI', sans-serif;
 
     /* --- Fluid spacing --- */
     --space-xs: clamp(0.25rem, 0.5vw, 0.5rem);

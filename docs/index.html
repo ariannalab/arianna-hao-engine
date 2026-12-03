@@ -6,7 +6,7 @@
 <meta name="description" content="Arianna HAO Engine — Human–Agentic Orchestration. Un laboratorio dove persone e agenti AI imparano, collaborano e costruiscono conoscenza condivisa. Accesso aperto a tutti."/>
 <title>Arianna HAO Engine — Human–Agentic Orchestration</title>
 <link rel="canonical" href="https://hao.arianna.pyragogy.org/"/>
-<meta name="theme-color" content="#F7F9F8"/>
+<meta name="theme-color" content="#123F35"/>
 <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg"/>
 <link rel="icon" type="image/png" href="assets/favicon/favicon.png"/>
 <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png"/>
@@ -67,11 +67,6 @@
 <link rel="alternate" type="text/markdown" href="activation.md" title="HAO Engine Activation Guide"/>
 <link rel="alternate" type="text/markdown" href="AGENTS.md" title="HAO Engine Agent Context"/>
 
-<!-- Preload font critici -->
-<link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin/>
-<link href="assets/css/fonts.css" rel="stylesheet"/>
-
 <!-- Styles -->
 <link href="assets/css/tokens.css" rel="stylesheet"/>
 <link href="assets/css/base.css" rel="stylesheet"/>
@@ -84,26 +79,20 @@
 <!-- Skip link per navigazione da tastiera -->
 <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 
-<!-- Sfondo decorativo (non necessario alla comprensione) -->
-<div class="ha-bg" aria-hidden="true">
-  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
-</div>
+<!-- (Nessuno sfondo decorativo — design pulito, essenziale) -->
 
 <div class="page-wrapper">
 
   <!-- Header -->
   <header class="page-header" role="banner">
     <a class="page-header__brand" href="https://pyragogy.org/" aria-label="Pyragogy — homepage">
-      <!-- Arianna mark inline -->
+      <!-- Arianna mark in stile tracciato continuo -->
       <svg class="page-header__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <circle class="page-header__mark-circle" cx="24" cy="24" r="21"/>
-        <ellipse class="page-header__mark-orbit-h" cx="24" cy="24" rx="14" ry="6" transform="rotate(-30, 24, 24)"/>
-        <ellipse class="page-header__mark-orbit-a" cx="24" cy="24" rx="14" ry="6" transform="rotate(30, 24, 24)"/>
-        <circle class="page-header__mark-center" cx="24" cy="24" r="2.5"/>
-        <circle class="page-header__mark-dot-h" cx="31" cy="18" r="1.2"/>
-        <circle class="page-header__mark-dot-a" cx="26" cy="32" r="1.2"/>
+        <path d="M7 37 20.5 11a4 4 0 0 1 7 0L41 37" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13 27h19c5.5 0 7 8 1.5 9.5-3.5 1-6.5-1.5-6.5-4.5v-4.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="7" cy="37" r="2.5" fill="currentColor"/>
       </svg>
-      <span class="page-header__name">Arianna</span>
+      <span class="page-header__name">Arianna<span class="page-header__brand-suffix">.hao</span></span>
       <span class="page-header__tag">HAO Engine</span>
     </a>
     <div class="page-header__status" aria-live="polite">

@@ -187,64 +187,68 @@
         </div>
       </article>
 
-      <!-- Modalità secondarie -->
-      <div class="modes-grid">
+      <!-- Altre modalità — box unico centrato -->
+      <div class="altre-modalita" aria-label="Altre modalità di accesso">
+        <div class="altre-modalita__inner">
 
-        <!-- Web Explorer -->
-        <article class="mode-card" aria-labelledby="card-web-title">
-          <div class="mode-card__header">
-            <div class="mode-card__icon" aria-hidden="true">
+          <article class="am-row">
+            <div class="am-row__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="10"/>
                 <line x1="2" y1="12" x2="22" y2="12"/>
                 <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
               </svg>
             </div>
-            <div class="mode-card__title-group">
-              <h3 id="card-web-title" class="mode-card__title">Esplorazione web</h3>
-              <span class="mode-card__status mode-card__status--available">Disponibile</span>
+            <div class="am-row__text">
+              <h3 class="am-row__title">Esplorazione web</h3>
+              <p class="am-row__desc">Documenti, protocolli e codice sorgente. Tutto pubblico, senza account.</p>
             </div>
-          </div>
-          <p class="mode-card__desc">
-            Esplora il progetto senza account. Leggi i documenti, i protocolli e il codice sorgente.
-            Tutto è pubblico e accessibile.
-          </p>
-          <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="mode-action" role="button"><span>Scopri il progetto</span></a>
-        </article>
+            <span class="am-row__status am-row__status--available">Disponibile</span>
+            <a href="https://github.com/ariannalab/arianna-hao-engine" target="_blank" rel="noopener noreferrer" class="am-row__action" aria-label="Apri il repository">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
 
-        <!-- Planned modes (compatto) -->
-        <div class="planned-modes" aria-label="Modalità in preparazione">
-          <p class="planned-modes__label">In preparazione</p>
-          <div class="planned-modes__list">
-            <article class="planned-mode">
-              <div class="planned-mode__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="4 17 10 11 4 5"/>
-                  <line x1="12" y1="19" x2="20" y2="19"/>
-                </svg>
-              </div>
-              <div class="planned-mode__text">
-                <h3>Terminale</h3>
-                <p>API, script e automazione per sviluppatori.</p>
-              </div>
-              <span class="planned-mode__tag">In progettazione</span>
-            </article>
-            <article class="planned-mode">
-              <div class="planned-mode__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
-                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-                  <line x1="12" y1="19" x2="12" y2="23"/>
-                  <line x1="8" y1="23" x2="16" y2="23"/>
-                </svg>
-              </div>
-              <div class="planned-mode__text">
-                <h3>Accesso vocale</h3>
-                <p>Partecipa a voce tramite assistenti esterni compatibili.</p>
-              </div>
-              <span class="planned-mode__tag">In progettazione</span>
-            </article>
-          </div>
+          <div class="am-divider" role="separator" aria-hidden="true"></div>
+
+          <article class="am-row">
+            <div class="am-row__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"/>
+                <line x1="12" y1="19" x2="20" y2="19"/>
+              </svg>
+            </div>
+            <div class="am-row__text">
+              <h3 class="am-row__title">Terminale</h3>
+              <p class="am-row__desc">API, script e automazione. Presto disponibile per sviluppatori.</p>
+            </div>
+            <span class="am-row__status am-row__status--planned">In progettazione</span>
+            <span class="am-row__action am-row__action--disabled" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 10 4 15 9 20"/><line x1="20" y1="4" x2="9.4" y2="15"/></svg>
+            </span>
+          </article>
+
+          <div class="am-divider" role="separator" aria-hidden="true"></div>
+
+          <article class="am-row">
+            <div class="am-row__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </div>
+            <div class="am-row__text">
+              <h3 class="am-row__title">Accesso vocale</h3>
+              <p class="am-row__desc">Interagisci a voce tramite assistenti esterni compatibili.</p>
+            </div>
+            <span class="am-row__status am-row__status--planned">In progettazione</span>
+            <span class="am-row__action am-row__action--disabled" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 10 4 15 9 20"/><line x1="20" y1="4" x2="9.4" y2="15"/></svg>
+            </span>
+          </article>
+
         </div>
       </div>
     </section>

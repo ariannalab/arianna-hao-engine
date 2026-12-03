@@ -307,32 +307,113 @@
   line-height: 1.5;
 }
 
-/* Modes grid (secondarie) */
-.modes-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-lg);
-  align-items: start;
+/* Altre modalità — box unico centrato */
+.altre-modalita {
+  max-width: 580px;
+  margin-inline: auto;
+}
+.altre-modalita__inner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0;
+  overflow: hidden;
 }
 
-/* Planned modes */
-.planned-modes {
-  grid-column: 1 / -1;
-  margin-top: var(--space-md);
+/* Singola riga */
+.am-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  text-decoration: none;
+  transition: background var(--ease);
 }
-.planned-modes__label {
+.am-row:hover {
+  background: var(--soft);
+}
+
+.am-row__icon {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+}
+.am-row__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.am-row__text {
+  flex: 1;
+  min-width: 0;
+}
+.am-row__title {
   font-family: var(--font-body);
-  font-size: 0.78rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--primary);
+  margin: 0;
+  line-height: 1.3;
+}
+.am-row__desc {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.45;
+  margin: 0;
+  max-width: 40ch;
+}
+
+.am-row__status {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-  margin-bottom: var(--space-md);
+  letter-spacing: 0.06em;
+  padding: 2px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
-.planned-modes__list {
+.am-row__status--available {
+  background: var(--soft);
+  color: var(--forest);
+  border: 1px solid var(--line);
+}
+.am-row__status--planned {
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.am-row__action {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-md);
+  place-items: center;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 50%;
+  transition: background var(--ease), color var(--ease);
+}
+.am-row__action svg {
+  width: 16px;
+  height: 16px;
+}
+.am-row__action:hover {
+  background: var(--primary);
+  color: var(--paper);
+}
+.am-row__action--disabled {
+  opacity: 0.35;
+}
+
+.am-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0 var(--space-lg);
 }
 
 /* CALL OUT — project-callout (stile Arianna) */
@@ -526,11 +607,8 @@
   .hero__steps {
     order: 1;
   }
-  .modes-grid {
-    grid-template-columns: 1fr;
-  }
-  .planned-modes__list {
-    grid-template-columns: 1fr;
+  .altre-modalita {
+    max-width: 100%;
   }
   .project-callout {
     grid-template-columns: 1fr;

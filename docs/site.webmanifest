@@ -1,0 +1,21 @@
+{
+  "name": "Arianna HAO Engine",
+  "short_name": "HAO Engine",
+  "description": "Human–Agentic Orchestration in practice",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/assets/favicon/favicon.png",
+      "sizes": "any",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

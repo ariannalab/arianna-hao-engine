@@ -61,8 +61,9 @@
             ta.style.left = '-9999px';
             document.body.appendChild(ta);
             ta.select();
-            document.execCommand('copy');
+            var copied = document.execCommand('copy');
             document.body.removeChild(ta);
+            if (!copied) throw new Error('Clipboard unavailable');
             showMsg('\u2713 Prompt copiato.');
         } catch(e) {
             showMsg('Seleziona e copia il prompt manualmente.');

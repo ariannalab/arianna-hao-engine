@@ -9,7 +9,7 @@ Arianna.ai esplora come aiutare le persone a tenere in ordine la propria storia 
 - [Arianna Lab su GitHub](https://github.com/ariannalab): ingresso ufficiale dell’organizzazione.
 - [Profilo di Arianna Lab](https://github.com/ariannalab/.github/blob/main/profile/README.md): missione, stato del progetto e gruppi di lavoro. Se il connettore chiede una repository, selezionare `ariannalab/.github`.
 - [Arianna.ai](https://arianna.pyragogy.org/): presentazione e accesso al prototipo.
-- [HAO Engine](https://hao.arianna.pyragogy.org/): guida per collegare un assistente e prompt di avvio.
+- [HAO Engine](https://hao.arianna.pyragogy.org/): prova introduttiva a HAO senza connettore, orientamento pubblico e ingresso al lavoro del Lab.
 - [Contesto del progetto](https://hao.arianna.pyragogy.org/PROJECT.md): ruolo di Engine, Lab e Foundation.
 
 ## Gruppi di lavoro proposti

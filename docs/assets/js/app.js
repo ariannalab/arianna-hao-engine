@@ -1,12 +1,19 @@
 (function () {
     'use strict';
 
-    const publicPrompt = document.getElementById('publicPrompt');
-    const collaboratorPrompt = document.getElementById('collaboratorPrompt');
+    const prompts = {
+        practice: document.getElementById('practicePrompt'),
+        public: document.getElementById('publicPrompt'),
+        collaborator: document.getElementById('collaboratorPrompt'),
+    };
     const modeOptions = document.querySelectorAll('[name="entry-mode"]');
     const hint = document.getElementById('entry-hint');
-    const publicHint = hint.textContent;
-    let prompt = publicPrompt;
+    const hints = {
+        practice: hint.textContent,
+        public: 'Il prompt include una descrizione del progetto. Puoi usarlo anche in una chat senza connettore o accesso al web.',
+        collaborator: 'Se hai già collegato le repo in una chat, usa «Copia prompt» e incollalo lì. Puoi anche iniziare dalle fonti pubbliche.',
+    };
+    let prompt = prompts.practice;
     const feedback = document.getElementById('copyFeedback');
     const assistantUrls = {
         chatgpt: 'https://chatgpt.com/',
@@ -29,13 +36,9 @@
 
     const claude = document.querySelector('[data-assistant="claude"]');
     function selectMode(mode) {
-        const collaborator = mode === 'collaborator';
-        prompt = collaborator ? collaboratorPrompt : publicPrompt;
-        publicPrompt.hidden = collaborator;
-        collaboratorPrompt.hidden = !collaborator;
-        hint.textContent = collaborator
-            ? 'Se hai già collegato le repo in una chat, usa «Copia prompt» e incollalo lì. Puoi chiedere di attivare HAO se hai accesso anche alla Foundation.'
-            : publicHint;
+        prompt = prompts[mode];
+        Object.values(prompts).forEach(field => { field.hidden = field !== prompt; });
+        hint.textContent = hints[mode];
         feedback.textContent = '';
         const url = new URL(claude.href);
         url.searchParams.set('q', prompt.value);

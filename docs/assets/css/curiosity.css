@@ -64,4 +64,4 @@
   margin-right: 1rem;
   cursor: pointer;
 }
-#publicPrompt, #collaboratorPrompt { width: 100%; color: inherit; font: inherit; }
+#promptDetails textarea { width: 100%; color: inherit; font: inherit; }

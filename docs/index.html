@@ -67,7 +67,7 @@
 <link href="assets/css/base.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/layout.css?v=hao-editorial" rel="stylesheet"/>
 <link href="assets/css/components.css?v=hao-portable" rel="stylesheet"/>
-<link href="assets/css/curiosity.css?v=public-and-return" rel="stylesheet">
+<link href="assets/css/curiosity.css?v=hao-first-session" rel="stylesheet">
 </head>
 <body>
 
@@ -98,14 +98,14 @@
       <div>
         <p class="hero__label">Pyragogy · Arianna Lab</p>
         <h1 id="hero-title">Dove ci porterà oggi la nostra <em>curiosità?</em></h1>
-        <p class="lead">Scopri Arianna Lab e come lavoriamo con l’intelligenza artificiale. Se usi già un assistente AI, qui trovi come collegarlo al progetto e iniziare.</p>
-        <a class="cta" href="#accesso" data-entry="public">Fatti spiegare Arianna Lab</a>
-        <a class="curiosity-link" href="#scopri">Leggi del progetto</a>
+        <p class="lead">Hai una domanda che vuoi capire meglio? Portala al tuo assistente, oppure parti da una piccola storia inventata. Alla fine avrai un appunto con quello che hai capito e il prossimo passo che scegli tu.</p>
+        <a class="cta" href="#accesso" data-entry="practice">Prova HAO con il tuo assistente</a>
+        <a class="curiosity-link" href="#accesso" data-entry="public">Fatti spiegare Arianna Lab</a>
       </div>
       <section id="prova" class="notebook" aria-labelledby="notebook-title">
-        <h2 id="notebook-title">Riprendi il lavoro</h2>
-        <p>Chiedi al tuo assistente che cosa è cambiato in Arianna Lab, quali decisioni sono aperte e da dove puoi ripartire.</p>
-        <a class="cta curiosity-return" href="#accesso" data-entry="collaborator">Riprendi il lavoro</a>
+        <h2 id="notebook-title">Al lavoro con Arianna Lab</h2>
+        <p>Se entri nel Lab per la prima volta, trova un gruppo e un primo contributo. Se ci stai già lavorando, ritrova il punto da cui ripartire.</p>
+        <a class="cta curiosity-return" href="#accesso" data-entry="collaborator">Entra o riprendi il lavoro</a>
         <a class="curiosity-link" href="#istruzioni-github">Come collegare GitHub</a>
       </section>
     </section>
@@ -132,10 +132,11 @@
       <div>
         <fieldset class="entry-options">
           <legend>Scegli da dove partire</legend>
-          <label><input type="radio" name="entry-mode" value="public" checked> Fatti spiegare Arianna Lab</label>
-          <label><input type="radio" name="entry-mode" value="collaborator"> Riprendi il lavoro</label>
+          <label><input type="radio" name="entry-mode" value="practice" checked> Prova HAO</label>
+          <label><input type="radio" name="entry-mode" value="public"> Fatti spiegare Arianna Lab</label>
+          <label><input type="radio" name="entry-mode" value="collaborator"> Entra o riprendi il lavoro</label>
         </fieldset>
-        <p id="entry-hint">Il prompt include una descrizione del progetto. Puoi usarlo anche in una chat senza connettore o accesso al web.</p>
+        <p id="entry-hint">Scegli una domanda tua o una storia inventata. La prova si svolge nella chat e non richiede GitHub.</p>
             <div class="mode-card__actions">
               <button class="mc-btn" data-assistant="chatgpt" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.5 8.5c0-3.3-2.7-6-6-6-2.5 0-4.6 1.5-5.5 3.7-1.1-.4-2.3-.6-3.5-.6-4.1 0-7.5 3.1-7.5 7s3.4 7 7.5 7c1.3 0 2.5-.3 3.6-.8.8.6 1.7 1 2.6 1.3.3-1 .9-1.8 1.7-2.4.7-.5 1.5-.9 2.4-1 2.2-.5 3.7-2.5 3.7-4.8 0-.4 0-.7-.1-1.1 1.1-.7 1.8-1.9 1.8-3.3zM15.4 4.2c1.6 0 3 1.3 3 3 0 .2 0 .4-.1.5-.9-.6-2-1-3.2-1.2-.7-1.2-1.8-2.2-3-2.8.7-.3 1.5-.5 2.3-.5zm-9.4 9.4c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 1-.9 1.7-2 1.7zm3.5 4.7c-1.6 0-3-1-3-2.3 0-1.3 1.4-2.3 3-2.3s3 1 3 2.3c0 1.3-1.4 2.3-3 2.3zm3.5-5.9c-1.1 0-2-.8-2-1.7 0-.9.9-1.7 2-1.7s2 .8 2 1.7c0 .9-.9 1.7-2 1.7z"/></svg><span>ChatGPT</span></button>
               <button class="mc-btn" data-assistant="gemini" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9Z"/></svg><span>Gemini</span></button>
@@ -146,6 +147,15 @@
             <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
             <details id="promptDetails" class="mode-card__hint">
               <summary>Mostra il prompt</summary>
+              <textarea id="practicePrompt" aria-label="Prompt per provare HAO" rows="8" readonly>Guidami in una prova introduttiva a HAO (Human–Agentic Orchestration), un metodo sperimentale di Pyragogy per imparare e costruire conoscenza insieme. Usa soltanto questo messaggio e ciò che ci diciamo nella chat. Parla in italiano e fai una domanda alla volta.
+
+Se ti ho già dato una domanda, comincia da lì. Altrimenti raccontami in due frasi questo caso inventato: Marta esce da una visita con un esame da prenotare, un referto da portare e un dubbio sulla prossima visita. Chiedimi quale passaggio rischia di perdersi, oppure invitami a partire da una mia domanda. Fermati e ascolta.
+
+Quando rispondo, riprendi la mia idea in una frase. Porta una prospettiva che possa cambiarla, per esempio quella di chi riceverà il referto, oppure un dettaglio mancante che metta alla prova la mia ipotesi. Chiedimi cosa terrei o cambierei. Se ti correggo, rivedi anche la tua lettura e dimmi in una frase cosa è cambiato.
+
+Dopo il confronto, offri un appunto breve da conservare: la domanda, cosa abbiamo capito insieme, cosa resta aperto e il prossimo passo che scelgo io. Chiedimi se voglio correggerlo o ripartire. Se chiedo di fermarmi o di saltare un passaggio, seguimi.
+
+Usa un caso inventato per parlare di salute. Evita richieste di referti o dati identificativi. La prova è una conversazione introduttiva: non dichiarare l’attivazione della Foundation, l’accesso a repository o il salvataggio degli appunti.</textarea>
               <textarea id="publicPrompt" aria-label="Prompt per conoscere Arianna Lab" rows="8" readonly>Accoglimi come una persona che scopre Arianna Lab per la prima volta. Parla in italiano, con parole semplici. Usa la scheda pubblica qui sotto per rispondere subito.
 
 Arianna Lab è un laboratorio di ricerca nato in Pyragogy. Studia come aiutare le persone a tenere il filo della propria storia di salute quando passano da una visita o da un professionista all’altro. Pensa a chi torna a casa da una visita e deve ricordare un esame da prenotare, un referto da portare e una domanda da fare la prossima volta. Arianna.ai è il primo prototipo e si può esplorare con dati inventati, dalla vista dell’assistito o del professionista. HAO è il metodo sperimentale con cui persone e assistenti AI collaborano nel progetto.
@@ -153,11 +163,15 @@ Arianna Lab è un laboratorio di ricerca nato in Pyragogy. Studia come aiutare l
 Al primo saluto, spiega il Lab in poche frasi e rendi l’idea concreta con una situazione quotidiana. Chiudi offrendo di esplorare il prototipo su https://arianna.pyragogy.org/ oppure di capire come si lavora nel Lab. Se ti ho fatto una domanda precisa, rispondi direttamente a quella. Scrivi in tono naturale, senza trasformare la risposta in una scheda con titoli, una lista di limiti o istruzioni rivolte all’utente.
 
 Consulta https://hao.arianna.pyragogy.org/llms.txt o https://github.com/ariannalab quando chiedo fonti, novità o informazioni sui gruppi che richiedono una verifica. In quel caso chiarisci ciò che è verificabile e cita solo le fonti che hai davvero letto.</textarea>
-              <textarea id="collaboratorPrompt" aria-label="Prompt per riprendere il lavoro" rows="8" readonly>Aiutami a riprendere il lavoro in Arianna Lab, in sola lettura. Il contesto ufficiale è https://github.com/ariannalab e la repository del laboratorio è ariannalab/.github.
+              <textarea id="collaboratorPrompt" aria-label="Prompt per riprendere il lavoro" rows="8" readonly>Aiutami a trovare il mio posto in Arianna Lab o a riprendere un lavoro già avviato. Parti dall’obiettivo che ti ho dato. Se manca, chiedimi soltanto che cosa vorrei esplorare o contribuire.
 
-Verifica le fonti che puoi leggere. Parti da profile/README.md, poi consulta i documenti del gruppo pertinente e, se disponibili, le issue, le pull request o i checkpoint pertinenti. Fammi un breve punto con data e fonti: che cosa è avanzato, quali decisioni sono ancora aperte e quale prossimo passo posso valutare. Per dire che qualcosa è cambiato, usa un riferimento precedente verificabile; altrimenti descrivi lo stato attuale. Se manca accesso, indicami quale fonte manca e usa i documenti pubblici disponibili.
+Arianna Lab studia la continuità della cura centrata sulla persona. Il suo ingresso è https://github.com/ariannalab. La repository pubblica è ariannalab/.github. Inizia in sola lettura dal profilo, dalle regole di partecipazione e da docs/WORKING_GROUPS.md. Usa issue, pull request e checkpoint pertinenti soltanto se puoi leggerli. Puoi partire da https://hao.arianna.pyragogy.org/llms.txt se il connettore non è disponibile. Se anche il web è assente, chiedimi una singola fonte o l’ultimo appunto utile e continua da quello.
 
-Se ti chiedo di attivare HAO e hai accesso autorizzato alla Foundation privata https://github.com/pyragogy/HAO, parti da AGENTS.md su main e completa il bootstrap e il Session Gateway. Indica revisione e ultimo checkpoint verificati. Dichiara HAO attivo solo dopo il completamento. Non chiedere credenziali o token. Per co-creare, aiutami a preparare una proposta o una bozza; qualsiasi scrittura richiede un’autorizzazione esplicita.</textarea>
+Se entro per la prima volta, proponi un gruppo pertinente con una ragione concreta e un primo contributo piccolo, per esempio una domanda di ricerca, un caso inventato o una bozza da discutere. Distingui i mandati proposti dalle attività verificate. Se sto riprendendo un lavoro, chiedi o recupera il punto di partenza e riassumi con data e fonti: cosa è cambiato, cosa resta da decidere e da dove posso ripartire. Se non hai una base di confronto, descrivi lo stato attuale senza inventare avanzamenti.
+
+Quando concordiamo un contributo, prepara una bozza con obiettivo, evidenza, proposta e limite. Se chiedo di chiudere, lasciami un appunto con fonti, decisioni aperte e prossimo passo. Scritture, invii e pubblicazioni richiedono un’autorizzazione esplicita. Usa dati sintetici.
+
+Se chiedo l’attivazione completa di HAO, verifica l’accesso autorizzato alla Foundation privata https://github.com/pyragogy/HAO e segui AGENTS.md su main e il Session Gateway. Indica revisione e checkpoint realmente verificati. Non chiedere credenziali o token.</textarea>
             </details>
         <section id="istruzioni-github" class="provider-guide" aria-labelledby="provider-title">
           <h3 id="provider-title">Dove collego GitHub?</h3>
@@ -274,6 +288,6 @@ Se ti chiedo di attivare HAO e hai accesso autorizzato alla Foundation privata h
   </div>
 </footer>
 
-<script src="assets/js/app.js?v=public-and-return"></script>
+<script src="assets/js/app.js?v=hao-first-session"></script>
 </body>
 </html>

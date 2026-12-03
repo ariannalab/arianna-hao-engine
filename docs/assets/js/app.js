@@ -9,11 +9,11 @@
     const modeOptions = document.querySelectorAll('[name="entry-mode"]');
     const hint = document.getElementById('entry-hint');
     const hints = {
-        practice: hint.textContent,
-        public: 'Il prompt include una descrizione del progetto. Puoi usarlo anche in una chat senza connettore o accesso al web.',
+        practice: "Scegli una domanda tua o una storia inventata. L’esercizio si svolge nella chat e non richiede GitHub.",
+        public: hint.textContent,
         collaborator: 'Se hai già collegato le repo in una chat, usa «Copia prompt» e incollalo lì. Puoi anche iniziare dalle fonti pubbliche.',
     };
-    let prompt = prompts.practice;
+    let prompt = prompts.public;
     const feedback = document.getElementById('copyFeedback');
     const assistantUrls = {
         chatgpt: 'https://chatgpt.com/',

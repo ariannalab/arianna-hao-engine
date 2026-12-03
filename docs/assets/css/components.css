@@ -156,7 +156,7 @@
 }
 
 /* ===========================================
-   ASSISTANT PICKER
+   LANCIO — Launch buttons (postazione controllo)
    =========================================== */
 
 .assistant-picker {
@@ -165,6 +165,50 @@
   gap: var(--space-sm);
 }
 
+.launch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 12px 24px;
+  border: 1.5px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--primary);
+  cursor: pointer;
+  transition: background var(--ease), color var(--ease), box-shadow var(--ease);
+  min-height: 44px;
+}
+.launch-btn svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+.launch-btn span {
+  pointer-events: none;
+}
+.launch-btn:hover {
+  background: var(--primary);
+  color: var(--paper);
+}
+.launch-btn:active {
+  background: var(--forest);
+}
+.launch-btn--copy {
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: 500;
+}
+.launch-btn--copy:hover {
+  background: var(--soft);
+  color: var(--primary);
+  border-color: var(--muted);
+}
+
+/* Legacy assistant-btn (still used in mode cards) */
 .assistant-btn {
   display: inline-flex;
   align-items: center;

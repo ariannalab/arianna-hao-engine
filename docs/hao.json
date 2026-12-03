@@ -96,6 +96,11 @@
     "project": "PROJECT.md",
     "agent_entry": "AGENTS.md",
     "activation": "activation.md",
-    "manifest": "hao.json"
+    "manifest": "hao.json",
+    "alternate": {
+      "type": "text/markdown",
+      "href": "PROJECT.md",
+      "title": "Arianna Lab Project Context"
+    }
   }
 }

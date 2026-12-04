@@ -75,6 +75,7 @@ if (navigator.clipboard?.writeText) {
             status.textContent = 'Comando copiato. Incollalo nel tuo assistente.';
         } catch {
             status.textContent = 'Seleziona e copia il comando qui sopra.';
+            document.getElementById('activation-instructions').open = true;
             command.focus();
         }
     });

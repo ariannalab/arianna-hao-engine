@@ -55,3 +55,8 @@
 @media (max-width: 760px) {
   .session-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+#novita dt { font-weight: 700; }
+#novita dd { margin: .25rem 0 1rem; }
+.session-foundation { margin-top: 1.25rem; }
+.session-foundation > summary { padding-block: .25rem; }

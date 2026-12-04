@@ -2,9 +2,10 @@
 
 ## Per chi vuole iniziare
 
-1. Apri [la pagina di ingresso](https://hao.arianna.pyragogy.org/session/#avvia). Per esplorare il progetto puoi usare il percorso pubblico sulla stessa pagina.
-2. Per avviare HAO, verifica che il tuo account possa leggere [pyragogy/HAO](https://github.com/pyragogy/HAO). Consenti la sola lettura tramite un’integrazione autorizzata, oppure apri la copia locale autorizzata nel tuo assistente.
-3. Copia il comando dalla pagina e invialo all’assistente. L’avvio è confermato dopo che l’assistente ha seguito l’AGENTS.md canonico, completato il bootstrap e applicato il Session Gateway. Se si ferma prima, chiedi quale passaggio è bloccato. Non condividere token o dati sanitari nella chat.
+1. Apri la [pagina di ingresso](https://hao.arianna.pyragogy.org/session/#avvia), copia il comando e invialo al tuo assistente.
+2. Se l’assistente non ha accesso, verifica di poter leggere [pyragogy/HAO](https://github.com/pyragogy/HAO) e collegala in sola lettura oppure apri una copia locale autorizzata. Tieni token e dati sanitari fuori dalla chat.
+
+Dopo il bootstrap e il Session Gateway, l’assistente ti dice che cosa è riuscito ad avviare e propone un punto di partenza. Puoi chiedere i dettagli della verifica.
 
 La procedura seguente è rivolta agli assistenti.
 
@@ -14,7 +15,7 @@ The [Engine website](https://hao.arianna.pyragogy.org/) opens a public welcome p
 
 ## Resolve context for Foundation activation
 
-Read [hao.json](hao.json), [PROJECT.md](PROJECT.md) and [AGENTS.md](AGENTS.md) from the same Engine snapshot. Resolve links relative to the deployed manifest when entering from the website; do not silently substitute the default repository branch for an experimental deployment. Record the actual revision if available, otherwise state the limit.
+When GitHub access is available, resolve the [Engine publication branch](https://github.com/ariannalab/arianna-hao-engine/tree/publish/accessible-design) to a commit and read `docs/activation.md`, `docs/hao.json`, `docs/PROJECT.md`, and `docs/AGENTS.md` at that commit. If the integration cannot read that branch, use public raw GitHub URLs at the same commit when reachable. If entering through the website, read the equivalent files from a single deployed snapshot and record its revision when verifiable. If neither route works, state that the Engine context could not be verified and apply only the Foundation's own activation conditions.
 
 Read the public [Lab profile](https://github.com/ariannalab/.github/blob/main/profile/README.md), [manifesto](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md) and [working groups](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) as relevant. Distinguish proposed groups from operational ones. Do not invent organisational memory.
 
@@ -22,7 +23,7 @@ Read the public [Lab profile](https://github.com/ariannalab/.github/blob/main/pr
 
 If the person requests activation, verify capabilities, authorisation and privacy boundary for [pyragogy/HAO](https://github.com/pyragogy/HAO). Start at its [canonical AGENTS.md](https://github.com/pyragogy/HAO/blob/main/AGENTS.md) and follow the entire original bootstrap, including revision resolution, required documents, relevant checkpoint and Session Gateway. Use the same verified Foundation revision; follow CP20 and continuity rules from that source. Do not claim full activation merely because a repository or a single file is accessible. If required material is unavailable or the privacy boundary cannot be respected, do not claim activation.
 
-The Foundation determines session state and greeting. The Engine does not invent a cursor, identity, checkpoint or previous session. Keep the first response natural and brief; disclose material access limits. If the person's purpose is clear, proceed within scope.
+The Foundation determines session state and greeting. The Engine does not invent a cursor, identity, checkpoint or previous session. Keep the first response natural and brief; disclose material access limits. If the person's purpose is clear, proceed within scope. Otherwise offer one concrete way to start. Provide the technical verification details on request, subject to the canonical greeting and material disclosure requirements. For requests about changes, cite dated evidence and identify the comparison period when known. Without a verified baseline, present the current state.
 
 ## Orientation and access setup
 

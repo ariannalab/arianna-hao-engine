@@ -52,15 +52,21 @@
       <section id="avvia" class="session-panel session-foundation" aria-labelledby="avvia-title">
         <p class="session-label">Foundation · Accesso riservato</p>
         <h2 id="avvia-title">Avvia HAO</h2>
-        <ol>
-          <li>Apri il tuo assistente. Verifica di poter leggere la <a href="https://github.com/pyragogy/HAO">repo privata HAO</a> con il tuo account.</li>
-          <li>Nel tuo assistente, usa l’integrazione GitHub o apri una copia locale autorizzata. Per l’avvio basta la lettura.</li>
-          <li>Invia questo comando. L’assistente deve completare la procedura della Foundation prima di confermare l’avvio.</li>
-        </ol>
-        <pre id="activation-command" tabindex="0">Avvia HAO per Arianna Lab. Leggi https://hao.arianna.pyragogy.org/activation.md e segui l’AGENTS.md canonico di pyragogy/HAO dalla revisione verificata. Usa la sola lettura. Conferma l’avvio solo dopo aver completato il bootstrap e il Session Gateway. Se manca un accesso, indicami quale passaggio è bloccato.</pre>
+        <p>Se il tuo assistente ha già accesso a GitHub e alla Foundation, copia il comando e invialo nella chat.</p>
         <button type="button" class="cta" id="copy-activation" hidden>Copia il comando</button>
         <span role="status" id="copy-status"></span>
-        <p><a href="../activation.md">Leggi la procedura completa</a></p>
+        <details id="activation-instructions">
+          <summary>Mostra il comando e i passaggi di accesso</summary>
+          <pre id="activation-command" tabindex="0">Avvia una sessione HAO per Arianna Lab, in sola lettura. Usa GitHub per leggere pyragogy/HAO e segui l’AGENTS.md canonico, inclusi il bootstrap e il Session Gateway, alla stessa revisione verificata.
+
+Per il contesto applicativo, usa GitHub anche per ariannalab/arianna-hao-engine, branch publish/accessible-design. Risolvi il commit e leggi docs/activation.md, docs/hao.json, docs/PROJECT.md e docs/AGENTS.md a quella revisione. Puoi usare gli URL raw allo stesso commit se il connettore non legge il branch. Verifica gli aggiornamenti di Arianna Lab in ariannalab/.github.
+
+Arianna Lab è il laboratorio Pyragogy sulla continuità della cura. Arianna.ai è il suo prototipo per assistiti e professionisti, esplorabile con dati inventati. Se l’Engine resta inaccessibile, usa questa descrizione per orientarti e segnala in una frase che il contesto applicativo non è verificato. Segui comunque le condizioni di avvio della Foundation e conferma solo ciò che hai completato.
+
+Apri con un benvenuto breve e un punto di partenza concreto, rispettando il saluto previsto dalla Foundation. Tieni i dettagli tecnici disponibili su richiesta. Se chiedo «Che c’è di nuovo?», indica fonte e data degli aggiornamenti verificati. Se manca un riferimento precedente, presenta lo stato corrente e chiarisci che non è un confronto con una sessione passata.</pre>
+          <p>Ti manca l’accesso? Verifica di poter leggere la <a href="https://github.com/pyragogy/HAO">repo privata HAO</a>, poi collegala in sola lettura o apri una copia locale autorizzata nel tuo assistente.</p>
+          <p><a href="../activation.md">Leggi la procedura completa</a></p>
+        </details>
       </section>
     </div>
     <section class="session-panel session-brief" aria-labelledby="brief-title">
@@ -78,6 +84,6 @@
       <a href="../llms.txt">Scheda per gli assistenti AI</a>
     </section>
   </main>
-  <script src="../assets/js/session.js?v=hao-entry" defer></script>
+  <script src="../assets/js/session.js?v=github-first" defer></script>
 </body>
 </html>

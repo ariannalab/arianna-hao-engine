@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Benvenuto in Arianna Lab, un progetto di ricerca Pyragogy sulla continuità della cura.">
   <meta name="theme-color" content="#123f35">
-  <title>Sessione pubblica · Arianna HAO Engine</title>
+  <title>Inizia qui · Arianna HAO Engine</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg?v=arianna-ai">
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/components.css?v=hao-first-session">
-  <link rel="stylesheet" href="../assets/css/session.css?v=welcome-only">
+  <link rel="stylesheet" href="../assets/css/session.css?v=hao-entry">
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
@@ -21,15 +21,63 @@
   </header>
   <main id="contenuto" class="shell session-main" tabindex="-1">
     <section class="session-intro" aria-labelledby="titolo">
-      <p class="session-label">Sessione pubblica</p>
-      <h1 id="titolo">Benvenuto in Arianna Lab</h1>
-      <p>Che cosa aiuterebbe una persona a tenere il filo della propria storia di salute da una visita all’altra? È la domanda da cui nasce Arianna Lab.</p>
-      <p>Arianna.ai è il primo prototipo. Puoi esplorarlo dal punto di vista dell’assistito o del professionista, usando dati inventati.</p>
+      <p class="session-label">Pyragogy · Arianna Lab</p>
+      <h1 id="titolo">Dove ci porterà oggi la nostra curiosità?</h1>
+      <p>Partiamo da un passaggio di cura che potrebbe funzionare meglio. Puoi esplorarlo qui o avviare HAO con il tuo assistente se hai accesso alla Foundation.</p>
       <div class="session-actions">
-        <a class="cta" href="https://arianna.pyragogy.org/">Esplora Arianna.ai</a>
-        <a class="mc-btn" href="../llms.txt">Leggi la scheda del progetto</a>
+        <a class="cta" href="#esplora">Esplora una domanda</a>
+        <a class="mc-btn" href="#avvia">Avvia HAO con il tuo assistente</a>
       </div>
     </section>
+    <div class="session-grid">
+      <section id="esplora" class="session-panel" aria-labelledby="esplora-title">
+        <p class="session-label">Percorso pubblico guidato</p>
+        <h2 id="esplora-title">Una situazione, due prospettive</h2>
+        <p>Immagina che una persona abbia il primo colloquio con un nuovo professionista della salute mentale. Vorrebbe raccontare che cosa è successo dall’ultima visita senza ripartire da zero.</p>
+        <details>
+          <summary>Dalla parte dell’assistito</summary>
+          <p>Quale informazione vorresti portare con te? Quale preferiresti decidere al momento se condividere?</p>
+        </details>
+        <details>
+          <summary>Dalla parte del professionista</summary>
+          <p>Quale informazione ti aiuterebbe a preparare il colloquio? Come chiederesti il permesso di consultarla?</p>
+        </details>
+        <details>
+          <summary>Una prima attività per il filone Salute Mentale</summary>
+          <p>Disegna lo stesso passaggio in due colonne, assistito e professionista. Per ogni informazione inventata, segna chi la raccoglie, chi decide se condividerla e in quale momento serve. Discutete un punto in cui le due prospettive divergono.</p>
+          <a href="https://github.com/ariannalab/.github/discussions">Esplora le discussioni del Lab</a>
+        </details>
+        <p><a href="https://arianna.pyragogy.org/">Esplora anche il prototipo Arianna.ai</a></p>
+      </section>
+      <section id="avvia" class="session-panel session-foundation" aria-labelledby="avvia-title">
+        <p class="session-label">Foundation · Accesso riservato</p>
+        <h2 id="avvia-title">Avvia HAO</h2>
+        <ol>
+          <li>Apri il tuo assistente. Verifica di poter leggere la <a href="https://github.com/pyragogy/HAO">repo privata HAO</a> con il tuo account.</li>
+          <li>Nel tuo assistente, usa l’integrazione GitHub o apri una copia locale autorizzata. Per l’avvio basta la lettura.</li>
+          <li>Invia questo comando. L’assistente deve completare la procedura della Foundation prima di confermare l’avvio.</li>
+        </ol>
+        <pre id="activation-command" tabindex="0">Avvia HAO per Arianna Lab. Leggi https://hao.arianna.pyragogy.org/activation.md e segui l’AGENTS.md canonico di pyragogy/HAO dalla revisione verificata. Usa la sola lettura. Conferma l’avvio solo dopo aver completato il bootstrap e il Session Gateway. Se manca un accesso, indicami quale passaggio è bloccato.</pre>
+        <button type="button" class="cta" id="copy-activation" hidden>Copia il comando</button>
+        <span role="status" id="copy-status"></span>
+        <p><a href="../activation.md">Leggi la procedura completa</a></p>
+      </section>
+    </div>
+    <section class="session-panel session-brief" aria-labelledby="brief-title">
+      <h2 id="brief-title">A che punto è Arianna Lab?</h2>
+      <p id="load-status" role="status">Consulta <a href="status.json">lo stato pubblico del Lab</a>.</p>
+      <div id="briefing" hidden>
+        <p>Quadro pubblico del <time id="briefing-date"></time></p>
+        <dl id="project-status"></dl>
+        <h3>Gruppi di lavoro</h3>
+        <p id="groups-note"></p>
+        <ul id="groups-list"></ul>
+        <h3>Fonti</h3>
+        <ul id="source-list"></ul>
+      </div>
+      <a href="../llms.txt">Scheda per gli assistenti AI</a>
+    </section>
   </main>
+  <script src="../assets/js/session.js?v=hao-entry" defer></script>
 </body>
 </html>

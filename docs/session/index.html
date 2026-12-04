@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/components.css?v=hao-first-session">
-  <link rel="stylesheet" href="../assets/css/session.css?v=hao-entry">
+  <link rel="stylesheet" href="../assets/css/session.css?v=lab-welcome">
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
@@ -23,16 +23,27 @@
     <section class="session-intro" aria-labelledby="titolo">
       <p class="session-label">Pyragogy · Arianna Lab</p>
       <h1 id="titolo">Dove ci porterà oggi la nostra curiosità?</h1>
-      <p>Partiamo da un passaggio di cura che potrebbe funzionare meglio. Puoi esplorarlo qui o avviare HAO con il tuo assistente se hai accesso alla Foundation.</p>
-      <div class="session-actions">
-        <a class="cta" href="#esplora">Esplora una domanda</a>
-        <a class="mc-btn" href="#avvia">Avvia HAO con il tuo assistente</a>
-      </div>
+      <p>Come possiamo aiutare una persona a tenere il filo della propria storia di salute, da una visita all’altra? Scopri che cosa sta facendo Arianna Lab e scegli da dove partire.</p>
+      <nav class="session-actions" aria-label="Esplora Arianna Lab">
+        <a class="cta" href="#novita">Che c’è di nuovo?</a>
+        <a class="mc-btn" href="#gruppi">Scopri i gruppi</a>
+        <a class="mc-btn" href="#esplora">Come posso contribuire?</a>
+      </nav>
     </section>
     <div class="session-grid">
+      <section id="novita" class="session-panel" aria-labelledby="novita-title">
+        <h2 id="novita-title">Che c’è di nuovo?</h2>
+        <dl>
+          <dt><time datetime="2026-12-04">4 dicembre 2026</time></dt>
+          <dd>HAO ha un nuovo ingresso pubblico. Puoi provare un esercizio sulla continuità della cura e, se hai accesso, trovare il comando per il tuo assistente. <a href="https://github.com/ariannalab/arianna-hao-engine/pull/21">Aggiornamento dell’ingresso HAO</a></dd>
+          <dt><time datetime="2026-11-30">30 novembre 2026</time></dt>
+          <dd>Arianna Lab ha documentato un filone sull’uso dell’AI nella continuità della cura. <a href="https://github.com/ariannalab/.github/commit/38576eb7d0">Aggiornamento del Lab</a></dd>
+        </dl>
+        <a href="https://github.com/ariannalab/.github/discussions">Leggi le discussioni del Lab</a>
+      </section>
       <section id="esplora" class="session-panel" aria-labelledby="esplora-title">
-        <p class="session-label">Percorso pubblico guidato</p>
-        <h2 id="esplora-title">Una situazione, due prospettive</h2>
+        <p class="session-label">Un primo contributo</p>
+        <h2 id="esplora-title">Come posso contribuire?</h2>
         <p>Immagina che una persona abbia il primo colloquio con un nuovo professionista della salute mentale. Vorrebbe raccontare che cosa è successo dall’ultima visita senza ripartire da zero.</p>
         <details>
           <summary>Dalla parte dell’assistito</summary>
@@ -43,15 +54,29 @@
           <p>Quale informazione ti aiuterebbe a preparare il colloquio? Come chiederesti il permesso di consultarla?</p>
         </details>
         <details>
-          <summary>Una prima attività per il filone Salute Mentale</summary>
+          <summary>Prova l’esercizio sulla salute mentale</summary>
           <p>Disegna lo stesso passaggio in due colonne, assistito e professionista. Per ogni informazione inventata, segna chi la raccoglie, chi decide se condividerla e in quale momento serve. Discutete un punto in cui le due prospettive divergono.</p>
-          <a href="https://github.com/ariannalab/.github/discussions">Esplora le discussioni del Lab</a>
+          <p>Se vuoi condividere il risultato, porta una domanda concreta nelle <a href="https://github.com/ariannalab/.github/discussions">discussioni del Lab</a>, usando solo esempi inventati.</p>
         </details>
         <p><a href="https://arianna.pyragogy.org/">Esplora anche il prototipo Arianna.ai</a></p>
       </section>
-      <section id="avvia" class="session-panel session-foundation" aria-labelledby="avvia-title">
-        <p class="session-label">Foundation · Accesso riservato</p>
-        <h2 id="avvia-title">Avvia HAO</h2>
+    </div>
+    <section id="gruppi" class="session-panel session-brief" aria-labelledby="brief-title">
+      <h2 id="brief-title">I gruppi e lo stato del progetto</h2>
+      <p id="load-status" role="status">Consulta <a href="status.json">lo stato pubblico del Lab</a>.</p>
+      <div id="briefing" hidden>
+        <p>Quadro pubblico del <time id="briefing-date"></time></p>
+        <dl id="project-status"></dl>
+        <h3>Gruppi di lavoro</h3>
+        <p id="groups-note"></p>
+        <ul id="groups-list"></ul>
+        <h3>Fonti</h3>
+        <ul id="source-list"></ul>
+      </div>
+      <a href="../llms.txt">Scheda per gli assistenti AI</a>
+    </section>
+    <details id="avvia" class="session-panel session-foundation">
+      <summary>Avvia HAO con il tuo assistente</summary>
         <p>Se il tuo assistente ha già accesso a GitHub e alla Foundation, copia il comando e invialo nella chat.</p>
         <button type="button" class="cta" id="copy-activation" hidden>Copia il comando</button>
         <span role="status" id="copy-status"></span>
@@ -67,23 +92,8 @@ Apri con un benvenuto breve e un punto di partenza concreto, rispettando il salu
           <p>Ti manca l’accesso? Verifica di poter leggere la <a href="https://github.com/pyragogy/HAO">repo privata HAO</a>, poi collegala in sola lettura o apri una copia locale autorizzata nel tuo assistente.</p>
           <p><a href="../activation.md">Leggi la procedura completa</a></p>
         </details>
-      </section>
-    </div>
-    <section class="session-panel session-brief" aria-labelledby="brief-title">
-      <h2 id="brief-title">A che punto è Arianna Lab?</h2>
-      <p id="load-status" role="status">Consulta <a href="status.json">lo stato pubblico del Lab</a>.</p>
-      <div id="briefing" hidden>
-        <p>Quadro pubblico del <time id="briefing-date"></time></p>
-        <dl id="project-status"></dl>
-        <h3>Gruppi di lavoro</h3>
-        <p id="groups-note"></p>
-        <ul id="groups-list"></ul>
-        <h3>Fonti</h3>
-        <ul id="source-list"></ul>
-      </div>
-      <a href="../llms.txt">Scheda per gli assistenti AI</a>
-    </section>
+    </details>
   </main>
-  <script src="../assets/js/session.js?v=github-first" defer></script>
+  <script src="../assets/js/session.js?v=lab-welcome" defer></script>
 </body>
 </html>

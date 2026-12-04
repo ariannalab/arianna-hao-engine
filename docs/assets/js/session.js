@@ -64,6 +64,14 @@
     }
 })();
 
+const activationPanel = document.getElementById('avvia');
+function openLinkedActivationPanel() {
+    if (location.hash === '#avvia') activationPanel.open = true;
+}
+
+openLinkedActivationPanel();
+window.addEventListener('hashchange', openLinkedActivationPanel);
+
 const copyActivation = document.getElementById('copy-activation');
 if (navigator.clipboard?.writeText) {
     copyActivation.hidden = false;

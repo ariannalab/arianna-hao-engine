@@ -63,3 +63,19 @@
         status.append('.');
     }
 })();
+
+const copyActivation = document.getElementById('copy-activation');
+if (navigator.clipboard?.writeText) {
+    copyActivation.hidden = false;
+    copyActivation.addEventListener('click', async () => {
+        const status = document.getElementById('copy-status');
+        const command = document.getElementById('activation-command');
+        try {
+            await navigator.clipboard.writeText(command.textContent.trim());
+            status.textContent = 'Comando copiato. Incollalo nel tuo assistente.';
+        } catch {
+            status.textContent = 'Seleziona e copia il comando qui sopra.';
+            command.focus();
+        }
+    });
+}

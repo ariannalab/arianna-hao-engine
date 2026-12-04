@@ -1,8 +1,12 @@
 # Arianna HAO Engine — Entry procedure
 
-The human command is:
+## Per chi vuole iniziare
 
-> Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.
+1. Apri [la pagina di ingresso](https://hao.arianna.pyragogy.org/session/#avvia). Per esplorare il progetto puoi usare il percorso pubblico sulla stessa pagina.
+2. Per avviare HAO, verifica che il tuo account possa leggere [pyragogy/HAO](https://github.com/pyragogy/HAO). Consenti la sola lettura tramite un’integrazione autorizzata, oppure apri la copia locale autorizzata nel tuo assistente.
+3. Copia il comando dalla pagina e invialo all’assistente. L’avvio è confermato dopo che l’assistente ha seguito l’AGENTS.md canonico, completato il bootstrap e applicato il Session Gateway. Se si ferma prima, chiedi quale passaggio è bloccato. Non condividere token o dati sanitari nella chat.
+
+La procedura seguente è rivolta agli assistenti.
 
 ## Connect the assistant
 

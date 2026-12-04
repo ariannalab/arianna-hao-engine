@@ -19,3 +19,39 @@
 .session-intro h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); margin-block: .4rem .8rem; }
 .session-intro > p:not(.session-label) { font-size: 1.15rem; margin-block: .75rem; }
 .session-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.2rem; }
+
+.session-main { max-width: 1080px; }
+.session-intro { max-width: 48rem; }
+.session-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-block: 2rem 1.25rem;
+}
+.session-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.session-foundation { background: var(--soft); }
+.session-panel h2 { margin-block: .25rem .75rem; }
+.session-panel li + li { margin-top: .5rem; }
+.session-panel details { border-top: 1px solid var(--line); }
+.session-panel summary { cursor: pointer; padding-block: .75rem; font-weight: 700; }
+.session-panel pre {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: .8rem;
+  font: inherit;
+}
+.session-panel button.cta { cursor: pointer; font: inherit; }
+.session-panel [hidden] { display: none; }
+.session-brief dt { font-weight: 700; }
+.session-brief dd { margin: 0 0 .75rem; }
+@media (max-width: 760px) {
+  .session-grid { grid-template-columns: minmax(0, 1fr); }
+}

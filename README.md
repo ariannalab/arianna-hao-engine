@@ -1,34 +1,37 @@
 # Arianna HAO Engine
 
-**Hai una domanda su Arianna.ai o un’idea per migliorarlo? Portala al Lab e mettila alla prova con il tuo assistente.**
+**Hai una domanda su Arianna.ai o un’idea per migliorarlo? Puoi lavorarci con il tuo assistente AI, anche se non hai mai usato GitHub.**
 
-Arianna Lab studia come aiutare le persone a tenere il filo della propria storia di salute tra una visita e l’altra. HAO (*Human–Agentic Orchestration*) è il metodo di ricerca con cui proviamo a lavorarci insieme. L’Engine è il punto di ingresso pubblico.
+Questa è la porta d’ingresso pubblica di **Arianna Lab**, un laboratorio che studia come aiutare le persone a non perdere il filo della propria storia di salute tra una visita e l’altra. **HAO** (*Human–Agentic Orchestration*) è il metodo sperimentale di [Pyragogy](https://pyragogy.org/) per imparare insieme mentre si lavora su un progetto reale.
 
-[Entra in Arianna Lab con HAO](https://hao.arianna.pyragogy.org/) · [Scopri come partecipare](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
+[Apri la pagina di ingresso](https://hao.arianna.pyragogy.org/) · [Prova la demo di Arianna.ai](https://arianna.pyragogy.org/) · [Come contribuire al Lab](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
 
-## Comincia da una domanda
+## Inizia con il tuo assistente
 
-Apri il tuo assistente e prova a scrivere:
+Incolla questo messaggio nella chat che usi di solito:
 
-> Aiutami a capire su cosa sta lavorando Arianna Lab. Scegliamo una domanda concreta e troviamo una piccola prova che posso fare.
+> Non conosco GitHub. Parti da https://github.com/ariannalab e aiutami a capire su cosa sta lavorando Arianna Lab. Mostrami una domanda aperta, dimmi dove l’hai trovata e proponi una prima cosa che possiamo fare insieme.
 
-Puoi partire dalle fonti pubbliche senza conoscere GitHub. Se l’assistente non riesce a leggerle, puoi incollare un estratto pubblico e lavorare da lì.
+Puoi anche partire direttamente da una tua domanda:
 
-## Come si lavora con HAO
+- **«Che c’è di nuovo?»** Chiedi all’assistente di indicarti le fonti e spiegarti perché le novità contano.
+- **«Mi spieghi questo punto?»** Parti da un esempio. Se una spiegazione non ti convince, chiedi di tornare alla fonte.
+- **«Vorrei provare una strada diversa.»** Sviluppa la tua idea, anche fuori dalle linee già aperte. Se vuoi, torna al gruppo con una proposta, un dubbio o una prova che non ha funzionato.
 
-Partite da una domanda. Tu e l’assistente proponete ipotesi e le confrontate con le fonti. Se emerge una pista, l’assistente può fare una verifica breve dentro l’obiettivo concordato. Per cambiare direzione, ti chiede di decidere. Quando tornate alla domanda iniziale, annotate cosa avete provato, cosa avete scoperto e quale dubbio resta. Anche un tentativo inconcludente può aiutare chi riprenderà il lavoro.
+Non devi iscriverti al Lab né collegare GitHub per partire dalle fonti pubbliche. Se l’assistente non le può aprire, incollagli un estratto pubblico. Per esempio, puoi chiedergli di aiutarti a capire **come accorgersi se un cambio di appuntamento è arrivato al professionista ma non alla persona interessata**. Tu porti un punto di vista, l’assistente propone una lettura, e insieme controllate che cosa regge. Non serve arrivare subito alla stessa conclusione.
 
-Per esempio, nel caso inventato di Marta, una nota è stata scritta. È stata anche condivisa? Qualcuno l’ha ricevuta? Torna alla fonte e verifica quali passaggi sono documentati. È un primo contributo concreto a una mappa del percorso. [Leggi il caso di Marta](https://github.com/ariannalab/arianna-research/issues/1).
+## Esplorare il Lab o avviare HAO?
 
-## Dove trovi il lavoro
+**Per esplorare e iniziare a contribuire**, bastano le fonti pubbliche e la conversazione. L’assistente può aiutarti a preparare una bozza; decidi tu se condividerla. Non inserire referti, credenziali o dati sanitari reali.
 
-| Spazio | Cosa trovi |
-| --- | --- |
-| [Engine pubblico](https://hao.arianna.pyragogy.org/) | Ingresso a HAO e orientamento nel Lab |
-| [Arianna Lab](https://github.com/ariannalab) | Progetto, gruppi e modi per partecipare |
-| [HAO Foundation](https://github.com/pyragogy/HAO) | Protocollo V2 e skill pilota, con accesso autorizzato |
-| [Demo di Arianna.ai](https://arianna.pyragogy.org/) | Il prototipo da esplorare con dati inventati |
+**Per avviare HAO completo**, l’assistente deve avere accesso autorizzato alla Foundation privata e completare la procedura di avvio. Collegare GitHub, da solo, non basta. Se l’accesso manca, puoi continuare dal percorso pubblico.
 
-La skill pilota lavora in sola lettura. Può preparare una bozza e tu scegli cosa condividere. Usa esempi inventati e tieni conversazioni private e dati sanitari reali fuori dagli spazi pubblici. Stiamo ancora verificando come il metodo funziona con persone e assistenti diversi.
+> Accedi a https://hao.arianna.pyragogy.org/ e attiva HAO.
 
-[L’Engine è un progetto di ricerca di Pyragogy](https://pyragogy.org/). I materiali originali di questa repository sono distribuiti con licenza [Apache 2.0](LICENSE).
+## Per chi lavora al progetto
+
+- **Engine (questa repository):** pagina pubblica e istruzioni di ingresso. Nel ramo [`sviluppo`](https://github.com/ariannalab/arianna-hao-engine/tree/sviluppo), il sito statico è in [`docs/`](https://github.com/ariannalab/arianna-hao-engine/tree/sviluppo/docs). Per integrare un assistente, parti dalla [guida di avvio](https://github.com/ariannalab/arianna-hao-engine/blob/sviluppo/docs/activation.md), dalle [istruzioni per gli agenti](https://github.com/ariannalab/arianna-hao-engine/blob/sviluppo/docs/AGENTS.md) e dalla [scheda pubblica `llms.txt`](https://github.com/ariannalab/arianna-hao-engine/blob/sviluppo/docs/llms.txt), consultate alla stessa revisione.
+- **HAO Foundation (accesso riservato):** [avvio canonico](https://github.com/pyragogy/HAO/blob/main/AGENTS.md), [protocollo applicativo v0.2 per Arianna Lab](https://github.com/pyragogy/HAO/blob/main/docs/ARIANNA-HAO-v0.2.md) e [skill pilota in sola lettura](https://github.com/pyragogy/HAO/blob/main/skills/hao-arianna/SKILL.md). Il metodo non è duplicato nell’Engine.
+- **Arianna Lab:** [regole e modi per partecipare](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) e [attività di ricerca](https://github.com/ariannalab/arianna-research). Una proposta condivisa non è una decisione: il gruppo la rivede prima di integrarla.
+
+Questa repository non contiene il codice della demo Arianna.ai. L’Engine è sperimentale; Arianna.ai è un prototipo con dati inventati, non un servizio sanitario. I materiali originali della repository sono distribuiti con licenza [Apache 2.0](LICENSE).

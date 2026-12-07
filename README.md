@@ -10,7 +10,11 @@ Questa è la porta d’ingresso pubblica di **Arianna Lab**, un laboratorio che 
 
 Incolla questo messaggio nella chat che usi di solito:
 
-> Non conosco GitHub. Parti da https://github.com/ariannalab e aiutami a capire su cosa sta lavorando Arianna Lab. Mostrami una domanda aperta, dimmi dove l’hai trovata e proponi una prima cosa che possiamo fare insieme.
+> Arianna Lab studia come aiutare le persone a tenere il filo della propria storia di salute tra una visita e l’altra. Vorrei provare HAO qui in chat. Usa questo caso inventato: Marta ha annotato una domanda prima della visita. Il giorno dopo il professionista ha aperto il referto. Il racconto non dice se abbia ricevuto o letto la domanda.
+>
+> Chiedimi che cosa sappiamo di ciò che è arrivato al professionista e quale frase lo dimostra. Aspetta la mia risposta. Poi confrontiamo le letture e scriviamo tre righe con osservazione, dubbio e prossima verifica.
+>
+> Se ti chiedo novità, parti da https://github.com/ariannalab e cita solo le fonti che riesci a leggere. Il link del prototipo è https://arianna.pyragogy.org/. Proponi demo, pagina Partecipa o Discussioni solo dopo aver verificato che il passaggio sia accessibile senza connettore. La prova e la nota possono restare in questa chat.
 
 Puoi anche partire direttamente da una tua domanda:
 
@@ -18,7 +22,7 @@ Puoi anche partire direttamente da una tua domanda:
 - **«Mi spieghi questo punto?»** Parti da un esempio. Se una spiegazione non ti convince, chiedi di tornare alla fonte.
 - **«Vorrei provare una strada diversa.»** Sviluppa la tua idea, anche fuori dalle linee già aperte. Se vuoi, torna al gruppo con una proposta, un dubbio o una prova che non ha funzionato.
 
-Non devi iscriverti al Lab né collegare GitHub per partire dalle fonti pubbliche. Se l’assistente non le può aprire, incollagli un estratto pubblico. Per esempio, puoi chiedergli di aiutarti a capire **come accorgersi se un cambio di appuntamento è arrivato al professionista ma non alla persona interessata**. Tu porti un punto di vista, l’assistente propone una lettura, e insieme controllate che cosa regge. Non serve arrivare subito alla stessa conclusione.
+Puoi fare l’esercizio anche senza connettore e senza aprire altri siti. Se l’assistente non le può aprire, incollagli un estratto pubblico. Per esempio, puoi chiedergli di aiutarti a capire **come accorgersi se un cambio di appuntamento è arrivato al professionista ma non alla persona interessata**. Tu porti un punto di vista, l’assistente propone una lettura, e insieme controllate che cosa regge. Non serve arrivare subito alla stessa conclusione.
 
 ## Esplorare il Lab o avviare HAO?
 

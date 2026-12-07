@@ -1,42 +1,34 @@
 # Arianna HAO Engine
 
-*Human–Agentic Orchestration in practice — a Pyragogy research project.*
+**Hai una domanda su Arianna.ai o un’idea per migliorarlo? Portala al Lab e mettila alla prova con il tuo assistente.**
 
-Arianna HAO Engine nasce per sperimentare in [Arianna Lab](https://github.com/ariannalab) un ambiente in cui persone e agenti artificiali possano imparare, collaborare e costruire conoscenza condivisa.
+Arianna Lab studia come aiutare le persone a tenere il filo della propria storia di salute tra una visita e l’altra. HAO (*Human–Agentic Orchestration*) è il metodo di ricerca con cui proviamo a lavorarci insieme. L’Engine è il punto di ingresso pubblico.
 
-HAO (Human–Agentic Orchestration) è un progetto di ricerca della [Pyragogy](https://pyragogy.org/). Arianna Lab è il suo primo ambiente applicativo proposto: un luogo in cui mettere alla prova il metodo, comprenderne i limiti e migliorarlo attraverso l'esperienza.
+[Entra in Arianna Lab con HAO](https://hao.arianna.pyragogy.org/) · [Scopri come partecipare](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
 
-## Principi
+## Comincia da una domanda
 
-- **Universal Participation** — partecipare secondo le proprie capacità, senza che la competenza tecnologica sia un prerequisito.
-- **Privacy by Design** — rispettare la riservatezza, l'autonomia e la libertà di decidere cosa condividere fin dalla progettazione.
+Apri il tuo assistente e prova a scrivere:
 
-## Obiettivo iniziale
+> Aiutami a capire su cosa sta lavorando Arianna Lab. Scegliamo una domanda concreta e troviamo una piccola prova che posso fare.
 
-Realizzare una porta di ingresso semplice e accessibile alla collaborazione in Arianna Lab:
+Puoi partire dalle fonti pubbliche senza conoscere GitHub. Se l’assistente non riesce a leggerle, puoi incollare un estratto pubblico e lavorare da lì.
 
-- Discovery Page, leggibile da persone e agenti AI.
-- Attivazione assistita di HAO, nei limiti delle capacità e delle autorizzazioni dell'agente.
-- Orientamento alla memoria pubblica e ai gruppi di lavoro della comunità.
+## Come si lavora con HAO
 
-La prima implementazione sarà statica, ospitabile su GitHub Pages senza dipendere dalla VPS di Arianna. Indirizzo previsto: `https://hao.arianna.pyragogy.org/`.
+Partite da una domanda. Tu e l’assistente proponete ipotesi e le confrontate con le fonti. Se emerge una pista, l’assistente può fare una verifica breve dentro l’obiettivo concordato. Per cambiare direzione, ti chiede di decidere. Quando tornate alla domanda iniziale, annotate cosa avete provato, cosa avete scoperto e quale dubbio resta. Anche un tentativo inconcludente può aiutare chi riprenderà il lavoro.
 
-## Un laboratorio, non un protocollo parallelo
+Per esempio, nel caso inventato di Marta, una nota è stata scritta. È stata anche condivisa? Qualcuno l’ha ricevuta? Torna alla fonte e verifica quali passaggi sono documentati. È un primo contributo concreto a una mappa del percorso. [Leggi il caso di Marta](https://github.com/ariannalab/arianna-research/issues/1).
 
-| Progetto | Funzione |
+## Dove trovi il lavoro
+
+| Spazio | Cosa trovi |
 | --- | --- |
-| HAO Foundation (Pyragogy) | Ricerca metodologica e protocolli fondativi, attualmente riservati. |
-| Arianna HAO Engine | Implementazione sperimentale pubblica e strumenti di ingresso. |
-| [Arianna Lab](https://github.com/ariannalab/.github) | Identità, governance, gruppi e documentazione organizzativa pubblica. |
+| [Engine pubblico](https://hao.arianna.pyragogy.org/) | Ingresso a HAO e orientamento nel Lab |
+| [Arianna Lab](https://github.com/ariannalab) | Progetto, gruppi e modi per partecipare |
+| [HAO Foundation](https://github.com/pyragogy/HAO) | Protocollo V2 e skill pilota, con accesso autorizzato |
+| [Demo di Arianna.ai](https://arianna.pyragogy.org/) | Il prototipo da esplorare con dati inventati |
 
-I miglioramenti generali emersi dalla sperimentazione potranno essere proposti a HAO Foundation attraverso una revisione condivisa. Le correzioni specifiche di Arianna resteranno nell'Engine.
+La skill pilota lavora in sola lettura. Può preparare una bozza e tu scegli cosa condividere. Usa esempi inventati e tieni conversazioni private e dati sanitari reali fuori dagli spazi pubblici. Stiamo ancora verificando come il metodo funziona con persone e assistenti diversi.
 
-La visibilità pubblica di questa repository non concede accesso alla fondazione privata. Nessuna conversazione privata, credenziale, dato sanitario reale o informazione riservata deve essere inserita nel codice, nei documenti, nelle issue o nella cronologia pubblica.
-
-## Stato
-
-Progetto in fase iniziale. La Discovery Page e il percorso di attivazione sono ancora da realizzare. Nessuna validazione scientifica del metodo è dichiarata. L'Engine non è un servizio clinico né un sistema di gestione dei dati sanitari.
-
-## Licenza
-
-[Apache License 2.0](LICENSE) per i materiali distribuiti in questa repository, nel rispetto di eventuali diritti di terzi. La licenza non estende automaticamente diritti ai contenuti della fondazione HAO privata.
+[L’Engine è un progetto di ricerca di Pyragogy](https://pyragogy.org/). I materiali originali di questa repository sono distribuiti con licenza [Apache 2.0](LICENSE).

@@ -1,6 +1,6 @@
 # Arianna HAO Engine
 
-**Hai una domanda su Arianna.ai o un’idea per migliorarlo? Puoi lavorarci con il tuo assistente AI, anche se non hai mai usato GitHub.**
+**Hai una domanda su Arianna.ai o un’idea per migliorarla? Puoi lavorarci con il tuo assistente AI, anche se non hai mai usato GitHub.**
 
 Questa è la porta d’ingresso pubblica di **Arianna Lab**, un laboratorio che studia come aiutare le persone a non perdere il filo della propria storia di salute tra una visita e l’altra. **HAO** (*Human–Agentic Orchestration*) è il metodo sperimentale di [Pyragogy](https://pyragogy.org/) per imparare insieme mentre si lavora su un progetto reale.
 
@@ -49,3 +49,9 @@ Puoi iniziare anche senza connettore e senza aprire altri siti. Se l’assistent
 - **Arianna Lab:** [regole e modi per partecipare](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) e [attività di ricerca](https://github.com/ariannalab/arianna-research). Una proposta condivisa non è una decisione: il gruppo la rivede prima di integrarla.
 
 Questa repository non contiene il codice della demo Arianna.ai. L’Engine è sperimentale; Arianna.ai è un prototipo con dati inventati, non un servizio sanitario. I materiali originali della repository sono distribuiti con licenza [Apache 2.0](LICENSE).
+
+### Come condividiamo il lavoro
+
+Il materiale pubblico permette di esplorare il metodo. Il codice di Arianna e gli appunti interni restano riservati. Prima di pubblicare una sintesi concordiamo testo e attribuzione con gli autori.
+
+[Regole di collaborazione](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)

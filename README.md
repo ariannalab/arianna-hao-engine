@@ -6,32 +6,15 @@ Con **HAO** (*Human–Agentic Orchestration*) studiamo come persone e assistenti
 
 ## Inizia con il tuo assistente
 
-Apri la [demo di Maria](https://arianna.pyragogy.org/). Se una frase ti fa dire «Aspetta, come facciamo a saperlo?», portala nella tua chat. È già una domanda di ricerca.
-
-Puoi iniziare anche senza collegare GitHub. Usa solo esempi inventati.
-
-<details>
-<summary>Messaggio da copiare nella chat</summary>
-
-Incolla questo messaggio nella chat che usi di solito:
+Copia questo messaggio nella chat che usi di solito. Bastano poche righe per fare la prima prova.
 
 ```text
-Vorrei capire che cos’è Arianna.ai, che cosa posso provare oggi o come posso dare una mano. So usare questa chat e vorrei partire da qui, senza collegare GitHub.
+Ciao! È la prima volta che esploro AriannaLab. Dammi il benvenuto e guidami con questo caso inventato. Maria sta preparando una visita. Nella scheda c’è scritto che il medico ha richiesto tre esami del sangue. Maria non trova i risultati. Un riepilogo dice «Maria ha fatto tre esami». Chiedimi che cosa cambierei in quella frase e aspetta la mia risposta. Poi aiutami a ragionare sulla differenza.
 
-Usa questo contesto: Arianna.ai è un prototipo pensato per aiutare le persone a ritrovare le informazioni sulla propria salute che servono alla visita successiva. Arianna Lab lo usa per studiare come evitare che ogni visita richieda di ricostruire tutto da capo. La demo usa dati inventati.
-
-Se ti faccio una domanda, rispondimi direttamente e in parole semplici. Se arrivo senza una domanda precisa, presentami il progetto in due frasi e chiedimi se voglio capire meglio, provare la demo o ragionare su un’idea. Aspetta la mia scelta.
-
-Quando scrivi il nome del progetto, usa testo semplice oppure il link Markdown [Arianna.ai](https://arianna.pyragogy.org/). Non usare https://arianna.ai/ come destinazione e non ricavare l’indirizzo dal nome del progetto.
-
-Se voglio provare la demo, indicami [Demo di Arianna.ai](https://arianna.pyragogy.org/). Posso aprirla senza registrarmi. Se preferisco restare in chat, fammi un esempio breve.
-
-Se voglio dare una mano, parti da una mia domanda o da qualcosa che ho notato. Aiutami a mettere a fuoco un solo punto, senza chiedermi dati sanitari personali. Se voglio condividerlo, aiutami a scrivere poche righe per https://arianna.pyragogy.org/partecipa/. Il contributo è soggetto a moderazione.
-
-Usa il contesto qui sopra anche se non puoi navigare. Se ti chiedo novità del Lab, dimmi quali fonti pubbliche hai potuto leggere e quali informazioni hai verificato.
+Inizia direttamente in chat usando il caso qui sopra, anche senza accesso a GitHub o al web. Se ti faccio una domanda diversa, parti da quella. Se voglio vedere il prototipo di ricerca, indicami https://arianna.pyragogy.org/. Se voglio condividere una riflessione, aiutami a scrivere poche righe per https://arianna.pyragogy.org/partecipa/. Usiamo solo esempi inventati.
 ```
 
-</details>
+Dopo la prova puoi partire da una tua domanda. Se hai ricevuto un invito alla memoria riservata di AriannaLab, apri prima la repository con il tuo account GitHub e autorizza la lettura nel tuo assistente. [Come collegare GitHub a ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
 
 <details>
 <summary>Avvio completo di HAO per chi ha accesso alla Foundation</summary>

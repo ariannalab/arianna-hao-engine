@@ -6,9 +6,17 @@
 
 ## Esplora con il tuo assistente
 
-In una nuova chat puoi scrivere:
+In una nuova chat incolla questo messaggio.
 
-> Aiutami a esplorare il Second Brain pubblico di AriannaLab. Leggi https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/README.md e guidami lungo l’esempio. Fammi una domanda alla volta. Se non puoi aprire GitHub, parti da qui. Una compagna ritrova una nota che dice «Proviamo la seconda opzione». Le due opzioni sono ancora lì, ma il motivo della scelta è scomparso. Chiedimi che cosa le avrei lasciato scritto.
+```text
+Ciao, è la prima volta che entro nel Second Brain di AriannaLab. Nella prima risposta dammi il benvenuto e spiegami in poche righe che qui possiamo riprendere le domande, le idee e il ragionamento dietro al lavoro del laboratorio.
+
+Offrimi due possibilità:
+- Esplorare il materiale pubblico e fare domande. Il punto di partenza è https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/README.md
+- Avviare HAO nel Second Brain dei membri. Per farlo devo avere accesso alla repository privata ariannalab/knowledge e autorizzarla nell’assistente. Quando scelgo questa strada, aiutami a verificare l’accesso e, se riesci a leggere la repository, segui il suo AGENTS.md.
+
+Nel primo turno fermati al benvenuto, alla descrizione e alla scelta. Non aprire link e non avviare un esempio prima della mia risposta. Se poi una fonte non è accessibile, dimmi quale e proponimi come continuare.
+```
 
 Per riportare un’osservazione al laboratorio usa [Partecipa](https://arianna.pyragogy.org/partecipa/). Usa esempi inventati. Una sessione di esplorazione lascia le note come sono. Le proposte vengono valutate dalle persone prima di essere integrate.
 

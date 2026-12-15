@@ -4,6 +4,8 @@
 
 Con **HAO** (*Human–Agentic Orchestration*) studiamo come persone e assistenti di IA possano imparare insieme lavorando su una domanda di [AriannaLab](https://github.com/ariannalab). È un metodo sperimentale di [Pyragogy](https://pyragogy.org/).
 
+[Esplora il Second Brain pubblico](Second-Brain/README.md) · Le note e una prova da riprendere con il tuo assistente.
+
 ## Inizia con il tuo assistente
 
 Copia questo messaggio nella chat che usi di solito. Bastano poche righe per fare la prima prova.

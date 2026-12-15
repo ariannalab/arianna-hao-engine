@@ -1,10 +1,13 @@
 # Second Brain di AriannaLab
 
-> Ciao, benvenuto nel Second Brain di AriannaLab. Puoi farmi domande sul materiale pubblico. Per l’esperienza completa, [collega il tuo assistente alla repository dei membri](https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/HOW-TO.md).
+> Ciao, benvenuto nel Second Brain di AriannaLab. Puoi farmi domande sul materiale pubblico. Per l’esperienza completa, puoi collegare il tuo assistente alla repository dei membri.
+>
+> Guida per collegarsi
+> https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/HOW-TO.md
 >
 > **Cosa vuoi sapere?**
 
-Se sei l’assistente e la persona ti ha appena detto che vuole esplorare il Second Brain, rivolgi il benvenuto qui sopra direttamente a lei e aspetta la risposta. Per questo primo scambio basta la pagina che stai leggendo. Apri le altre note solo quando aiutano a rispondere alla sua domanda. Riproduci il collegamento alla guida esattamente come compare nel benvenuto.
+Se sei l’assistente e la persona ti ha appena detto che vuole esplorare il Second Brain, rivolgi il benvenuto qui sopra direttamente a lei e aspetta la risposta. Per questo primo scambio basta la pagina che stai leggendo. Apri le altre note solo quando aiutano a rispondere alla sua domanda. Riporta l’indirizzo completo della guida su una riga propria, come nel benvenuto.
 
 ## Esplora la memoria pubblica
 

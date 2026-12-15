@@ -1,12 +1,14 @@
 # Arianna HAO Engine
 
-Con **HAO** (*Human–Agentic Orchestration*) studiamo come persone e assistenti di IA possano imparare insieme lavorando su una domanda di [AriannaLab](https://github.com/ariannalab). È un metodo sperimentale di [Pyragogy](https://pyragogy.org/).
+[![Prova HAO](.assets/badges/esplora.svg)](https://hao.arianna.pyragogy.org/) [![Porta un’idea](.assets/badges/partecipa.svg)](https://arianna.pyragogy.org/partecipa/)
 
-[Apri HAO](https://hao.arianna.pyragogy.org/) · [Prova Arianna.ai](https://arianna.pyragogy.org/)
+Con **HAO** (*Human–Agentic Orchestration*) studiamo come persone e assistenti di IA possano imparare insieme lavorando su una domanda di [AriannaLab](https://github.com/ariannalab). È un metodo sperimentale di [Pyragogy](https://pyragogy.org/).
 
 ## Inizia con il tuo assistente
 
-Per esplorare il progetto puoi usare la chat che hai già, anche senza collegare GitHub. Usa solo esempi inventati.
+Apri la [demo di Maria](https://arianna.pyragogy.org/). Se una frase ti fa dire «Aspetta, come facciamo a saperlo?», portala nella tua chat. È già una domanda di ricerca.
+
+Puoi iniziare anche senza collegare GitHub. Usa solo esempi inventati.
 
 <details>
 <summary>Messaggio da copiare nella chat</summary>

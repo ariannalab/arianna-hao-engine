@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="36" viewBox="0 0 117 36" role="img" aria-label="Prova HAO">
+  <title>Prova HAO</title>
+  <rect x=".5" y=".5" width="116" height="35" rx="8" fill="#10594F" stroke="#388074"/>
+  <path d="M3 9h12m-5-5 5 5-5 5" transform="translate(11 9)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="71.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold">Prova HAO</text>
+</svg>

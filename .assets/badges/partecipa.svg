@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="36" viewBox="0 0 134 36" role="img" aria-label="Porta un’idea">
+  <title>Porta un’idea</title>
+  <rect x=".5" y=".5" width="133" height="35" rx="8" fill="#FBC34C" stroke="#E4A92F"/>
+  <path d="M2 3h14v10H8l-5 3v-3H2z" transform="translate(11 9)" fill="none" stroke="#193C35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="23" text-anchor="middle" fill="#193C35" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold">Porta un’idea</text>
+</svg>

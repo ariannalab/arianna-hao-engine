@@ -13,7 +13,16 @@ Se sei l’assistente e la persona ti ha appena detto che vuole esplorare il Sec
 
 Qui puoi seguire una domanda, l’idea che ne è nata e la prova che potrebbe farci cambiare prospettiva. Il percorso usa un caso inventato.
 
-[Parti dalla domanda](Domande/Riprendere.md) → [Esplora una possibile risposta](Idee/Contesto.md) → [Mettila alla prova](Prove/Due-lettori.md)
+### Le tre note disponibili
+
+- **Che cosa serve a chi arriva dopo?** · Una persona ritrova una scelta ma ne ha perso il motivo.
+  https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/Domande/Riprendere.md
+- **Conservare il motivo di una scelta** · Come annotare perché abbiamo scelto e che cosa ci farebbe cambiare idea.
+  https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/Idee/Contesto.md
+- **Due lettori, una scelta** · Una prova proposta, ancora da svolgere, per vedere che cosa riesce a ricostruire chi arriva dopo.
+  https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/Prove/Due-lettori.md
+
+Se ti chiedono da dove partire, suggerisci la prima nota e racconta il caso in una frase. Per questo orientamento bastano le descrizioni qui sopra. Consulta una nota quando la persona vuole approfondirla.
 
 Se arrivi con una domanda precisa, l’assistente parte da quella. Per accedere alla memoria dei membri, segui la [guida al collegamento della repository](https://github.com/ariannalab/arianna-hao-engine/blob/main/Second-Brain/HOW-TO.md).
 
